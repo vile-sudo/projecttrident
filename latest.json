@@ -1,7 +1,7 @@
 {
   "trade_date": "2026-11-27",
   "threshold_percent": 4.0,
-  "generated_at": "2026-11-27T17:33:15+05:30",
+  "generated_at": "2026-11-30T16:01:03+05:30",
   "stats": {
     "scanned": 742,
     "flagged": 39,
@@ -21,9 +21,16 @@
       "raw_pct_change": 20.0,
       "corporate_action": null,
       "why": {
-        "headline": "Order Win (Economic Times)",
+        "headline": "Order Win (Moneycontrol)",
         "confidence": "medium",
         "evidence": [
+          {
+            "tier": "news",
+            "kind": "order win",
+            "detail": "Waaree Renewable Technologies shares surge 13% after 120 MWp solar project win",
+            "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOa1QwQWFwYUVuVmFwWjNTb0ZjMUFreUg2Y3NCMUZzV2h6WVdNcTBqcVE4R3FIMEVucTZGRFgweDloMlM4cFhVUWs2YkpKTEU2a2VVb3NYOWNmU1dUM3dNam83dFp0N0hXTWhjdm1aTmdadk02aWxnbUtrZnl0aXoxc01VRm9LYjVPQ1Y4Nk1XMnFWbnMwLUgyVE02czRDajdxT0J5VVZvcm1RWEFSa2dNNFlSMjNpR2JJWnJqSFI2dlhvYmwwU1dFRmktZGRvUDc3LXpnS1UtMVdCdw?oc=5",
+            "source": "Moneycontrol"
+          },
           {
             "tier": "news",
             "kind": "order win",
@@ -34,16 +41,9 @@
           {
             "tier": "news",
             "kind": "order win",
-            "detail": "Waaree Renewable Technologies shares surge 13% after 120 MWp solar project win",
-            "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOa1QwQWFwYUVuVmFwWjNTb0ZjMUFreUg2Y3NCMUZzV2h6WVdNcTBqcVE4R3FIMEVucTZGRFgweDloMlM4cFhVUWs2YkpKTEU2a2VVb3NYOWNmU1dUM3dNam83dFp0N0hXTWhjdm1aTmdadk02aWxnbUtrZnl0aXoxc01VRm9LYjVPQ1Y4Nk1XMnFWbnMwLUgyVE02czRDajdxT0J5VVZvcm1RWEFSa2dNNFlSMjNpR2JJWnJqSFI2dlhvYmwwU1dFRmktZGRvUDc3LXpnS1UtMVdCd9IB3wFBVV95cUxONE5vRTBWWGdnSHMzUGRta2FkcVJpOXVJR3FKcGthU0tsajkzbnVETkVDVEc3WXhyYmx3NlhGVU5LMHBKOVBGb2hKdmdMb0hxR01kTE0xZmhPRVp4c09tclkwZmRNTnBZWEgyMnRvUDE2ZTlBSGZJUG5yaUhmWDJveWh3NktSQzBRcVFIel9VbEs3a2todGZSdlpZRFR6X1ZDbk5ZX1hOR3VMT2x4S21rbkl6RmZ0YTdtbDI5QV93MzBLbGVvTHVTNDJSZVJuT2FLTVVNM3FRNXlKcXRXWFVz?oc=5",
-            "source": "Moneycontrol"
-          },
-          {
-            "tier": "news",
-            "kind": "order win",
-            "detail": "Waaree Renewable Technologies bags 120 MWp solar EPC order, completion scheduled in FY28",
-            "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPcVRGVTZXVVhSY3lMNFBkMGxZLWRWcUZLbExGdWdGNlRQeUFZVlRVMHg3ZnhDUGgxYWNzZXNwUThCZEdTcUpiRXZ3ZHhBRWt4b0FkWlhDU2ZXTDJzbS1ZWjlzSENIREFFZDgxLTZVMXlwSmpjTXdoOXZHZlV0WDhDNGkyZWVJdVI1SU9kSUlpQWVvVmVidnE1a2tVSFY5MmM4MzQ5T2xIVEhJNkNrVklkbHdic1Y5OTNDZUhzYWZlWXBZRS1EaHhtcWlaRU5SVXlwY2lqVzM4YnpJYWtDa3AtYVBIZEFNQdIB6wFBVV95cUxOWEZwQzVlMlhiejlwVzFJbXNDTnlTQmRRR0FVWVQweHFIWGh2YnBwWGR2b0p2SENadlp3Z2J0XzRKeDZqTHlfSXZNS1B6ZnNFWWpFQXBLNWVXdzk5N3hka0l4QV9GaVB6RHV4VTlkWTY2VGRaWlcwNWpTNlVsQjFob1ZISVE3b0VfVXN6Tm5kTUVvTUNOVTRmVUZUanVkNEVZM3c0TF9xRldxMjY0YUZ5VC1RdFAwOWtBb2xMeGZfWW5jQUVxeWVzMzJZVFc2cEJuR0pfREVPaHJfcDRQbEVwZG1VVFotZVhfTlpv?oc=5",
-            "source": "CNBC TV18"
+            "detail": "Waaree Renewable share price rallies 14% after securing 120-MWp EPC order",
+            "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNM3NBS3ZvMkNGdDhFVUlQdEFrVjhQRjdILUptUVhMVnpsbFh1TXVqY2k4cHNlblkzdmhNanVGN3ozY1JQVGZvYUdxYjd4a1FoVHBvRDV4M0FOVmUtRU04TnRLSC04T2dZZWRieHdfSkozbkttVmJWeHNpM1ppRjFNVExTdTRpUXFqZHluM2IyN2VIVmdlM2k4ajdNSC1uNUNRbVVUekpNRkthMnJZOTJJMWhoc0RaU0FpSlNNRmtzb1JVRk1wRTFQUDJZWmRBZ0lremNJWmFB0gHbAUFVX3lxTFBVSkc5clFqSTRQanZRS0g2eU1EdlVwT0VnOGRwR2dBTmtqNHp5dzlnLTl5c2g3RU04dzdOOFZRaGE5Vk5mNWd6ZU1oZnAzZmVQSXdacldjMk1fRkxLR1dLNE1vTTNfSWg1R2l3T0FWdHZvdjRPdHRINjJnRGxRSE5iZ2JNOGpjMXVtbWxJTmVzUVdvZVZGT0VLSUd3b1NFUzhNcFZIUmVreU1GWXRGTDY0Q25OYU1JM2VCQ3BranptR0NIaVNVaWFLWnQ4NDZWc04tc3VjZS1MOEVuRQ?oc=5",
+            "source": "Business Standard"
           }
         ]
       }
@@ -183,16 +183,16 @@
           {
             "tier": "news",
             "kind": "capital action",
-            "detail": "Supriya Lifescience to consider share buyback proposal at December 2 board meeting",
-            "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPZzVfR3Z1akxlRElCRTJOUWRyOS1ZVGFvbXFnbExicC1LeV9EYUQ0TV9XY3Qxc1lkMGNlLVQ3VDlETHphTUU4QWdSRTQwVTZHTnR1TmYzeFlzUGNwcU9HajFGc2c0ZXNrMHFYOTRGVUlyMmhEbUtjSEd4Mjk1Sm9VaXd4b3Vta25EWmh4N2dSa1FBQ2ZYMWtrX1NpS3pRNDk5MVUtTUhIRk5wS1RvX3RJMm9JbmJkYTFZd2Y2QVprTS1MQms5eGw5RXIyemx1a3BielZjRk1SV2Y2NWJmQW1Z0gHkAUFVX3lxTFBadVZaNFJPMi1lTHdxV29HLTZGZU1qMmdMQ0lYbUpvWGJNQ05PZWR6OVlqWGt2NVBpZ2d0UXdYNDdXVXY2Zk5aRmhQTmRURjlIb1dsR1E5MGUwN0lsZVVFTHpUNTM2YXFNZHM1N3NnZ0J2Nk56aHZQMUQ0eTFiX3J0THJuckJxa0xpSVlJVDg1M3UyMC1VdWhBTGdNRlF2QUN1NlRxRUNic0R2TUVsOE43cGJFUTM2Um1OYlhkVkdOeVlBZUkyZ1lEZ0VXMHl6WFVDajRJdEFHTE43a0Q4SjBxcHpqdg?oc=5",
-            "source": "CNBC TV18"
+            "detail": "Supriya Lifescience shares settle 7% higher as pharma company considers first-ever buyback; board meet next week",
+            "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQbHpTSjlmNTQwS084aU83NHQxM04wS3owLVNQLWlvNW5mb0VCMmZMMTg1RkZvQmRrNE5xdWhSZ1NBQnM0cUxEanVNeWI2aTlSVV9VRVJIOTVtdnkzQmFsWnk5SUZtSkh3bVpZYTRnSFIzeV9maDk0YzAtMFpVYWdWUUxTRl9jWko3RnM3MGs5WUpfTTFacEV6cWhkT3k1ZTF6RlBOMENrNWljR0NPaGtGamI2R3VaMURFeDdCSHVmVnV3dEloWkwwa0NaR2tKMVh5Wmc2WUM2WDg4SFZUNnN3SW92S19YeV80WFBCWDhvdUx3U3ZheDBxWDhYRkpyQnVob2dEUnJ3?oc=5",
+            "source": "Moneycontrol"
           },
           {
             "tier": "news",
             "kind": "capital action",
-            "detail": "Buyback alert! Supriya Lifescience sets December 2 board meeting to consider share buyback; details here",
-            "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQeG1JVWZOZEV6R3gtdEFuOXVfN1BqbVNDXy0wTnloLWdPRV9QRl9DYnFTUDdVdGh1Y3dwbl9IdjRiZHZPbTRTSkdVMlg4YmtvbjNWUkZESDI3OFdGVDFVTjJrNzJYNk5EbVVXR2hlX0U3N1BPQ2RYeVk1YVJ4T09GWUZWR2QzUEFIMTJGUEU3bE11ZVNOSHRqeUJSVksxMlY2cS1tTXR2X0dMMjVXX0QtRFNnamtEd3IyYldMcGhfcWlhWUF2Qm53eVViMm53RE12alhLcHpZZEhTY3JiX2FkYWw0TmNFZkdmOUNST0U0QWtfWHgzZUpLUmVzR1FrTi1rSFHSAYcCQVVfeXFMTTJHdi10RExSTVowRzNfTUF2M1NrZEdFNHQ3QVVRZXBVbVBPVUJKOFA3Q0RFTmY1NWRWOEc0NVFRSW1NV1ctUjQwTjRWRXE0UXZxbTVuNmE1NDF6ZVlLb2gtVWFrOGNzdjRtR3Y0aUc4c0JGRzdmaFhhVm1vbU5zeS00d0NYUDJJVXd3TEYwY1ZqTFJwOFNRRnV4SmVYS0dfWDltN056SUhseFhjc29veGFMSkFmSXgzUXNoVmxoSHh1N2JfelFUelRwbFp3YzRUc19PZ0YwX05pU2s5emtVbHZCZ3liNzZGZGN2bHhLakJvYlFmR3JiOEtNaHBzTkRpbzZPZlpXZ1E?oc=5",
-            "source": "Mint"
+            "detail": "Supriya Lifescience to consider share buyback proposal at December 2 board meeting",
+            "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPZzVfR3Z1akxlRElCRTJOUWRyOS1ZVGFvbXFnbExicC1LeV9EYUQ0TV9XY3Qxc1lkMGNlLVQ3VDlETHphTUU4QWdSRTQwVTZHTnR1TmYzeFlzUGNwcU9HajFGc2c0ZXNrMHFYOTRGVUlyMmhEbUtjSEd4Mjk1Sm9VaXd4b3Vta25EWmh4N2dSa1FBQ2ZYMWtrX1NpS3pRNDk5MVUtTUhIRk5wS1RvX3RJMm9JbmJkYTFZd2Y2QVprTS1MQms5eGw5RXIyemx1a3BielZjRk1SV2Y2NWJmQW1Z0gHkAUFVX3lxTFBadVZaNFJPMi1lTHdxV29HLTZGZU1qMmdMQ0lYbUpvWGJNQ05PZWR6OVlqWGt2NVBpZ2d0UXdYNDdXVXY2Zk5aRmhQTmRURjlIb1dsR1E5MGUwN0lsZVVFTHpUNTM2YXFNZHM1N3NnZ0J2Nk56aHZQMUQ0eTFiX3J0THJuckJxa0xpSVlJVDg1M3UyMC1VdWhBTGdNRlF2QUN1NlRxRUNic0R2TUVsOE43cGJFUTM2Um1OYlhkVkdOeVlBZUkyZ1lEZ0VXMHl6WFVDajRJdEFHTE43a0Q4SjBxcHpqdg?oc=5",
+            "source": "CNBC TV18"
           }
         ]
       }
@@ -208,17 +208,9 @@
       "raw_pct_change": 7.16,
       "corporate_action": null,
       "why": {
-        "headline": "M&A Or Stake (Scanx)",
-        "confidence": "low",
-        "evidence": [
-          {
-            "tier": "news",
-            "kind": "M&A or stake",
-            "detail": "SMALLCAP World Fund raises Aegis Logistics stake to 5.0025%",
-            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQc0RCc0gtLVcxRnF0bFlST0tGTkh4TUU3N3lvdDlaSlNOV00zX0hHdjBNaFozWnJJOFFiRkVfMXZRRTdVU2NpYTYtSjNqdFZYZUtNR1ozVE5xem12cEVxcDI0MTVYcmxYdW5LVENROFhFS3lUdGRrVE94S19GOEZZektrTTJweWhpQkc3eFdzMkZmOWsxMGd2WVdZdnRlU3I5Yi1iaTNVWklRUzJ2SzZBeFBR?oc=5",
-            "source": "Scanx"
-          }
-        ]
+        "headline": "No disclosed reason",
+        "confidence": "none",
+        "evidence": []
       }
     },
     {
@@ -280,14 +272,14 @@
       "raw_pct_change": 6.32,
       "corporate_action": null,
       "why": {
-        "headline": "M&A Or Stake (Scanx)",
+        "headline": "Management Change (Scanx)",
         "confidence": "low",
         "evidence": [
           {
             "tier": "news",
-            "kind": "M&A or stake",
-            "detail": "Stallion Asset lifts stake in Jeena Sikho Lifecare to 5.01%",
-            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRGRJMXZSdzZUZzI3VHQwMW9fTWlnWGh0ZDJTdnoycENOVUFkejVBQ1FWbFR2QXZXY21MQlNZTEo0YW5sdFRPSUNwYlRCelZLZW9nSzU1T2lXM3NocHdHQzBVYVI4X2JxSjdSSE9yaU5leTN2Z3phOW51UXMySmh5X2RVRDhhYjJZV0JTRTk0UmhNbWdHeXJjOVl2a0VtU0VXSVd5VElXLTdqZ1UtOEE?oc=5",
+            "kind": "management change",
+            "detail": "Jeena Sikho Lifecare appoints Raj Kaushik & Associates as cost auditor for FY27",
+            "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNV2VLdWpkTmlaV05sYTZFclpHOU1KQkFmRmlrU3gyREJVMi1aakpibWE1RnBPNGRERFJHeGIzbXVRSFQ1MXRHY1ZuSXk3bGVpTDd3cjRBNVVwcjdVNmN1bnlaN2l3dHN3eE5OWGRMNVZJamhJcWM3blhCWnVTaG4yT3lpQ191TEFqZ1BmTmNiTDdBcjBVa3dmUEFtYmloMmJQZnZhY2ZKSnlRRjhmLXFQWFR4VUUzOGZ2anhFbUJkQ041dmFjU0E?oc=5",
             "source": "Scanx"
           }
         ]
@@ -352,9 +344,17 @@
       "raw_pct_change": 5.25,
       "corporate_action": null,
       "why": {
-        "headline": "No disclosed reason",
-        "confidence": "none",
-        "evidence": []
+        "headline": "Order Win (Hindu BusinessLine)",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "tier": "news",
+            "kind": "order win",
+            "detail": "Tech Query: Mazagon Dock Shipbuilders, Inox Wind, Indian Hume Pipe Company, Ahluwalia Contracts (India) \u2014 What is the outlook? Where are these stocks headed?",
+            "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxPQ3ZvOEFLNnlrZnB6WFh2UEFBZWZiN0EtTnpQOHRwdFpjVGo1eXJwXzVXNExweTR4dTE1anpab05sc3I1UUI0cnRhZzE5ay05OVN2cEdodng0aFJEWXp5X0Q4bi1Ic0R2cnYxV2ZUUk5fZXE0NWdSN2ZWQTZmZzc3MmJYQmlPd1l5OEo4ZGJOcVpiMzNtSmdNQWN4YnB5VzZyVXo3eEhHUEYtSWVuRXE5RlRYdnZ2dC1NMF84QUpDcklNcC1QMGdUX3FpYTNhS0kzVUN5YXdiQlBkZnIzOWpnYXZqM01QdkwxMUpSYjFOOUg5bWlNdU1SQnZlWGtGa3g1WTFTd3lTSTlPOEwxUjVtVDE4dUhHNmxZRHkzUDkwcWgwRDZjMkliOElsVTBkc3d0LTNUNnhUMHpaQjNmaVZXTWtYR3FTSUxIT2xMZG1mSkdheE3SAdoCQVVfeXFMTnlBRHRiNkFqWWgzUlJoYzY1V0xrZHpYOWNiQXRLTTF3QV9EcFR3cnJkeEptVFVRb3U0MTZjTU5qbFpBbHhJd2E4MzV6YVRlT3E2Qk1JdUJkVDUxWnAyY2ViWDBhOXA0LTAzQUxMSjRJeUxlcFM0OEFnWGp5R0ktcHNOSmZ1aUxiN2RNQkNGZDc4Szd0MjNqVTYybXVrOFEwRlZpWmp6R3F2UldRd3NSejBlMW1GalozcUFOY0xHQmU2cjI3LU9Zbi02MzdXN01iNEgyVGNnREZkcC1sTXRWUU1sTWtFM29RUXhhRlFKb2thLWpCV1VOWHBkODlvSUxvZnNZUE5FNUh5UWRQYTRwV0dpaTVNMnRjUFhIWjFTdUM2akhBc0FKd0lOZktLbzdHWUlpVmN3WHIxTkRYWVpncFN0OU5TZzROSGxJNnA5SGZNVjh1RUxDaU16UQ?oc=5",
+            "source": "Hindu BusinessLine"
+          }
+        ]
       }
     },
     {
@@ -400,7 +400,7 @@
       "raw_pct_change": 5.03,
       "corporate_action": null,
       "why": {
-        "headline": "Management Change, reported by Business Upturn",
+        "headline": "Fundraise Or Deal, reported by NDTV Profit",
         "confidence": "high",
         "evidence": [
           {
@@ -412,10 +412,10 @@
           },
           {
             "tier": "news",
-            "kind": "management change",
-            "detail": "Angel One announces resignation of Chief Business Officer Arief Mohamad",
-            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTGNKMC04VHl4SHlZMXQ3a0hXTnBwaHh5N0FrMVFpZUtzSVRkblY0V3RGdDBHaENMYzBCeWJSenpkYVowbk1rbjBxZlk4bGd4NTJjWXFhUC1aMFRHOWl3X1k5NmZkc2NFS0dBTlNUR3lLb1dCTC14R1duUmh3TXowcXoxRWNRZTZTQWkxSWUtaF92TUlzVU1xZHQ2elJNc2VJbThkbG82eVRvZXY0dFBhR3Vn?oc=5",
-            "source": "Business Upturn"
+            "kind": "fundraise or deal",
+            "detail": "Ionic Wealth Announces Rs 177 Crore Fundraise From Angel One To Ramp Up Growth",
+            "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTDBGSllhN3RVd1Z0SzBjM1liWmZoZnEzT2taYURtaUxORW91T2pjNzF2b3dvNmRHZWJMSGlfR2RVQ3dnRzQ2NFBFVUQ4X1FXMnhGM3lDOEM2dGVsZWM4SWFkUTI5bEUzNncxRThmaXlaT19FVmRWVHZmZTIyMzEzOEFlSVdudzYwSU9WQnctUVhhSksxaDMzMDdxNU9YMFpUT0UzLVU3MFJIT05jZ28xaGl5TUVVM2J4VS13UzFSZTjSAcgBQVVfeXFMT3VKV1BpTGVBV3pnMGtHWVd3X3NGNGdXZmFkTE5FMHBYR2pnUEt3X0xZM1hkakN2WEVhbHAzZkEtWXpxczhDR0dqT09QbE1ZQ1JpM0JfdF9DNUs2Z1Y4eEZQZ1I0WDJIWkp4Y1BZUGZ2VzRZVENEOHVZcXlGMmxPMUVvdWR3MGpNY21RaG1iNDgtQkhPYlp6NGszS2dGcTJ5LVh0aV8xMHR3dXpjbHFBdzhzQXNsTENSZF9UclNvVVdSYzJNc05ybUw?oc=5",
+            "source": "NDTV Profit"
           }
         ]
       }
@@ -447,9 +447,17 @@
       "raw_pct_change": 4.96,
       "corporate_action": null,
       "why": {
-        "headline": "No disclosed reason",
-        "confidence": "none",
-        "evidence": []
+        "headline": "Results (Scanx)",
+        "confidence": "low",
+        "evidence": [
+          {
+            "tier": "news",
+            "kind": "results",
+            "detail": "Cupid Limited Publishes Audited FY26 Financial Results in Newspapers",
+            "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNY1Y1d2dYWGlhOUFvbXpPMFNSVFp2Z1FfZ2pZNnZhZTNNV0pVSWZDNENobmE2T2NpRU4ybHRKWlN3alZwRW1ES2J3SW5Hc0F3NF92QVFWTExZSjV0aUVOR25SaG1meGp2MmNGekRsM1pZLWtYcmU0dzg0SHV5QWpvcDV6cjg2YTZqR25sbGZrUjhrNDB4aHB2UEJTMFNDVWZnd0JMQk9WY3NURzM1X3RQQ1k4YUpjREFmTFBfczRxaUx2ZkdsUVpNMGJfUF9vN0JWVUlvQ2hn?oc=5",
+            "source": "Scanx"
+          }
+        ]
       }
     },
     {
@@ -702,9 +710,16 @@
       "raw_pct_change": 4.04,
       "corporate_action": null,
       "why": {
-        "headline": "Results (Scanx)",
+        "headline": "M&A Or Stake (Scanx)",
         "confidence": "low",
         "evidence": [
+          {
+            "tier": "news",
+            "kind": "M&A or stake",
+            "detail": "Trident Texofab promoter group acquires 12,028 shares, stake up to 7.79%",
+            "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPV21fcFlscmtKYXYwZTQ4VHEwMlVJN0tkTUR3Vkt4Z2pRTFdEMTh3R2czemdHYndrTDZlVDd0ZFJDc3ZFYmVEZGxadU90TURUVnJvSEpxQVRRcE95dV9SOUlQb25idkhNSHF6bFB0bnVSTnl1LVBDZHpQbFFraElmUG0yY0ROcVNLaWNXeFV3aFd1TWhzRklxMVgxNVZyY1JnLUVfZlVyc29vanFDanZKZkFqeFdqNzR6UFpGUGJR?oc=5",
+            "source": "Scanx"
+          },
           {
             "tier": "news",
             "kind": "results",
@@ -772,15 +787,15 @@
           {
             "tier": "news",
             "kind": "sector pricing",
-            "detail": "Hyundai Motor India, Tata Motors Passenger Vehicles to raise prices from December 1",
-            "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOT1dNS0RJeDVvNU9rMUE0VEhSemhDZm5hUVQ2NkVUQzVnUXlMQmFCWjU4dDg1YWVwSkRrSTJxdm8tMWFVdkUtMllzeEF1dFhtSmxzX3dmZzRaTU9GSzZwbHkyQy1PeHJNdUlCMGNmcnp6dzBWaTFkTW01MXBCZHhMckdfZ05DZVBHbW1FanU1QWhLRDhXLTNQS3hpWFJQSmgtb2ZUUHdwV0RRcFNRX0hRazhuRF9naFBxZVdLUm1ZUQ?oc=5",
+            "detail": "Hyundai Motor India to raise prices by up to 8,000 rupees from December 1",
+            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSVd6b3hkc0EzRnVLV1hqN1Rrei1uelRwSlRoTW5TdkRpb3RXSGsxRl9mbXBlWmN1dldVal9QS2o5N3JwVzQzTGo0OERDTUs4NkFkTXBid2pPbUtUTmFyWlZyWmhEU0I1NzhnZHhhOUswb0hoejNNaFlWWmFaTF84MFFCSzgwa2VTUnNBaUhjZ0ZuSTU0cXRYSDdTalE3aThqaDcyVEduTmRKek11cmc?oc=5",
             "source": "Reuters"
           },
           {
             "tier": "news",
             "kind": "sector pricing",
-            "detail": "Hyundai Motor India to raise prices by up to 8,000 rupees from December 1",
-            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSVd6b3hkc0EzRnVLV1hqN1Rrei1uelRwSlRoTW5TdkRpb3RXSGsxRl9mbXBlWmN1dldVal9QS2o5N3JwVzQzTGo0OERDTUs4NkFkTXBid2pPbUtUTmFyWlZyWmhEU0I1NzhnZHhhOUswb0hoejNNaFlWWmFaTF84MFFCSzgwa2VTUnNBaUhjZ0ZuSTU0cXRYSDdTalE3aThqaDcyVEduTmRKek11cmc?oc=5",
+            "detail": "Hyundai Motor India, Tata Motors Passenger Vehicles to raise prices from December 1",
+            "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOT1dNS0RJeDVvNU9rMUE0VEhSemhDZm5hUVQ2NkVUQzVnUXlMQmFCWjU4dDg1YWVwSkRrSTJxdm8tMWFVdkUtMllzeEF1dFhtSmxzX3dmZzRaTU9GSzZwbHkyQy1PeHJNdUlCMGNmcnp6dzBWaTFkTW01MXBCZHhMckdfZ05DZVBHbW1FanU1QWhLRDhXLTNQS3hpWFJQSmgtb2ZUUHdwV0RRcFNRX0hRazhuRF9naFBxZVdLUm1ZUQ?oc=5",
             "source": "Reuters"
           },
           {
@@ -825,7 +840,7 @@
             "tier": "news",
             "kind": "M&A or stake",
             "detail": "Thomas Cook promoter buys 1.1% stake; Smallcap World Fund sells 1.1% stake in APL Apollo Tubes",
-            "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNMjNQdDQ5cEFkSHVQUERJcXB2Rll1b1E2WkpIWmI1UkpkZks2eHdQeFgweTZadVlnR3RBQmZBS2FyWFplVEMtSXREU1NrVm50MGJMVm1NTmpyTTg1M0I0T3hQWEt4Q3lkSGp6bzVDMFJpa1VLZ0dGamdZaG1mR3BjUTJTY3VFN0tRUzBpTWRKMm1jX0ZEUlhCa016T3oxOW1OQzlhcGhJN1N2WVhFRmFONTM2MHZCNUdvNVdibzduUlJjZzRQeGJTOEFuSm5KQllYT3k1N055MURiRGt3WHFGWHdkQ2tnZGxZQjZKTdIB8gFBVV95cUxNUmViWHlBMnpjZTFtd3BBdFdGWG1nanhRTEkxcnFLM1ZhbUNSQzNaMENyNXROM19xRndWWHlMX2ZYMG11d01Dc1VJbnd5TU11d0ctbllRVDNVNXctLWVvRXBoamR6SnZvNDk2X0tTQ2dGRWd4TWI3ZlU3OGxCVEdCazZuUmZEYV9ZMFJFZndUS1pvdExCc1Z6RTNCNlVNSC11T3V3anVHeExkSVhkY2dPNFk1bDF1VE5PZ081OUQ4RjhjbGtVMlpFOEh0eEZVZkV3c0hTZC0yQnVVeV9ZeldUZVFYS2FyYTA1RWdRTjU0UmxNUQ?oc=5",
+            "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNMjNQdDQ5cEFkSHVQUERJcXB2Rll1b1E2WkpIWmI1UkpkZks2eHdQeFgweTZadVlnR3RBQmZBS2FyWFplVEMtSXREU1NrVm50MGJMVm1NTmpyTTg1M0I0T3hQWEt4Q3lkSGp6bzVDMFJpa1VLZ0dGamdZaG1mR3BjUTJTY3VFN0tRUzBpTWRKMm1jX0ZEUlhCa016T3oxOW1OQzlhcGhJN1N2WVhFRmFONTM2MHZCNUdvNVdibzduUlJjZzRQeGJTOEFuSm5KQllYT3k1N055MURiRGt3WHFGWHdkQ2tnZGxZQjZKTQ?oc=5",
             "source": "Moneycontrol"
           }
         ]
