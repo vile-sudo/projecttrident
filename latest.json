@@ -1,450 +1,327 @@
 {
-  "trade_date": "2026-11-27",
+  "trade_date": "2026-11-30",
   "threshold_percent": 4.0,
-  "generated_at": "2026-11-30T16:01:03+05:30",
+  "generated_at": "2026-11-30T18:56:03+05:30",
   "stats": {
     "scanned": 742,
-    "flagged": 39,
+    "flagged": 77,
     "missing": 0,
-    "adjusted": 0,
+    "adjusted": 1,
     "mechanical_only": 0
   },
   "moves": [
     {
-      "symbol": "WAAREERTL",
+      "symbol": "KITEX",
       "series": "EQ",
       "direction": "UP",
-      "pct_change": 20.0,
-      "close": 825.7,
-      "prev_close": 688.1,
-      "delivery_percent": 5.87,
-      "raw_pct_change": 20.0,
+      "pct_change": 19.99,
+      "close": 153.58,
+      "prev_close": 127.99,
+      "delivery_percent": 10.6,
+      "raw_pct_change": 19.99,
       "corporate_action": null,
       "why": {
-        "headline": "Order Win (Moneycontrol)",
-        "confidence": "medium",
-        "evidence": [
-          {
-            "tier": "news",
-            "kind": "order win",
-            "detail": "Waaree Renewable Technologies shares surge 13% after 120 MWp solar project win",
-            "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOa1QwQWFwYUVuVmFwWjNTb0ZjMUFreUg2Y3NCMUZzV2h6WVdNcTBqcVE4R3FIMEVucTZGRFgweDloMlM4cFhVUWs2YkpKTEU2a2VVb3NYOWNmU1dUM3dNam83dFp0N0hXTWhjdm1aTmdadk02aWxnbUtrZnl0aXoxc01VRm9LYjVPQ1Y4Nk1XMnFWbnMwLUgyVE02czRDajdxT0J5VVZvcm1RWEFSa2dNNFlSMjNpR2JJWnJqSFI2dlhvYmwwU1dFRmktZGRvUDc3LXpnS1UtMVdCdw?oc=5",
-            "source": "Moneycontrol"
-          },
-          {
-            "tier": "news",
-            "kind": "order win",
-            "detail": "Waaree Renewable Technologies shares surge up to 14% after winning 120 MWp EPC order",
-            "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNeGVwZDY0RjRKVnNYRURYZDNYd1lubGZhVkhYb1VWZi1YbUhpb0taOUVsNldBd0tGeGtBUW1YYWVJRzNMUlRKY0NlcFZENDc1YmU5M29oZWJQOWdlVUlBeEk0cVJRaEstSXpIRVdJWHJlYkdMVEgxSV9maVhnZFJuckNNckMya2FZMGw0Uko3c244ZlpfRmZiRzRHY1hzeDdyT0xEOVVVWDFBdVh3TUt0ZjdUeU1Hejg3SXhKZ2l3TEQ2YzV2UGlFN2FQYlY5N3ZXaVdsTVJpaDAtMVFZSHhxOVotSWFFVlYta2lkZDI0S25OVjB3NHZna2NB0gHzAUFVX3lxTE9FaVdJY0tXdUNKa3RuVUtUSkpFV1JlZlEyUEZTYTdZWmt6NHlsU0pEdGNZdXpIV0ltUmZiR3NkQUhuVWNQNUF6OW9ESC0xTkc3RmhYUnJVbkVobFpLQmtNRDhLWkNrWmRtX0dGWVNTbWc0dDFPNnAxTFhlOWtTWEpEaS1DZVU2NEZrb2h3TGJ5dXVqSFF2dHJibzVXTHBqSzEteGxxQUxLNnNrS0VaRzk3dVNrbzFEX0R3aDdJRk9EY21adDM1ZV9DUmpFTzZ5VG84LXlSeTBsd1FhUTBXdks1TTdBUXV6NlJqN1B2QlZMajZ5bw?oc=5",
-            "source": "Economic Times"
-          },
-          {
-            "tier": "news",
-            "kind": "order win",
-            "detail": "Waaree Renewable share price rallies 14% after securing 120-MWp EPC order",
-            "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNM3NBS3ZvMkNGdDhFVUlQdEFrVjhQRjdILUptUVhMVnpsbFh1TXVqY2k4cHNlblkzdmhNanVGN3ozY1JQVGZvYUdxYjd4a1FoVHBvRDV4M0FOVmUtRU04TnRLSC04T2dZZWRieHdfSkozbkttVmJWeHNpM1ppRjFNVExTdTRpUXFqZHluM2IyN2VIVmdlM2k4ajdNSC1uNUNRbVVUekpNRkthMnJZOTJJMWhoc0RaU0FpSlNNRmtzb1JVRk1wRTFQUDJZWmRBZ0lremNJWmFB0gHbAUFVX3lxTFBVSkc5clFqSTRQanZRS0g2eU1EdlVwT0VnOGRwR2dBTmtqNHp5dzlnLTl5c2g3RU04dzdOOFZRaGE5Vk5mNWd6ZU1oZnAzZmVQSXdacldjMk1fRkxLR1dLNE1vTTNfSWg1R2l3T0FWdHZvdjRPdHRINjJnRGxRSE5iZ2JNOGpjMXVtbWxJTmVzUVdvZVZGT0VLSUd3b1NFUzhNcFZIUmVreU1GWXRGTDY0Q25OYU1JM2VCQ3BranptR0NIaVNVaWFLWnQ4NDZWc04tc3VjZS1MOEVuRQ?oc=5",
-            "source": "Business Standard"
-          }
-        ]
-      }
-    },
-    {
-      "symbol": "JLHL",
-      "series": "EQ",
-      "direction": "UP",
-      "pct_change": 15.87,
-      "close": 345.3,
-      "prev_close": 298.0,
-      "delivery_percent": 11.08,
-      "raw_pct_change": 15.87,
-      "corporate_action": null,
-      "why": {
-        "headline": "Results (CNBC TV18)",
-        "confidence": "medium",
-        "evidence": [
-          {
-            "tier": "news",
-            "kind": "results",
-            "detail": "Jupiter Life Line sees stable margins, expects limited impact from drug price caps",
-            "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOaDFOdHBfRUFZSFpqd0hCWG9nUlRUdnpZZ1A4TlFuTjZXMmc5NXBxa0htRmhMZ3ZwdDlwLW5NUi1uVnF1MVBMYVR6MlJfYkl3ZTFsendIMFNuZGFDRVNEdVhEMkU2YWdBaWl2TnQ3YmFJcG5oeXpERkV2RklfNHVJUHN5MDUzX3BMTXNXRjdsS1FDMFI2Z0JBSFVKQ3NTY3NHMnRlUDVMdVJRa2ZDOExlSmduYU1kWnFwWTlsWEczWURZRkRWcUhoQjY4YzdtdGtQ?oc=5",
-            "source": "CNBC TV18"
-          }
-        ]
-      }
-    },
-    {
-      "symbol": "BEML",
-      "series": "EQ",
-      "direction": "UP",
-      "pct_change": 14.99,
-      "close": 2346.1,
-      "prev_close": 2040.2,
-      "delivery_percent": 13.09,
-      "raw_pct_change": 14.99,
-      "corporate_action": null,
-      "why": {
-        "headline": "Explainer (Business Today)",
+        "headline": "Explainer (Mint)",
         "confidence": "medium",
         "evidence": [
           {
             "tier": "news",
             "kind": "explainer",
-            "detail": "BEML shares zoom 17% to hit 52-week high; what's driving the surge?",
-            "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORlNiUEJrTGZfM1U3clNZaGRVY1J4U3lCU01uc0w1cGNFM0NRTllXdFZEbkk4WmoxZnlNNUVTcFhaSVJQV0c4YWlkWmtuYko4UG9CWWJzdFhlODBvaWlJSjVPNmZUOEg1U0gza1R6ZHYyRW9oelF2WGVOc05QNk5tSWw3NW41ZjNmQjlRbW5oMTRQMC1yWU9RVVpwMTJ6ZDFFaVJPV2Z0WklrenN6TGMwbS1VbWpDd2doRVJmZ0NwX05nQXBabTlQakJjNNIB0AFBVV95cUxQN24xaEtXMHgwR3JBYW42NlZ3TXFVUmJCS0VVN1FFME01SzdOb3o0WngxTGE4dG1fdi1wMXRvUDF3NmVCb29EbVNSOWVtSVU2d2FMdGJURlUtNndPMUFncjBMNmRGYjJsNWJXQU9kZGxDMEd4RmJuRmVYaFVOM1lFekVnV09UQUFya2w5b2g2MkRsU0U3X0psQUVVcnRhdUJ3dXlaVlRwZ1lEMVlha0xlTXBDYjg3UXhmZ3ZSa1FRVWJwYi16STd3aU5lX01DQ21O?oc=5",
-            "source": "Business Today"
-          }
-        ]
-      }
-    },
-    {
-      "symbol": "PRAJIND",
-      "series": "EQ",
-      "direction": "UP",
-      "pct_change": 13.43,
-      "close": 255.64,
-      "prev_close": 225.38,
-      "delivery_percent": 4.73,
-      "raw_pct_change": 13.43,
-      "corporate_action": null,
-      "why": {
-        "headline": "No disclosed reason",
-        "confidence": "none",
-        "evidence": []
-      }
-    },
-    {
-      "symbol": "SAATVIKGL",
-      "series": "EQ",
-      "direction": "UP",
-      "pct_change": 7.73,
-      "close": 393.6,
-      "prev_close": 365.35,
-      "delivery_percent": 55.67,
-      "raw_pct_change": 7.73,
-      "corporate_action": null,
-      "why": {
-        "headline": "No disclosed reason",
-        "confidence": "none",
-        "evidence": []
-      }
-    },
-    {
-      "symbol": "GOKEX",
-      "series": "EQ",
-      "direction": "UP",
-      "pct_change": 7.65,
-      "close": 793.65,
-      "prev_close": 737.25,
-      "delivery_percent": 19.18,
-      "raw_pct_change": 7.65,
-      "corporate_action": null,
-      "why": {
-        "headline": "Sector Pricing (Moneycontrol)",
-        "confidence": "medium",
-        "evidence": [
-          {
-            "tier": "news",
-            "kind": "sector pricing",
-            "detail": "Textile stocks: Gokaldas Exports, Arvind, Kitex Garments fall as proposed US tariffs raise export...",
-            "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxPaDlEN3A4dndVSk5fUi1DME9sQXdUcE1RblptVEdIUmFkSHExa2FqZ1RmSGtBSF9VMHZXaVZyYXdBUmJJTngzVUNFMkFqaVJZMVBnOWxWeWJKSk4wcTVuUmpEYWhWUHJYRzBWSFMxUXF1dVZOWks2dVhaVkdHRGlwOVQ4anU0UmtERnN2VC0tVUxKMHh6c0c0TU5aOVN1eUxQN05BaHlObENfZ0xJSEtaaElMMFZQVzhjODVxa29GLU13N2c1UEc2aG1QRTRDUjNFbGNHX1Y3bURJdHZEbWZ6MXZhRU5CWHJoalZ6LWM1Y01Mdzh1UWxsUkNkM05mQzhlRTNRY05aRHl1Y3VtZXY5MnQ5LXpXVUtzMHVQQzJkM0paNnM2R0FTS012Sm5QUEI3WnJIalVTQXJTeEXSAcACQVVfeXFMT2FLdHA1SUNUQ3JjVVUwYWV5ckh2bEowM3RaNFRER2VwRHFyUkdHdnJkN3VVYjFINWhQb080ZjVCNVFqZnlLbE51VGNVNm1wYkZ2TTVsbHk3OXBvTC1KOXd3YXNvM1pyRW5MRDNaTWxOUEZWVDBpNTdBS21vNVVtdjdhcnpnUFBiTkl4eks1WFdjUlQydWVBeDduWDQ5a1hHYmtZUDJsajZZcDBfbmJRUi16a3VMcF9uS2VkQkliVjA4ZXNlTXk2bTU0TEFiUHliR09HdjdVY21nUGJGYUxWUnZzem5LbTc5ZXpsdG9jaE92dG5XN3EzMXJWVjZabzBXbmlRVnJ4dGRHVTkwNGxMb0o0VW9aOGVtOUQxdWc2anJxUGNKenR0X196c1pReHg3YWhOY1cxSzNzcnY2VzF3WDA?oc=5",
-            "source": "Moneycontrol"
-          },
-          {
-            "tier": "news",
-            "kind": "sector pricing",
-            "detail": "Trump Tariff Threat impact on Indian stocks: Gokaldas Exports to Welspun Living - Shares that could face biggest heat",
-            "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNaU5KdGRMSlFiVmFXRjJHS1NieHpzS3gwbVEzVGx6SXBrb0FmUERkR2FqbV9aSzlNdHBMRm5sZEhvNHBMOU9SNkNLQnJVNGxlN1BmOFRLckYtVFViMVVkM19hZzNOTnhReGlZWURsekZyakUxQk5VVThBbnRKWm9sclJQV0JuY0djYlpQVGVxRC1ZazFXNUowWWxSZXVCWVE4T0g2UWlISld1NldmVDR2dHhjOXRNMmJpMEdiRUpwamNVMHV5WlF6OEd4Wlp3Q043cEw5dHZiU0h3Nkx1ZXBVeGdUWFc0NWpFUnZKMmlrSXR1blpGc3NOYjFBUUdPYUE5MlVGN1BGYVFkNnBidGo4MzJR0gGXAkFVX3lxTE9sMkJSWTJKbnFmSGNPNjNMM1Axelg1dDYxdEZiYUNHVnI2QW52X1M5MFNNWTBhaXdzV29tRFFucHNCeXZrVW53aWQ1SnF4ZU5KQXh1UFN4VWRuS0pLU0NicmxvU1RPN1hPZFQ0YUFSZEp0UVdTTkdycDVWUmJ5TGdaTW81djZTcWNWZnRrR1V3ZXVwRDNzYzQxcGVCWDlCZU9uc1UxOGlNcHpJcjVieWd4YkpYMnV3S1BESjdSc3FsTWpncUFwSWJrU1dCd3pDZEpsNjhma09HLWFFbFo3R3hhVVhYa2hTWDE4dFRnN1ZZQk9RTGJ3M2hwdkpoS1hweXJZOVhPQjVQcDR4QTRkdjBoMDdVU3NWMA?oc=5",
+            "detail": "Why Kitex Garments shares hit 20% upper circuit, gains 34% in a month: What's driving the rally? Key levels to watch",
+            "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQYm9LOXRZSUpGTk93b19XUHZ6Q2wzQTlFYXp6T05zTkg1SDJ3a3BNaDIyX3hVTG5JQzI5WHJvbzc2TnB6N2psSXVvXzlCalB2R2VOYU0xWGE1Y25nSzdoWHQzMlkxbEZraEw5RERibS1ZbVZEeG9qWlRNUXgxZWlXYXlhcjU0bVRfUVJ3NHBLX3p3WG01d2sxMGdCSHZFZ3gzM2Q1V3VTOFk5QXpfTjAyczY1NUJKa05ObmtrTjRtVlVBUG55R0xOZzZVb2N4aFY2N19YR1NvOFVuRFBjS2daZVBFay1qNW1CSmVyY3J2VmhVT0Z4Q0dPbVIzWmVBX3l6XzB0Q2VoS1hmbkh50gGSAkFVX3lxTE16Zk9wbUpWd0RLLXBiSjE1WVN5T3BBSFN3Y2Q2WENQdEN5MUtTSlltUnl6bmswekFHTFVCTlhKUWZLLXQwTVRza1RpQ25tRUEwTEQ1VFRuMnRGUkNCd3dKNVJEekdHQ2Nqd1BTcXhsajRsQ0JYTU81bGhDazl4cmVDSlVmWGlQOXdjaXRobXJ3eFRwX3RGb2lscDlzbXotOHYxdG5pMHV1RE5yNTdMY2Z0X1VfcUl4SzFEMUJCNzhMWnNzamxCVWxzS3pQN0Faam1zVHVXZ1prRTY4VGNwMlN0TWt5ZjJkRHgyNzJmdEJFdExmQlhlSExqS1JaUGt0MU1PZ3pOR0gtcHdmUG9FM0FTSEE?oc=5",
             "source": "Mint"
           }
         ]
       }
     },
     {
-      "symbol": "SUPRIYA",
+      "symbol": "IGIL",
       "series": "EQ",
       "direction": "UP",
-      "pct_change": 7.45,
-      "close": 651.2,
-      "prev_close": 606.05,
-      "delivery_percent": 22.63,
-      "raw_pct_change": 7.45,
+      "pct_change": 9.6,
+      "close": 470.9,
+      "prev_close": 429.65,
+      "delivery_percent": 40.16,
+      "raw_pct_change": 9.6,
       "corporate_action": null,
       "why": {
-        "headline": "Capital Action (Business Standard)",
+        "headline": "M&A Or Stake (Moneycontrol)",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "tier": "news",
+            "kind": "M&A or stake",
+            "detail": "International Gemological Institute shares hit 10% upper circuit after seven institutions buy 1.55% stake;...",
+            "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOZDlSVHVxRXZVVWNwaVQ1eGY4QUtfVGhNYld5ZjRiTlIxMXhVNXZvaEZndTNZLXlkdnY2TEY4RTJ4bWhadDlHSDFMNFljVjJvQmVjdDhQUFY3ZW5zdzZ5QVp3U0U0Q3E4Uko3NGxpS0lTTWRsdjgtY1lEbkJ6MEpEVjNZbWpxRFhWMi05aVk1YkhSRENpQ1d2QXNfckFhdXFLb3I5NVgySlBBUU95LWxCTE1mYU1XVFhHbXFYcUZFTGg4d3pydGZGWjROenNaRm9SdG5NbEhpb1NmR0QzQjUxYmNsYVBHRmkyN3F2bE85SnNNUm1OUGJDU3BldUE1QS1uYUZ0MHFjWDZwYTBUd010QjZvcXdRMThSY05R0gGgAkFVX3lxTE5JdU0tNHNGVU5EYnlEeWMwR0UwdHBiNndiX2QxRzI0TDJxa0V6dW1Ydm4zSk1aR0N3VnlzcFdIYVZ5SGlqMGtSQ2cwajZCRHltNUdUc25uWEI0aFRlVDhucGdHZm5lSlhDWmUwTWxwTG5rTERlNEZCT1pWd3QxUmthZ2VEaWNnQ2ZGUmpYV3l1ZWVySW5abDJ1WnNIRF9LcXlUT0prYlkwTFZhSll5WllHbWdMUUNldFZINWpxVjNtdXNpOGduNVZYTU1IbjI3dTc3WTBMNzAwSFl5N01USmVRU2d0NWdtdkdqbmJrSFJtWDBSb2JtXzl1OFZPWVE4R3RyNFhsa1ZQSDRCSklWUjhac3YtYnFQYmRsYUp0aUdycQ?oc=5",
+            "source": "Moneycontrol"
+          },
+          {
+            "tier": "news",
+            "kind": "M&A or stake",
+            "detail": "International Gemological Institute achieves MPS as Blackstone sells 1.55% stake to Stallion Asset, Old Bridge MF among seven investors",
+            "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNeXVNUWVlR296eFNJMndrQk1JV1BhQXd0SlFFUk16ci1qWFpETjJyM2xURGRlelRFZWxfMXFhLTIwWUpGbmYydEhBR3RpNUFoQ1VIdmhfSDBRQXdKTDFHWEZYdWg5amw5TXF4WWFRZ01vQzJ6OF9vcjh1LWlRYnVEQ1NvcHVLNWhsQldjSU82aE5RWWJVQnJtMERRcDh3ZVBXZ1FmTWp6UFAzamVobGtidU1LakZBVERSSjNDZU40eGJQX1VPOTlDbThKM19ScG4wRUNEajlSUW51QVI0Tl9ROFpfcTNsWVpkWDVBSGVuRG1MWkQ0NEhPNVFrN1FBcTJKSUdSanpjTTcyT05BT0h3T2ZCR3I0TXdkbGRrX1RURnh5WkhkRXlvdEhR?oc=5",
+            "source": "Moneycontrol"
+          },
+          {
+            "tier": "news",
+            "kind": "M&A or stake",
+            "detail": "International Gemological shares rise 7% as promoter proposes to sell 1.55% stake",
+            "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPV3dBSkNVQXVIOFdlWU5HS0NlNmp0ZGdfakRXTEVybF9tcDM1a0t1VUVXeEZaVlF1Q25hQWhtQ3FPakFfVFo4d3B2eE1nQ1NPME9BcjJTNnhuVUxoU2lZbzAta01LZzV1eTd3SjZEb3BjblY4VFZvVjQtcmhUYldpOGRISmJRYlh0elpWY1dad1cwUko5VGF6ejJMNU9BY1hkQTY3TG5mbTA3ZVFTTjJHV1JwZzRndFpHUENWWjgyYkVMZWduV2d4Z1dNNWZyQU4zRl9nUkpKOUVIajV00gHiAUFVX3lxTFBqTVdYNHlJeFV5bUFBYlYxRG9nTDJ6SU1yZGMxVVZ0SzFLWHJlVHdQUmVzZm5jRk1hXzJLVkhSVzJKN0xNdGl0dXU4V3c5MmtmRkxlRHBwMUJpZFJiZkxXMUY1by1rM2g2ZTlITGF4XzVVdEVrQXVrbkdmRTl6YUlEOVdhSWgwd2I1R3ozblhzX19zbld1UTJMenltQmlJYzB4ekpFMWpRQkhRNTZ3d2l2eWEzYkFVTENzbXlrZkpvdnJLenBxVE0tNFdTQXpEMFowc0MyUjF4T3daNURIdjJ6MHc?oc=5",
+            "source": "Moneycontrol"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "ICIL",
+      "series": "EQ",
+      "direction": "UP",
+      "pct_change": 8.45,
+      "close": 641.6,
+      "prev_close": 591.6,
+      "delivery_percent": 10.26,
+      "raw_pct_change": 8.45,
+      "corporate_action": null,
+      "why": {
+        "headline": "No disclosed reason",
+        "confidence": "none",
+        "evidence": []
+      }
+    },
+    {
+      "symbol": "BOSCHLTD",
+      "series": "EQ",
+      "direction": "UP",
+      "pct_change": 7.99,
+      "close": 53100.0,
+      "prev_close": 49170.0,
+      "delivery_percent": 33.95,
+      "raw_pct_change": 7.99,
+      "corporate_action": null,
+      "why": {
+        "headline": "Capital Action (Moneycontrol)",
         "confidence": "medium",
         "evidence": [
           {
             "tier": "news",
             "kind": "capital action",
-            "detail": "Supriya Lifescience shares soar 9% as firm to mull first-ever buyback",
-            "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPME51d1UwWFNtZnRpM19pY0dzUzFjd0t1Mm9VVTNJOENzeUZGaEdBX2hSVE5GTHN2ZnFQSmxjVUV5ZU1aVi1IamxIRXhIMkoyYnFsM3dfdW80NVhwNTczTGowTXd3bHF3NUJkVy14TllYNy1oQjNzSGd3TDZlNG5BU1lTWGEzaERlU3VVUnB0MkZyQVczcVI4VmRYNzNmR2tKXzQ2SEVGSlFZbWJJUXFqb2hJMy1qX1dPd0lEWVF5SXdIZHdENHc3aUp3WFc2bFhKLUFseXNsc9IB3AFBVV95cUxQcWo1a084SnRkOHY3WldJbDlDNTBwZlFEZVlxQkNrLS05NHA1Q00zUkJ6NU0zSm9GandIVy1qQWxkX0hjZWphOVNuZDNLRHdpV0p0Y05IVklhTkVpdEdpR0Y1bW9DblNpcDlxRlE0b2R0S1RManpKZmJiT182LW5fTXFMUllWRVYxMG1iUUh1OGZvcGw4cGR1NWtya2hFa0puWWkyTjN6cnhLMHpMSjR0THlWQUFUUWpBZGtzUTVoNmtDTS1hRV9DVzR4cERyQTFwZ2V6UzZiOUxRYjZN?oc=5",
+            "detail": "Bosch announces December 23 as record date for stock split, bonus issue",
+            "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPb1ZMQ3NyVXN3QmtlVVJfRlVJS01IS1JGc3cwR0hFTnQ2NlZSU2hrX3dJVl9yZlJidXE1OWNRWElWUnRYbVRwLXc2eEYzMnBOLWJ1eW1YcExRSnkzQ1AzS2FwZWN6M2s1TFpBSlRtVjE5UjIzNlZZVnREb0gteGNqWU5MZ0xxY1l2U1NMOGJVT3V0endwbW9Hd1FyVkJlY1lwaHlZOGtvMkhlRjJ4ek9KWW1GTElZNHM4WE1ya29Lc0swMVpTUnNjbUdfQzVIVk02?oc=5",
+            "source": "Moneycontrol"
+          },
+          {
+            "tier": "news",
+            "kind": "explainer",
+            "detail": "Bosch soars 9%, hits new high; stock rallies 87% in 8 months; here's why",
+            "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNUmtKSmdpWTExVWR0bzR2MzVDRjRuOVMxMHdxU0dYQnFOLTZ5d0M5SmtXQVpUZVlOaTdtdElKbHdwN1JSc3VTbnRIRTdEakphSjk2dk9jNngxTzRUUHRERFowQlZMbVpKWjZ5Y05aQU9FUk5Tdk5YdXdDTUlvZkRIVGF6Vk52cXljc1pPX1drSGVwZUNPd3NQQld4SjZDcnBoOU1EckY4NnJmSHo5ZTRWcXQyRDVmdzNuQk95RmhrUkdHRkI1RTROU3BMZTI2dzRaOVpBWkdXTWVpOWpmRVNj0gHkAUFVX3lxTE9oNG9VaEdNVnY0cmEwZXl5VmpXOF9fZ3poRHFnYlNLVUlpZFlIRFpXTEFIY05XSmJZczNraWZyWjlHdThuVUxhVkpsSzRGcWRTWEFiRFZLemZzdGlaa0hWUWw2cFVsa216TDdiLW1FRGNkdXk4LVZCZnlIV0NBSm0zN18wUnlwWkRCVkd3c3pxNWhJa2dlN3dmUVdzMWlEc2M3UXF1SGhlSmh3OF9MTTc2VlBodjBFU0t0RHZwZlctMVctV2ZsMDV1MWdraWs1RTlNMEx2dXkwWE8xdGRtclViMVdPYg?oc=5",
             "source": "Business Standard"
           },
           {
             "tier": "news",
             "kind": "capital action",
-            "detail": "Supriya Lifescience shares settle 7% higher as pharma company considers first-ever buyback; board meet next week",
-            "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQbHpTSjlmNTQwS084aU83NHQxM04wS3owLVNQLWlvNW5mb0VCMmZMMTg1RkZvQmRrNE5xdWhSZ1NBQnM0cUxEanVNeWI2aTlSVV9VRVJIOTVtdnkzQmFsWnk5SUZtSkh3bVpZYTRnSFIzeV9maDk0YzAtMFpVYWdWUUxTRl9jWko3RnM3MGs5WUpfTTFacEV6cWhkT3k1ZTF6RlBOMENrNWljR0NPaGtGamI2R3VaMURFeDdCSHVmVnV3dEloWkwwa0NaR2tKMVh5Wmc2WUM2WDg4SFZUNnN3SW92S19YeV80WFBCWDhvdUx3U3ZheDBxWDhYRkpyQnVob2dEUnJ3?oc=5",
+            "detail": "Bosch shares climb 9% to hit all-time high as company sets record date for stock split, bonus issue; stock...",
+            "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQWnI5eUdwcE1FUkRIcy04ZFdEMU1DVDIwLXhrS2V6MWV1dWVQSlpodjVDakRLaWVVYVZqandRM3dFZFNWTHk3RlVmdVBXWnZjMVZxQTZJdTlIdmJXV21MRFQ2bDB3N2ktTUJITWFCVHRlakloOW91MnNCc25tNkN6Mk1adldkOERZT2FoNEVrR2gyWlJHNG01cUVaZXJfb2VQUlRPTlNMWVVrYlZnSDliUGh5eDg3cEVva18zNnNraVZZNDdpOWdtamhnNklET2lZM202Q3lpTWcxZEowdWY2ZkptaktYTDlBbmhLYmxoZEhEaFFXbmRQT2VRUUFtVWRjSWNEaWM1aDJoRVRjUFU00gGUAkFVX3lxTE5aNHBINHNNSWY3SUh2VjVCdjNvZmtzbDRWdkpXRmlWVlQ2clV2d0pmN0xYdG9qYUVfcHpfdURRSkxZN3RlQnY1bkR3MkZJbGhBN0hVVE80WjdNZDI1LVVKMUYxZGxkd3lYNkFuRk16RmtwTE0zSXJvc3pmWV91eTRYcHBmRHlUd0tVeU1LSnpDN3JNZnVDdGtSZ1p6VUg5aU9fLUJ5d2hwdk1vRUdyMGFGWDZvVlRtMTJqQUdmOHFJT2JrYmFFRkR3UTZnY0lvS1YxOHNVZHVCenZzU29ISkFXd1V1d19QY1c5N2U4UEs3VzIxX181RDRfVlAzd3FDb0xoM2Y2RkZHd1Btd0NXVGsxckdfNw?oc=5",
             "source": "Moneycontrol"
-          },
-          {
-            "tier": "news",
-            "kind": "capital action",
-            "detail": "Supriya Lifescience to consider share buyback proposal at December 2 board meeting",
-            "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPZzVfR3Z1akxlRElCRTJOUWRyOS1ZVGFvbXFnbExicC1LeV9EYUQ0TV9XY3Qxc1lkMGNlLVQ3VDlETHphTUU4QWdSRTQwVTZHTnR1TmYzeFlzUGNwcU9HajFGc2c0ZXNrMHFYOTRGVUlyMmhEbUtjSEd4Mjk1Sm9VaXd4b3Vta25EWmh4N2dSa1FBQ2ZYMWtrX1NpS3pRNDk5MVUtTUhIRk5wS1RvX3RJMm9JbmJkYTFZd2Y2QVprTS1MQms5eGw5RXIyemx1a3BielZjRk1SV2Y2NWJmQW1Z0gHkAUFVX3lxTFBadVZaNFJPMi1lTHdxV29HLTZGZU1qMmdMQ0lYbUpvWGJNQ05PZWR6OVlqWGt2NVBpZ2d0UXdYNDdXVXY2Zk5aRmhQTmRURjlIb1dsR1E5MGUwN0lsZVVFTHpUNTM2YXFNZHM1N3NnZ0J2Nk56aHZQMUQ0eTFiX3J0THJuckJxa0xpSVlJVDg1M3UyMC1VdWhBTGdNRlF2QUN1NlRxRUNic0R2TUVsOE43cGJFUTM2Um1OYlhkVkdOeVlBZUkyZ1lEZ0VXMHl6WFVDajRJdEFHTE43a0Q4SjBxcHpqdg?oc=5",
-            "source": "CNBC TV18"
           }
         ]
-      }
-    },
-    {
-      "symbol": "AEGISLOG",
-      "series": "EQ",
-      "direction": "UP",
-      "pct_change": 7.16,
-      "close": 1297.9,
-      "prev_close": 1211.2,
-      "delivery_percent": 32.22,
-      "raw_pct_change": 7.16,
-      "corporate_action": null,
-      "why": {
-        "headline": "No disclosed reason",
-        "confidence": "none",
-        "evidence": []
-      }
-    },
-    {
-      "symbol": "ANUP",
-      "series": "EQ",
-      "direction": "UP",
-      "pct_change": 6.81,
-      "close": 1721.7,
-      "prev_close": 1612.0,
-      "delivery_percent": 8.26,
-      "raw_pct_change": 6.81,
-      "corporate_action": null,
-      "why": {
-        "headline": "Management Change (Scanx)",
-        "confidence": "low",
-        "evidence": [
-          {
-            "tier": "news",
-            "kind": "management change",
-            "detail": "Anup Engineering appoints Vishal Begwani as CFO, replaces Hirapara",
-            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONHMweUVNeE9la3FBcnpUNkM5eHpZbnY5OEVMUmFiXzJ0TjQxUHQ5Z2NNTTI3aU1raTVSNUtZOE1kNWdRSkNVak5mRE1hUWFHaHlxQ0FQaEctdEN5SlJwZUNUU2x0S29SNTIzeHdnN2N6Qk5NUFZyc2c1Qm01anByTzN3SU9hS1R4dFRNX3hfakNvdEktWXQ3RWhDa0ItZkxiMHJ1NA?oc=5",
-            "source": "Scanx"
-          }
-        ]
-      }
-    },
-    {
-      "symbol": "SOLARINDS",
-      "series": "EQ",
-      "direction": "UP",
-      "pct_change": 6.58,
-      "close": 19450.0,
-      "prev_close": 18250.0,
-      "delivery_percent": 34.69,
-      "raw_pct_change": 6.58,
-      "corporate_action": null,
-      "why": {
-        "headline": "Explainer (Business Upturn)",
-        "confidence": "medium",
-        "evidence": [
-          {
-            "tier": "news",
-            "kind": "explainer",
-            "detail": "Why did Solar Industries shares rally over 6% today? Here's what's driving the stock",
-            "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNYzdPeDYtNU1mSDV1MGFVanRHaDFhYjZ3VW05RHhwZ0FPelo3ZTY5blNPUjVLNW1LVWdwOW44cV9EZlNDN00zUFhWajdpdlZ4VlBWM0lqYk9naWF5Y29NaWZlWnVZRjhrV1o0NUp0ZkFlWGh4eDE2eDBMZnhBUm1XT1A4RjNYR0NUaHhrdXhtelpiZ1NlTXBmbHBYYjRJSmc5U3hCYVp1dHlZVlctUWhKeHhGdEFqMk1WNHAxZw?oc=5",
-            "source": "Business Upturn"
-          }
-        ]
-      }
-    },
-    {
-      "symbol": "JSLL",
-      "series": "EQ",
-      "direction": "UP",
-      "pct_change": 6.32,
-      "close": 326.6,
-      "prev_close": 307.2,
-      "delivery_percent": 13.07,
-      "raw_pct_change": 6.32,
-      "corporate_action": null,
-      "why": {
-        "headline": "Management Change (Scanx)",
-        "confidence": "low",
-        "evidence": [
-          {
-            "tier": "news",
-            "kind": "management change",
-            "detail": "Jeena Sikho Lifecare appoints Raj Kaushik & Associates as cost auditor for FY27",
-            "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNV2VLdWpkTmlaV05sYTZFclpHOU1KQkFmRmlrU3gyREJVMi1aakpibWE1RnBPNGRERFJHeGIzbXVRSFQ1MXRHY1ZuSXk3bGVpTDd3cjRBNVVwcjdVNmN1bnlaN2l3dHN3eE5OWGRMNVZJamhJcWM3blhCWnVTaG4yT3lpQ191TEFqZ1BmTmNiTDdBcjBVa3dmUEFtYmloMmJQZnZhY2ZKSnlRRjhmLXFQWFR4VUUzOGZ2anhFbUJkQ041dmFjU0E?oc=5",
-            "source": "Scanx"
-          }
-        ]
-      }
-    },
-    {
-      "symbol": "TEXRAIL",
-      "series": "EQ",
-      "direction": "UP",
-      "pct_change": 5.76,
-      "close": 124.85,
-      "prev_close": 118.05,
-      "delivery_percent": 29.14,
-      "raw_pct_change": 5.76,
-      "corporate_action": null,
-      "why": {
-        "headline": "No disclosed reason",
-        "confidence": "none",
-        "evidence": []
-      }
-    },
-    {
-      "symbol": "JUSTDIAL",
-      "series": "EQ",
-      "direction": "UP",
-      "pct_change": 5.72,
-      "close": 688.05,
-      "prev_close": 650.8,
-      "delivery_percent": 14.69,
-      "raw_pct_change": 5.72,
-      "corporate_action": null,
-      "why": {
-        "headline": "No disclosed reason",
-        "confidence": "none",
-        "evidence": []
-      }
-    },
-    {
-      "symbol": "AXISCADES",
-      "series": "EQ",
-      "direction": "UP",
-      "pct_change": 5.28,
-      "close": 1899.0,
-      "prev_close": 1803.8,
-      "delivery_percent": 49.97,
-      "raw_pct_change": 5.28,
-      "corporate_action": null,
-      "why": {
-        "headline": "No disclosed reason",
-        "confidence": "none",
-        "evidence": []
-      }
-    },
-    {
-      "symbol": "AHLUCONT",
-      "series": "EQ",
-      "direction": "UP",
-      "pct_change": 5.25,
-      "close": 535.05,
-      "prev_close": 508.35,
-      "delivery_percent": 42.89,
-      "raw_pct_change": 5.25,
-      "corporate_action": null,
-      "why": {
-        "headline": "Order Win (Hindu BusinessLine)",
-        "confidence": "medium",
-        "evidence": [
-          {
-            "tier": "news",
-            "kind": "order win",
-            "detail": "Tech Query: Mazagon Dock Shipbuilders, Inox Wind, Indian Hume Pipe Company, Ahluwalia Contracts (India) \u2014 What is the outlook? Where are these stocks headed?",
-            "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxPQ3ZvOEFLNnlrZnB6WFh2UEFBZWZiN0EtTnpQOHRwdFpjVGo1eXJwXzVXNExweTR4dTE1anpab05sc3I1UUI0cnRhZzE5ay05OVN2cEdodng0aFJEWXp5X0Q4bi1Ic0R2cnYxV2ZUUk5fZXE0NWdSN2ZWQTZmZzc3MmJYQmlPd1l5OEo4ZGJOcVpiMzNtSmdNQWN4YnB5VzZyVXo3eEhHUEYtSWVuRXE5RlRYdnZ2dC1NMF84QUpDcklNcC1QMGdUX3FpYTNhS0kzVUN5YXdiQlBkZnIzOWpnYXZqM01QdkwxMUpSYjFOOUg5bWlNdU1SQnZlWGtGa3g1WTFTd3lTSTlPOEwxUjVtVDE4dUhHNmxZRHkzUDkwcWgwRDZjMkliOElsVTBkc3d0LTNUNnhUMHpaQjNmaVZXTWtYR3FTSUxIT2xMZG1mSkdheE3SAdoCQVVfeXFMTnlBRHRiNkFqWWgzUlJoYzY1V0xrZHpYOWNiQXRLTTF3QV9EcFR3cnJkeEptVFVRb3U0MTZjTU5qbFpBbHhJd2E4MzV6YVRlT3E2Qk1JdUJkVDUxWnAyY2ViWDBhOXA0LTAzQUxMSjRJeUxlcFM0OEFnWGp5R0ktcHNOSmZ1aUxiN2RNQkNGZDc4Szd0MjNqVTYybXVrOFEwRlZpWmp6R3F2UldRd3NSejBlMW1GalozcUFOY0xHQmU2cjI3LU9Zbi02MzdXN01iNEgyVGNnREZkcC1sTXRWUU1sTWtFM29RUXhhRlFKb2thLWpCV1VOWHBkODlvSUxvZnNZUE5FNUh5UWRQYTRwV0dpaTVNMnRjUFhIWjFTdUM2akhBc0FKd0lOZktLbzdHWUlpVmN3WHIxTkRYWVpncFN0OU5TZzROSGxJNnA5SGZNVjh1RUxDaU16UQ?oc=5",
-            "source": "Hindu BusinessLine"
-          }
-        ]
-      }
-    },
-    {
-      "symbol": "ROUTE",
-      "series": "EQ",
-      "direction": "UP",
-      "pct_change": 5.06,
-      "close": 434.0,
-      "prev_close": 413.1,
-      "delivery_percent": 21.94,
-      "raw_pct_change": 5.06,
-      "corporate_action": null,
-      "why": {
-        "headline": "No disclosed reason",
-        "confidence": "none",
-        "evidence": []
-      }
-    },
-    {
-      "symbol": "PARAS",
-      "series": "EQ",
-      "direction": "UP",
-      "pct_change": 5.04,
-      "close": 1302.6,
-      "prev_close": 1240.1,
-      "delivery_percent": 31.14,
-      "raw_pct_change": 5.04,
-      "corporate_action": null,
-      "why": {
-        "headline": "No disclosed reason",
-        "confidence": "none",
-        "evidence": []
-      }
-    },
-    {
-      "symbol": "ANGELONE",
-      "series": "EQ",
-      "direction": "UP",
-      "pct_change": 5.03,
-      "close": 376.0,
-      "prev_close": 358.0,
-      "delivery_percent": 35.85,
-      "raw_pct_change": 5.03,
-      "corporate_action": null,
-      "why": {
-        "headline": "Fundraise Or Deal, reported by NDTV Profit",
-        "confidence": "high",
-        "evidence": [
-          {
-            "tier": "filing",
-            "kind": "other disclosure",
-            "detail": "Angel One Limited has informed the Exchange regarding Allotment of 235310 Shares.",
-            "url": "https://nsearchives.nseindia.in/corporate/ANGEL8896_27112026143011_Intimation.pdf",
-            "source": "27 Nov 14:31"
-          },
-          {
-            "tier": "news",
-            "kind": "fundraise or deal",
-            "detail": "Ionic Wealth Announces Rs 177 Crore Fundraise From Angel One To Ramp Up Growth",
-            "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTDBGSllhN3RVd1Z0SzBjM1liWmZoZnEzT2taYURtaUxORW91T2pjNzF2b3dvNmRHZWJMSGlfR2RVQ3dnRzQ2NFBFVUQ4X1FXMnhGM3lDOEM2dGVsZWM4SWFkUTI5bEUzNncxRThmaXlaT19FVmRWVHZmZTIyMzEzOEFlSVdudzYwSU9WQnctUVhhSksxaDMzMDdxNU9YMFpUT0UzLVU3MFJIT05jZ28xaGl5TUVVM2J4VS13UzFSZTjSAcgBQVVfeXFMT3VKV1BpTGVBV3pnMGtHWVd3X3NGNGdXZmFkTE5FMHBYR2pnUEt3X0xZM1hkakN2WEVhbHAzZkEtWXpxczhDR0dqT09QbE1ZQ1JpM0JfdF9DNUs2Z1Y4eEZQZ1I0WDJIWkp4Y1BZUGZ2VzRZVENEOHVZcXlGMmxPMUVvdWR3MGpNY21RaG1iNDgtQkhPYlp6NGszS2dGcTJ5LVh0aV8xMHR3dXpjbHFBdzhzQXNsTENSZF9UclNvVVdSYzJNc05ybUw?oc=5",
-            "source": "NDTV Profit"
-          }
-        ]
-      }
-    },
-    {
-      "symbol": "TTML",
-      "series": "EQ",
-      "direction": "UP",
-      "pct_change": 4.97,
-      "close": 33.81,
-      "prev_close": 32.21,
-      "delivery_percent": 8.06,
-      "raw_pct_change": 4.97,
-      "corporate_action": null,
-      "why": {
-        "headline": "No disclosed reason",
-        "confidence": "none",
-        "evidence": []
       }
     },
     {
       "symbol": "CUPID",
       "series": "EQ",
       "direction": "UP",
-      "pct_change": 4.96,
-      "close": 389.5,
-      "prev_close": 371.1,
-      "delivery_percent": 43.12,
-      "raw_pct_change": 4.96,
+      "pct_change": 7.82,
+      "close": 419.95,
+      "prev_close": 389.5,
+      "delivery_percent": 30.4,
+      "raw_pct_change": 7.82,
+      "corporate_action": null,
+      "why": {
+        "headline": "Explainer (Mint)",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "tier": "news",
+            "kind": "explainer",
+            "detail": "Cupid share price soars nearly 300% in 2026: What's driving the rally, and can it continue? Check triggers, key levels",
+            "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQbEt0V1U0bDZxWmt1UVh1QzhNaWl4WURJcnMxSWhGVE9kd0ZNSGRQN3ZVd282QWZMeW9SbUpSOXBfN3R5QVdlQkhDY2tKamIzSV9NNk01Z1FTTDMwUXhEakFzUzI2cktiZU5GWFhLeXRhNm9uNzNUckJkb2paelliMG5JVDBiMHJCQ2I3Yl82RHlrUFRpaWM3Nm02UDRtX0pjWFBwa0RhcmF0QUlLYnI4ZjUtRXJEYTVkbU15MTVYaFlxb2thdnNGNGRPRTdFYl8zTXUzZ05WeGpxVDJzTmVWd1N2X0RTb2JNWXMxbnhONDNUT00zazdPZ2lwNEdFQ0pGOWczLXpCeWlmYWdZQmU40gGUAkFVX3lxTE1nQXJZd2pzZEh4X2VoUlJsVkpkN1hxeFJ3ZWpsSmJsY0QtaUF5R1ZUWnhmN2dYMG5nUlRldF9HZGZ2SFhuRDNGVTFIUGxIVXRjMGwycEQxZGRhYjVIYzFIMERJTDdobWVpd3JBeVhlc3dNUUdPTExqTWswZ1gxV2JmSmMyU1hvR25qdWxfX01oekU5MkwzcklBNlE4N0RjM2NXMVhETVJKSXpDaW1CRVZmM25STmIzR0t4a0dGYWhvRFRrbk1mTXVoczFQRVdCRTkweUtfelVjTF9rSGYxM2padklBemc4UV94VDAtRVFGTmFYclZJQ2FEdVRNZXRlUk11RXlqTTRsbkVfWGp2NnMtc3o3ZA?oc=5",
+            "source": "Mint"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "AVALON",
+      "series": "EQ",
+      "direction": "UP",
+      "pct_change": 7.8,
+      "close": 1981.4,
+      "prev_close": 1838.0,
+      "delivery_percent": 47.45,
+      "raw_pct_change": 7.8,
+      "corporate_action": null,
+      "why": {
+        "headline": "Broker Action (Moneycontrol)",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "tier": "news",
+            "kind": "broker action",
+            "detail": "Price Action: Zydus Lifesciences slips on USFDA CRL; Syrma SGS, Avalon Technologies gain after JPMorgan upgrades",
+            "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOX1A3Zk5XMmgzR1FhLWEtRHlKUUlyS2g3WHpwTUxObGVqa2NlUnBjSHBLZ3ZFaG93T0IzTE1vQWhLSllFcXgzWFRmaUtqVjVidnQ4Z1ZFRVRwZGM4SWsyeVhfR1IwajFsLUxLbTFCQ0VuUlBhRTFDdnZ4STFERExUeGQtNXhCMW84NVFxb2JUc09venk1WHVoSnExclF3QmpfckZFaDFNQTF3QlJYYUY0YWVzb2F1bzJHUUZmV0kwMDlxVjNjVEw1bDdmc2g0S19VR2RuMVJDcm9CeVN6Z2h5MElCVTZWT3JKSHZ0dWN4emxCS0c5aHN5RE1ERUZLdVZReHZV?oc=5",
+            "source": "Moneycontrol"
+          },
+          {
+            "tier": "news",
+            "kind": "broker action",
+            "detail": "Avalon Tech, Syrma SGS shares jump after JPMorgan rating upgrades; check details",
+            "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNa29OaXBySDlMSm5rRkEycVd4WExYRk9nU0h1M3lTVkNpMWNLckdVZExkSFk5TXlKM1JvMHZuQUJHaldBRF8tMVgwQXB5UkhJdWdDWXR2WWJaVVg3aWIzU3I3U0drNXNfV3BpRFgzemdqSktreEtvS3l5Y2ppNDF4V1BrZnpZQlhUbE91NzE3X1ViendsdkM4U05YakNTTzdxTmxjMTVOal9VaUJROVNKNXJER1Bjc2pUUnEwTjE3V1FtSWJzSVpPTnZaa3NwOHlTaTI4U05DcktVWVl0WGh30gHkAUFVX3lxTFBrUlZZcWpvbVFydkpqTVpuWDBGck45YS1uS2JpdFRFV3VnRW1uMWhGLUg2RzhUbjJNWXJtR1FvUGhOWFFOTGtvMmVYbUtxQUI4WHVHU3hmeTdCWWNTLUlVcXF5ckl2RzF2ZWVxVFRrT0lTakQ4eHBnNklkLVYwVkNUVWE1a0kwYkg0ZGNZMGktcU56ekhKbU81Vy1GckNqS1hkRFdXLThybFhtb25JcFEwaUFEWXZvald5VmJrZ3lkWnJScVg3S1ZDVFR3WDVqRmdyckpVN3ctUWxJd1Z2QksxVXFoOQ?oc=5",
+            "source": "Business Today"
+          },
+          {
+            "tier": "news",
+            "kind": "explainer",
+            "detail": "Why did Avalon Technologies shares rally over 4% today? Here's what's driving the stock",
+            "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOV3dvcXpMTDk1VGFYdjZMcmM2SlhPMWdjTWRhTkc3WDZMaURPZm9mZGVISmE5a1Jza2RjSEphcFlnR1Z2VTFaNGNpVWtIaEdldEJyUkwtamRheUVBQTZ0ZE40blA2dUwwMzBDeUgxV2hwQVZwNFFJRTY4eE4zM0FzcE5RWnpaTXV4MmRXUDkyRUJGWk1JQk96dVBqQTV6VTM2RHNHM3VaYkZYSDhaMWNaUk9ZWENrVGkzNEpOXzRyN0Vvb1AzY3ZV?oc=5",
+            "source": "Business Upturn"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "PARAS",
+      "series": "EQ",
+      "direction": "UP",
+      "pct_change": 7.47,
+      "close": 1399.9,
+      "prev_close": 1302.6,
+      "delivery_percent": 27.73,
+      "raw_pct_change": 7.47,
+      "corporate_action": null,
+      "why": {
+        "headline": "No disclosed reason",
+        "confidence": "none",
+        "evidence": []
+      }
+    },
+    {
+      "symbol": "ENRIN",
+      "series": "EQ",
+      "direction": "UP",
+      "pct_change": 7.42,
+      "close": 3332.1,
+      "prev_close": 3102.0,
+      "delivery_percent": 27.6,
+      "raw_pct_change": 7.42,
+      "corporate_action": null,
+      "why": {
+        "headline": "Broker Action (Business Standard)",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "tier": "news",
+            "kind": "broker action",
+            "detail": "Siemens Energy surges 8%, up 5th straight day; brokerages remain upbeat",
+            "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPV3hjUGNJVURYblNkYWVwNjBNOERxZFZyN2dHdHFvV25DcXp2Vk1pRGVfX0w5QmRwWTJBRTB3ZE9BTUxBbXNrdGZya0tXSFJMQnU4bko3RVVtWmE3Uk5KZ2p1RFJjWlhmYzQwMmNKQi1GSVBjNGJqT0hwVDV3TjM3SHE0ZGgwczVOelR6U0tseGd0d2V1dW1aUGRmTGhpd2w0LTIzUVVVLXpzSGtBbGl0Ty1vVEdjUkc1aEFfRFh2bUJZOWRFN0IyWGlXU0FCT3pw0gHWAUFVX3lxTE1VRXMzNlpDRVU5NzVsc2RsNFNZYkoxa0JoblpuSFZWWkNaVzJ5UDViUno4d2RFQUFVRG5TSHVIZk9sUTB6NXdlbkdKQWZkVjdzdWQ3aHZka2hob0k5UGFDSnBOQWl3Q2N5bWRKOUVPdEZsRHViamdpOHE1UVc4d2o4UzNSdjJhUFIybkg5YnlZZjNQeFYwUXEzeHF3YklLbGdOaHJHYy1aa21LNzhfRV9GY1VMZndCRElad1U2UjNBV3JoTElNRlhNeWtFaTNUSlFEZlFVc2c?oc=5",
+            "source": "Business Standard"
+          },
+          {
+            "tier": "news",
+            "kind": "order win",
+            "detail": "Siemens Energy India shares surge 6%; strong Q4 earnings, robust order outlook drive bullish brokerage calls",
+            "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPc3BhSDVuZXVGZkxibjFDOHNIZDB1ekNiOEMtelhwZk5MR0V0Y0Q0WFRDNk43NUpUcUdybkVxSGtSVmo2ZDBycEdmQmxFSWwzV0VRN3p4RXdkOFpuRFdNMUE0Q3l6Tk1FYVBwVEZnU0Nnc1dxVy1IUy1nN0J3NUV6cHFxOVYyVTQ3VmFjNkJkMnZ3VXV4Y1VUTDJVYkI3aGc1T2JBRHJRcVBBTWFDT1RrWmZWbXJwcjI4MEN5Nll3Sm5GcVpnN21ST1BNMU1WN2RDNV9nMUJfNXRYdmdRRXQ0cV80U2xxVGxWQkVSMjdOaWJPNmVPQTlZVU1Vem9xVTVhUE9QRQ?oc=5",
+            "source": "Moneycontrol"
+          },
+          {
+            "tier": "news",
+            "kind": "broker action",
+            "detail": "Nifty 500: Siemens Energy India jumps 7.5% on brokerage upgrades; HEG hits all-time low despite Buy call",
+            "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQZko5b3Fxb2U4SUd3NFA2a3VjbDNhdzVBQWVQekZKT3BKU0pISW1xWTJhVFBtS3hhVXI1ZUVnNXJudnVtYlRMRi02c0Vnb0o5LXdOUHIwRnlfdHJTWXU1TlBvTFd5ZWhXSVJ5NWpzbTVXUFBqRE1odFlCYnk4SXZoTHBxU3duUUhuWm9VYzdya1Z5a2RLd2NIR0lQLUtJcUNwX3JBNmo4MzI0cjhmZlgxcHpxa1RDUTdUSGJEeEpUbzd2QlM4MVJKOVBBZld3dnJ3WVB6Z3BuWTRsa2RvZ0tHcFlCYzFkSDVfcnfSAe8BQVVfeXFMUHVRc0hpbDByX3pjVzhUaVMwY1p3X0Vkd0VkZ29tNmMtQVhFYjJHM0FWa0VDXzFVR2RCdzVRWElMVElheHctVEo1WFJaeUtoZUtodWpqVElJOFhvQW9rSUZrY3Q5bmNBNkFQS0N5cVVYY05tbndGVzhVX3h3SzIwSjFnWVB5ME96SUlGbFhJQTh6M3hxOUZWem1NZzhlYlpXUl9iMVVEOGZuRVdGemdhWW5LNGJGX243TFJGQWlad0J5N2pCWkNtU1NncTBWSmI2TUUzSWt0QWdRb28ydGV4OHE4dnBwWkFYMTlXeWZfdWc?oc=5",
+            "source": "CNBC TV18"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "GODFRYPHLP",
+      "series": "EQ",
+      "direction": "UP",
+      "pct_change": 7.4,
+      "close": 1930.0,
+      "prev_close": 1797.0,
+      "delivery_percent": 10.78,
+      "raw_pct_change": 7.4,
+      "corporate_action": null,
+      "why": {
+        "headline": "Explainer (CNBC TV18)",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "tier": "news",
+            "kind": "explainer",
+            "detail": "Explained - Why Godfrey Phillips shares jumped up to 9% on Monday",
+            "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNWUhoZldTWVF2T1JkbWwtay01RDF6NUg4bERiMXllOVEtVmRDa00zaTFaVW0zV2dPcWNrOVlWMVdfVGQ3dkZVeVVTQlprTUNXc1NyNG1pT0J4cXVYNzhZV3ZmUm1mRXp6b2d3czc4Y2lsWmsxeEZtaVlmS1BfMFVXWERzcWVENEtuMjkxRDFnM05NSDRnZDBZc1lMUkc2SHNzeW9mTXBkYm45RzJEaTJGT1lzQTdyTGhmUjd5cU9lWmw1VHFOQVpUZ2V1NzVpc3M0UkppeHBTbDQ0QnZYWEVneWQ0Y9IB6AFBVV95cUxQcHNSYmFDUkRaY2dTTVRPcWl5R0RlNVR3YWV2ZU1XMHVYQjQ0cUdTcmlsNWZXamlUdl92MGtNWGlYdDZjSFJfbURiVDdIS09MNVNCZXpvRGJNRVN4dWJrVGFQQ1RvOEh5YlNKNDBKcXViNE1icHBFcFV0NXNUSGNPNTFWQ1Z4Z0JsdVREdFBaMXJPdk43WTdmWHZ4UlMwOWpvcFpwTC1DYnU0LWwxcWtTT2RoNGNETExydklSLTNNUGlaNDc3cFBRMjNOOV8zUGlBU0RGR0JrUVNVcW1lc1NuYnk4SXc5RFQx?oc=5",
+            "source": "CNBC TV18"
+          },
+          {
+            "tier": "news",
+            "kind": "explainer",
+            "detail": "Why Godfrey Phillips shares jumped 9%: What Lalit Modi\u2019s birthday post means for the stock",
+            "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPb0dwOWpmZnEza1dRMTM1YXdRb2VGTWtiTTE0cDIwX19FVjZCc2p4ZUNqb28tczB4SVVkVnlGcnEyYm9jVm1sTHJBV1VJNDBZQ0gybVhHOWY4TjVYdEdJRGJuVFhqY1RMYkI5bXVLalZ6VnlYZ2IxMnZVa1g0emNsS2RILWRSVEZZV1BXYmdzUVdIVm1FeG1wRE9qRHVaalozWExDTzNRczcxby1jd19zMWpzbHRDVndrUGlR0gHCAUFVX3lxTE9sUzZraUQ0elV6dVZ5Yjg1VkpmMC1pUnJUWkIwemt4RzNzZnZtTmVWNmxiVERDSkFqNlA1eGotUkU2X2VoTjVLLVlma3F5ZFV3aWxtTDNqc1AtaGxZVU9qUzBiakVrd0VrMmIyZ3pad19mUFRpTHdrUlFtOGVHTnlPUXVGS0tGSHp5MVdGdFloeENFZzhCSHBqZzlsV3hrSXU2cmU5ekVWYjdTNVZiWXB0SjFRNHVzMkxfTEE2ZURSeWl3?oc=5",
+            "source": "Financial Express"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "URBANCO",
+      "series": "EQ",
+      "direction": "UP",
+      "pct_change": 7.4,
+      "close": 187.86,
+      "prev_close": 174.92,
+      "delivery_percent": 30.11,
+      "raw_pct_change": 7.4,
+      "corporate_action": null,
+      "why": {
+        "headline": "Operations (Mint)",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "tier": "news",
+            "kind": "operations",
+            "detail": "Urban Company forays into AC market, announces the launch of two new air conditioners under 'Native' brand: Here's why",
+            "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQektJbDJjYlJXT2lKb2VoSXZCUHUzakx3LTFCa2U0ZVNNeHNvOWpuVEhlc0E3bG0wc1U1LXNQZ0JLdWhmMlRJMFBRRVJieU15MGpLMWxSMXd3YUZsN1BrR3pvSU40UG1MeU15bm9aSElLRENzb2I4Vm9ZZzNCdHpoWmd2RnRBMWVGeldtYzJmcV9rWG5jSm9tZTFHU21ITUpMZ1JCUnRRN3FyUE1ndmFWZVk4aXFBWkUwVTlMR0hCWU9vWHNVQ1haRllaNmRFMDczSWNxdE1lcW14Q004T2FPemlDQXpSQWdvUW01aXhfYXlyRlZ6QnMtVUhvclFOTmtsQS000gGIAkFVX3lxTFBqYWU3WDhYZERJazYyaVZLOUFDMl96ZVZWV0hMbDVudXdBY2FtQUo5MmdNcVBBSjFyTE1IQnBEU1Z1aXdkbmNGYTM3MFlNU3ZrOW1DTUNvcGZNSWJRenJjYTJPajVldzFPbjBFQjlDaGdWWm1YN3FkTEJUSVJUbW9XSXA2U3h6aS10RzU1VTllcFJ5cU5WNXAxM3B4dTYteG4yV2dMSTNqTDFKUmpYRjRTWFZoaDFvVnhEQnZDNVJKMVN6VlVNNG0yZTYxeEFKc3RoZWlpR0hHbGVQVkNsM3c5SHlRZE96cl9aTVVPTUUzQnZ1RXRNMmkwWFF2T19XQUU5aExnc3NQcg?oc=5",
+            "source": "Mint"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "LUMAXTECH",
+      "series": "EQ",
+      "direction": "UP",
+      "pct_change": 7.37,
+      "close": 2499.3,
+      "prev_close": 2327.8,
+      "delivery_percent": 48.04,
+      "raw_pct_change": 7.37,
+      "corporate_action": null,
+      "why": {
+        "headline": "No disclosed reason",
+        "confidence": "none",
+        "evidence": []
+      }
+    },
+    {
+      "symbol": "BAJAJHLDNG",
+      "series": "EQ",
+      "direction": "UP",
+      "pct_change": 7.31,
+      "close": 12558.0,
+      "prev_close": 11703.0,
+      "delivery_percent": 54.56,
+      "raw_pct_change": 7.31,
       "corporate_action": null,
       "why": {
         "headline": "Results (Scanx)",
@@ -453,9 +330,116 @@
           {
             "tier": "news",
             "kind": "results",
-            "detail": "Cupid Limited Publishes Audited FY26 Financial Results in Newspapers",
-            "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNY1Y1d2dYWGlhOUFvbXpPMFNSVFp2Z1FfZ2pZNnZhZTNNV0pVSWZDNENobmE2T2NpRU4ybHRKWlN3alZwRW1ES2J3SW5Hc0F3NF92QVFWTExZSjV0aUVOR25SaG1meGp2MmNGekRsM1pZLWtYcmU0dzg0SHV5QWpvcDV6cjg2YTZqR25sbGZrUjhrNDB4aHB2UEJTMFNDVWZnd0JMQk9WY3NURzM1X3RQQ1k4YUpjREFmTFBfczRxaUx2ZkdsUVpNMGJfUF9vN0JWVUlvQ2hn?oc=5",
+            "detail": "Bajaj Holdings H1FY27 Results: Consolidated profit rises 28% to \u20b94,700 crore",
+            "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNEZfcE5PRkUzVWo0VlpxbHRxVVFyZU9VRWZXMlZmZUFoTkVseHZibDRjTjJHUkhiNXdKTDNHMmJNY294S0piSHYyY2ZycURGajVUaDZ5UlozdTVtcWNqVWpMTGNxcFpOUHRZS3R5N0xENHFHZHFYMWtiVnJpaDB3T0dDMXp5cVZTMUo1aGpVRHJyOXl6WkRpNk0zOC1jT3g2anFxNXlObTZ1V3pVRWFLNnphZVp0VmM5ZjRn?oc=5",
             "source": "Scanx"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "SYRMA",
+      "series": "EQ",
+      "direction": "UP",
+      "pct_change": 7.25,
+      "close": 1610.9,
+      "prev_close": 1502.0,
+      "delivery_percent": 36.29,
+      "raw_pct_change": 7.25,
+      "corporate_action": null,
+      "why": {
+        "headline": "Results (CNBC TV18)",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "tier": "news",
+            "kind": "results",
+            "detail": "Syrma SGS raises FY27 revenue growth target to 40-45%, sees strong export demand",
+            "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQS2lYTFFCeHB3c2dYMFV3NDZJWWt5eVdGOUg4cURkQ2oyOFl6X2pUeldtUEllaWJnaFpnSGx0OHktMGpqelplQ2RsWUZZWkE5amN6NG1mQUdIQUp2MzI4T0U4Tnh0Wnlqb21qWEpHb0hVbVFCa0gwOXB5a0dXQkY0Q1dTMzR5emhOTjYwZDNDUl9idVBhR2RISU1GRkM2emxhVVR1ZFJMYzVTRURKamJpaVU1SVdOV1UxaHB2YWhVX0x4eTNNd05WbjBITGpXUUZLM0hJX1dOcVNkNWhMNEE1LWZvZnZkMHJzd2VxX3VjcGxtdFJRS1k4SGVn0gHXAUFVX3lxTE9vS0ppUGdidDYzdDEyUTFJSzdINV92eGVYY2hfWlRORHhYVkR3Y3doN0tHMEtwcUtYQUlXdm0zX3NZWjV1WmNfNV92UWVPaGtURXpiSGxUZ1lEYjdGcC1sMGFBalFIWnN4bGNGbmhsMkkxZ1RHZV9JOXNrVjJhSFVJR1pZRW9uazhiMGpTc2E0Q3o3dXJsY2dtZEtJUWZSRGU0Zy1nWTNnS2pwMGtCelJrZlB2QzVhQUdkZk4yNDhjb0VGLWE1THVaUWlZMW5TaHFlVWU0b05v?oc=5",
+            "source": "CNBC TV18"
+          },
+          {
+            "tier": "news",
+            "kind": "results",
+            "detail": "Syrma SGS eyes stronger profitability as exports and auto demand drive growth",
+            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTTF5SWpBR1czdC13aks3RFB0cHhWMWhlNGIzc3ZOdjFDRVRkUkRLdjdsN1dkQzNBSS1JY1RuakxZR0pxRHBZeV9DRjlucDQ3bm9pTXdPdFNXN2V4a1RNSFNfWEFUeGhXemNneWlMNUV0N2o2NTdYaXdnUDRJRjRnRjF2VjRJaUwxclRBbjlHZlowTDVJY19nWk54UHN5YXpmeDJ1bk1hUkRvWHR6c0Vsa0FmY0hXd9IBuwFBVV95cUxPU0RNTjA3WFFfeFVCSVd0b2ZWWG5qMk90MUtNSWkzZ1BlNVYzczNVQTIxWFBrcWxVSlVFc0FFaEo4WTd6ckVsVkxKdnZPZTBLU0ZNQVR0blVPVmhKYWJxLVZId3dEakpVeTZReHp4cFZLUl9rbDM4MmN4QWpfTU82T1RyVHU1VDJiZ1dobWx5cmpPRUFkZmVxUWVmY0Q4UEZQSVlRU0VBSmxtWkcwT0NWa0x6SGc3Q1ktcnc4?oc=5",
+            "source": "CNBC TV18"
+          },
+          {
+            "tier": "news",
+            "kind": "broker action",
+            "detail": "Avalon Tech, Syrma SGS shares jump after JPMorgan rating upgrades; check details",
+            "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNa29OaXBySDlMSm5rRkEycVd4WExYRk9nU0h1M3lTVkNpMWNLckdVZExkSFk5TXlKM1JvMHZuQUJHaldBRF8tMVgwQXB5UkhJdWdDWXR2WWJaVVg3aWIzU3I3U0drNXNfV3BpRFgzemdqSktreEtvS3l5Y2ppNDF4V1BrZnpZQlhUbE91NzE3X1ViendsdkM4U05YakNTTzdxTmxjMTVOal9VaUJROVNKNXJER1Bjc2pUUnEwTjE3V1FtSWJzSVpPTnZaa3NwOHlTaTI4U05DcktVWVl0WGh30gHkAUFVX3lxTFBrUlZZcWpvbVFydkpqTVpuWDBGck45YS1uS2JpdFRFV3VnRW1uMWhGLUg2RzhUbjJNWXJtR1FvUGhOWFFOTGtvMmVYbUtxQUI4WHVHU3hmeTdCWWNTLUlVcXF5ckl2RzF2ZWVxVFRrT0lTakQ4eHBnNklkLVYwVkNUVWE1a0kwYkg0ZGNZMGktcU56ekhKbU81Vy1GckNqS1hkRFdXLThybFhtb25JcFEwaUFEWXZvald5VmJrZ3lkWnJScVg3S1ZDVFR3WDVqRmdyckpVN3ctUWxJd1Z2QksxVXFoOQ?oc=5",
+            "source": "Business Today"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "MOTHERSON",
+      "series": "EQ",
+      "direction": "UP",
+      "pct_change": 7.08,
+      "close": 172.93,
+      "prev_close": 161.5,
+      "delivery_percent": 67.22,
+      "raw_pct_change": 7.08,
+      "corporate_action": null,
+      "why": {
+        "headline": "Results, reported by Scanx",
+        "confidence": "high",
+        "evidence": [
+          {
+            "tier": "filing",
+            "kind": "other disclosure",
+            "detail": "Samvardhana Motherson International Limited has informed the Exchange regarding 'RTA Correspondence Address Change'.",
+            "url": "https://nsearchives.nseindia.in/corporate/MOTHERSON_30112026134244_Stock_Exchange_Disclosure_-_RTA_Corporate_Address_Change.pdf",
+            "source": "30 Nov 13:42"
+          },
+          {
+            "tier": "news",
+            "kind": "results",
+            "detail": "Samvardhana Motherson Q2FY27 Results: Revenue up 27% to \u20b938,280 crore",
+            "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQeGI0WnZXRndrOTJrZ3c2QS1NODJ4RTNxUGRTcl9VSDRPZE90N3FTTzlNOFdCRHBNemkzeWU3TTl1Ukd6d0c4OEZKaUFQWEx6N1U3bHFFMzdNcWp1WFQtRnRMRVZjSzNoaFdtazhtVW5xY0FWUWh2WjFIU3pWMXhvR0ZsemJKTXpMdXFJZmJnTHprZ3NlZi10cHZxWl9VSFItbW5OUG5vVkxoYVZsUEdpdUYtRXFDQ2hld1dQYw?oc=5",
+            "source": "Scanx"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "BALAMINES",
+      "series": "EQ",
+      "direction": "UP",
+      "pct_change": 6.66,
+      "close": 1911.8,
+      "prev_close": 1792.4,
+      "delivery_percent": 10.97,
+      "raw_pct_change": 6.66,
+      "corporate_action": null,
+      "why": {
+        "headline": "Operations (Business Standard)",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "tier": "news",
+            "kind": "operations",
+            "detail": "Balaji Amines surges 12% after getting licence for pharma-grade products",
+            "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOTXI0eVluTG1OcEFHUTlRRmVCUEdKOWE1c3RmYmtqZkZvck93OUtwNjk5R0FKdDNXNzAxdl96RXZ1THhaYVhKRHNQWmROYzk3QVRMRFlBQmJ5V3lfLWJveVFUYVo4MEFYV0lKdHp4NFBSRXgtRjF3SzFFUENEOUZuR1ZKZnZwZ0Q2SGRJZTlmVk1fb0lZUmFEYkpRcHg1cW55Ukp2MG9MZXhBZHdwOHZHcVNZQldpdHlWSzBQeEZDNzNRWl9iaFozX2lzVC1VTEVBRThOUdIB2gFBVV95cUxOUUdGV3k5aXZNaFZkX1BmZ2I0QTZPVTktWG1pcW5La1RKYWI3SmNTNlctR1dHWjAzU29IUS1wOGhNR0pXQkp1aXQ0X0VGMWp2dWw3SnpPUmd5S1BIWXdpZmVrS1A2X0pkWUkwMFQ5SG90RXlHdFVHenByQlpneXFEN1VicDIwRl9qTF9BUEpPQmpENHNIMGJrV2FUNmd1QklsNk1oX1BlcmRNZUsteVE3STBod0ZGYVFuYU5BZUhHRnJvaGVrUEM2OGdCaDY1MnZqUk5uY2xhZUFkdw?oc=5",
+            "source": "Business Standard"
+          },
+          {
+            "tier": "news",
+            "kind": "operations",
+            "detail": "Balaji Amines shares gain 12% on Maharashtra FDA licence for Propylene Glycol",
+            "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOeEJrT2pJNGIybG1ZQlZpeHlEb2tWQ0pwQTJjbmdKZFgteVo0dkhUY3huS19xQ0hHMUJIVXpsZjZmdzJiOFYyX0pHMUFtbTRxZ2J2UV80MXJKQ0x2aVNMMmZlYkN1ejZqYmRFZXpDX3NkZGNNcE1ZOEJkc19CRGtQMHNkekc3QVY2MkVuNkZTMlNxb3cwamFsamFDXzdrRjJ2UlpaTW1GRmdpbVczWXo3ZDVFajBVSDNDR3JTZnFrT2JFVmtrSW1yajdVY2xLbWplZllqWNIB2gFBVV95cUxNSTE2ZjJmUTFfbUcxa1NaZ3dEclRfbzZiVFlIS2h2NlNqT1FUSWpVU2hNNXNPZXZubThmNWIyblRySkxTenhGb2RoNklSMVhjU09sS3VJaUtMVV9zWVNCS1JBQkZuSmpTRmZHUVc2S1VjU3RXbVd4SE9DclJGMDhRX1ctckZ1SXA0YTBSTU1fZDQ1eTVXREJpOGZLd29UUzBCbHpGYjd0dXdjU1dGWmY5QXREZ2JabVRqbWdiWi1FLWJackJuZzJrSmF6ZVhBUmNwb083MHdFNGxQUQ?oc=5",
+            "source": "CNBC TV18"
+          },
+          {
+            "tier": "news",
+            "kind": "operations",
+            "detail": "Balaji Amines gets FDA approval to manufacture Propylene Glycol for pharma industry",
+            "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQcnREcjg0ZlJtaE5jY1NxelJ5clBqUERqYjBySkdjOUtscTRPcHNEOU56X05yc3haU1R6c3kxci0tQjdoeWMwa3JuRGI5OUFnNHdOVE9IeldtSlNDbjA3WnlQbndHZktzaDlQajd1eTAzX2NUd1hyb3Z6dktHTkNXOThWWmNqYjdSNWdvLTUzMnVNLWRmZGNXdm1GaFJVT2xsY3ZkUlVCWlVVMGYtRl9Bem1XVUtaOHB3TmV1Qko0dk5QaFNWOEN1M0M1RmFfczlzUER0WktXMHZkX2R5MnJ3RNIB5gFBVV95cUxNcVRfNVp1cFc1NENFaWtHOTg4ME1QQ0hiWHhmOVNLazl1Y1FyRWNFMVBNSkFCWjVvSjY0eXN6ZjNXclNiTHFCUVRBUzJLY1M5aEZJaHpiaGdoX0k3aDZJcHg5SG5EaEUxQmVfZ0g0algzaWhFY1BKM3hZb1hWd3FaUHFZQTlpcWNnTTB1NWpBT28wUWExTTBmc0syM0xVUTR3M25sZHVtWUhBeDJ6VkZ5NS1jS095TVlhSEo0blVRX2p6REM3SGFkcndueGNoUVBSMkRSZ3Yya1BlR3J0SFA3RG0xR0MtUQ?oc=5",
+            "source": "CNBC TV18"
           }
         ]
       }
@@ -464,11 +448,11 @@
       "symbol": "DYNAMATECH",
       "series": "EQ",
       "direction": "UP",
-      "pct_change": 4.94,
-      "close": 13877.0,
-      "prev_close": 13224.0,
-      "delivery_percent": 33.76,
-      "raw_pct_change": 4.94,
+      "pct_change": 6.36,
+      "close": 14759.0,
+      "prev_close": 13877.0,
+      "delivery_percent": 31.02,
+      "raw_pct_change": 6.36,
       "corporate_action": null,
       "why": {
         "headline": "No disclosed reason",
@@ -477,45 +461,97 @@
       }
     },
     {
-      "symbol": "MOIL",
+      "symbol": "ITCHOTELS",
       "series": "EQ",
       "direction": "UP",
-      "pct_change": 4.89,
-      "close": 224.22,
-      "prev_close": 213.76,
-      "delivery_percent": 44.25,
-      "raw_pct_change": 4.89,
+      "pct_change": 6.27,
+      "close": 196.23,
+      "prev_close": 184.66,
+      "delivery_percent": 24.02,
+      "raw_pct_change": 6.27,
       "corporate_action": null,
       "why": {
-        "headline": "Investor Meeting, reported by PSU Connect",
-        "confidence": "high",
+        "headline": "Fundraise Or Deal (Moneycontrol)",
+        "confidence": "medium",
         "evidence": [
           {
-            "tier": "filing",
-            "kind": "investor meeting",
-            "detail": "MOIL Limited has informed the Exchange about Presentation and Link of Recording",
-            "url": "https://nsearchives.nseindia.in/corporate/MOIL_26112026173736_Letter_to_SE_Investor_meet_outcome.pdf",
-            "source": "26 Nov 17:38"
+            "tier": "news",
+            "kind": "fundraise or deal",
+            "detail": "ITC Hotels shares surge 6.5% after Rs 2,367-crore block deal; BAT likely exits, ITC gains",
+            "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOS093MVBSOW1qbV8tU3lKSmFEblJwampfdl80N1VhV1l5dFprZXpPQXRzaEs1OGN2Q2xTa3NRT1E5dzhJU1R0WlhaVGtyZHVROXBUcjY4MFBGdjNqY3dIcm9SUllxeEVqQl8xYnM3Y0xPbFdBOXAydWJkbEczY0JDNUZ0UlMxNHJvYTFIZkV1SWl4clFBaVdYSmRQM0ZaaVJHYTVCYzFDWjB6ckdHNGo0UngxTEozaWN5REI3RkxDRnJzQmVBR3VfV0kzVEtULTNEbnp0TldfczM0TlUxNDJzdVg1Vmd4Zw?oc=5",
+            "source": "Moneycontrol"
           },
           {
             "tier": "news",
-            "kind": "order win",
-            "detail": "MOIL Wins Third Prize for Official Language Implementation; Hindi Magazine \u2018MOIL Bharati\u2019 Gets Encouragement Award",
-            "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNMVQwX09yNGFGTENEMHVNRFd1ZlZvekNOUWt1TEpMd0ZtOE5oTFY0MDBZRm5DcGpvYmIwckNlbVJDdVRoel9BUnNZN0lZZTE0NVB3ZVBCRmctVC0xUzNVdU04eU9HWmp4RkVFcHdKcF84eUI3NEh5MWVTWHNZY0xlRFRWUVQ0bUpsNjVyenFIX0FHbFBhTmlfcWt1TGhzVVB2R0FSSnJpaTdnMU5HRHlZLUZlenRMajduTWFhZG02a3B4QmgzODYtREozVkFCTG10Q2c3SW9qUHZHNGM?oc=5",
-            "source": "PSU Connect"
+            "kind": "M&A or stake",
+            "detail": "BAT to sell 6.3% stake in ITC Hotels via block deal worth \u20b92,288 crore",
+            "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNmg4VnlKaE1BSE5BTEZud1VyYkJUVjdZbV8xdW1HYlpNOUJqNUNsRGQwamVqRHEzdTdHTnhwdzd2enNIRWZXdXlBVDYxV0pSdWUtdFN1M3ZSdFlFdU9vdjdHZF9XTldPNGtLUms4VUFycWJfazFVSGo1ckY5N1RtcHV2TVhBZWpKY0x5MmNEclJSTm4tNW1pQkdKbzQxQ3VXLTdNQ19NZzlsUXNtbktyOEJTeEFsRjllNXJUeEpNajVxSlluNG12dFY4dGU4Ul9DRmV30gHYAUFVX3lxTE1hTkYtWVlVYkphWFFJV3phRVdxRDVqcF85TUxZOE0ySHB3YUlsNnl1Rk1PQ1VQSXN0T3YxbUx0RC0xSWZxS09temxLOTVhcGcyQTQxclZOdGp1OTYtRTJIRWRNTHJLYXBUUm9SYWllWHZLY1piNndyd0RERU55dFpBRXdBWndmNUhnNDNDMmRkcXd1Vkk4M2xiQkhLVFRuMTBaNjdlbDhiS0JiNkRuVkF0bHFyWVVhMmVIQldhZDlMeHlxdklHWDd6dzJOX2xHS2tqSl9VU3lxUQ?oc=5",
+            "source": "Business Standard"
+          },
+          {
+            "tier": "news",
+            "kind": "fundraise or deal",
+            "detail": "ITC Hotels jumps nearly 8% after BAT\u2019s \u20b92,367 crore block deal exit",
+            "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQS1lMc0g3SnFnNzA2NzFBY2llX1V6ejA0TmVTYzIyVFBYSG9SUkc4X09ZeER3djVxaXBfejJFQWl1cjByMEdnNlFfR2F3UDRsREJrZGxGTzlWT0pTTUEyd0Z0dXRPbmJZOWtETHdrSHdNYjBHYlNvbGdXVGdxVE00TkQ3NEstUk9EX2pwaTgxVm5PblNGY21uckhRVHY3eDVhcG5vMDVUaDd4RDQyM3lvbDlkZUNJYUVDYnBGZUZsdnR6d2V2VENicjZscnpyMjIyOTlDVVFOa0NKQdIB4AFBVV95cUxPeGFlSi0tLTEwRWhyOHEyRXN4Mm5XVG9vRWVRUC1ZMXI5ZUl2cXozejROQkEydEVkZUhhMEgtZDNUODIxM0tZdjk2TUU3U093WUdEdUxzUVJZdERYLWJGZll6WlF5a1ZQTkdTY3pEcHB2U081TXBaVHBJZmJ2dnlwd00ybHk0aGZhcW1GVVZtUUlQeUFfMlpNb1VhM2ZJR0pYUzJ2ZG83MloyYzFKZTBWMDJVb2tSckpnS0VjRkNaaWZEMXpla3FBTW1sUFNzYlhtVUI1M2oycG9lRDNZUXdpeg?oc=5",
+            "source": "Hindu BusinessLine"
           }
         ]
       }
     },
     {
-      "symbol": "MSTCLTD",
+      "symbol": "APLAPOLLO",
       "series": "EQ",
       "direction": "UP",
-      "pct_change": 4.82,
-      "close": 658.25,
-      "prev_close": 628.0,
-      "delivery_percent": 31.99,
-      "raw_pct_change": 4.82,
+      "pct_change": 6.25,
+      "close": 1603.8,
+      "prev_close": 1509.5,
+      "delivery_percent": 53.29,
+      "raw_pct_change": 6.25,
+      "corporate_action": null,
+      "why": {
+        "headline": "Investor Meeting, reported by Business Standard",
+        "confidence": "high",
+        "evidence": [
+          {
+            "tier": "filing",
+            "kind": "investor meeting",
+            "detail": "APL Apollo Tubes Limited has informed the Exchange about the intimation of Board Meeting to consider stakeholder feedback on the proposed transactions with Tata Steel Limited",
+            "url": "https://nsearchives.nseindia.in/corporate/APLAPOLLO_29112026222653_Board_Meeting_Notice_SE.pdf",
+            "source": "29 Nov 22:28"
+          },
+          {
+            "tier": "news",
+            "kind": "regulatory or legal",
+            "detail": "Sebi grants Tata Steel extension till Dec 8 for APL Apollo Tubes open offer",
+            "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNUnhnc1VBMDNpeWpJVHFJbm05VmdmUFhJNC1FWmJ4eUw5LVZoWjdUOFZxME1qdFJiOFV5bk9BVkVHaEVOYlo0UjVETW1WeWZRYkswcDJmUnVCUm1hdDZEOC14alB4eWp5UTBfX2p0UTd3N3E1NDFqN2xkYU9LVzlLODlQdEEtMWcyOFB4dmNHcUY2NXdDbGJ2dXdVVm1BYUNXWmVrd1dIYlhPS2tvNmRrd0xrVmxnaTdFWTNtWEFRZ2YzMXVfX0x1NmZncEMzWnFFRE13LVVlMkpXUdIB3wFBVV95cUxOWnVxYWo0endHZlMta1loR0Fib0FyMTR5dVdNWUlMb3Myd1hITXc4OGtsMGl2dmFEQzh4Q1FQMnZLamZQSkVBbW4tUXdxYXZITmlsWUxUUlo4elFFMmVpT0lmNUlSa1hpU1ZVYm5Ud1dnd2JNSVhzS1JiTFd4RS1oZVN0M1NTaUk0QWRpU3VfOS0zNzNOQmIwaUFiNUhmeGh6VFhHMEVnNGNuTEJ5QXlQbmt4WklxcEUtYk1NdE8yM0VhdTNoZ3EtU3liaURrSW5maGg1RjBQOGZBeGpJN0Z3?oc=5",
+            "source": "Business Standard"
+          },
+          {
+            "tier": "news",
+            "kind": "regulatory or legal",
+            "detail": "SEBI summons APL Apollo officials over Tata Steel deal, examines possible RPT rule violations",
+            "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNWmpmLTVyanVNMEJqOENnRmlnZEFreWVzY0Q5cWltS0UtVVd5N25OeXJ4OEF0RElidDY2TWFacWhwYWtUTUVpSm5NQTRjdzZ2endGcUxTNWcwdHdZNXE4amlLUWdUcU1mN0xVRjFhbjAtLTBickgyNjdtVHh0bFFiUThUbjAzdGVDZlVqYUtfMlNBOUtXTFJVRV9jUDNldVN2M0RoVngxeUZKZmlTbl9rWEp5RDFZU0l2c0w4eTV6cE45bXpCTXJRWTF4TERpNVlNWC10WFZiUkpDa2JHWmlrc0FSdTJkdWMxREJQdmtR?oc=5",
+            "source": "Moneycontrol"
+          },
+          {
+            "tier": "news",
+            "kind": "regulatory or legal",
+            "detail": "SEBI grants Tata Steel extension till December 8 for detailed public statement on APL Apollo Tubes open offer",
+            "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQRnd0SXFUQXdaV1BHT0pZOFl3MmJfc0k4VF9VVE5Fci1HbDZ6ZzluTEwxTFhnOEtsbXc0UURDU2ZMT1VJMFNKWldwLXlKSG1NMjN5TzBBM1BORWlsNTVJb1kwVkpjRmNic01fa2FoTzBGbVVmSmI4aGppZG9VaHJUQnpSOFo4d1pnOWxVOElmc1ExeDhXZVRZZ1ZGSlhpTnNQaTc5bnQyZ0Z1UFFUbTFDbU4xcDh2M3d0ZU14RkxwaUhOQm0tWmRIWTlDUVZUZ3Z0UGRvUVdrd2xvS0VrWW5GQ2JCdlBrNnluSzloUTF0WGZZd1hDYkE5cEt4UnpCdWt2RGJmOWNCMNIBjgJBVV95cUxPeHFxZXFoaTVMSXdMQUxWZVJxZ0FlaHVDU1ZYMk5Dc3RmUW1ocFIwRE9MQkJqVjl6cXNqb2VDaENabXN5SFVRREFwMkJEZGthNnlKcFVybzBMYVVZZG1jeEFpQkJMdVNTNnBFMnkzczNSdjBaWTFCb2hFeWl0MWE4RTNPWnBMckc1X0JXRU1YUGNlUzZFNmUxS1RzcTlyTnFuV3d3dHNQek95TzFiZ0JjbVN3b3I4amsxY3RVX3JPOGludzZQRDJlQmlZdEhqaVlfcU5RZFM3NTFQdjhpNEx5ZjRpMG1rTDNOUWRIOGpsQjlUNnZybUxMZTJGVkpiSHNyT0dEX0kzMFRySzFZRHc?oc=5",
+            "source": "Hindu BusinessLine"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "ATHERENERG",
+      "series": "EQ",
+      "direction": "UP",
+      "pct_change": 6.06,
+      "close": 2002.8,
+      "prev_close": 1888.4,
+      "delivery_percent": 50.55,
+      "raw_pct_change": 6.06,
       "corporate_action": null,
       "why": {
         "headline": "No disclosed reason",
@@ -524,13 +560,598 @@
       }
     },
     {
-      "symbol": "ESCORTS",
+      "symbol": "PGIL",
+      "series": "EQ",
+      "direction": "UP",
+      "pct_change": 5.91,
+      "close": 1525.8,
+      "prev_close": 1440.6,
+      "delivery_percent": 56.5,
+      "raw_pct_change": 5.91,
+      "corporate_action": null,
+      "why": {
+        "headline": "No disclosed reason",
+        "confidence": "none",
+        "evidence": []
+      }
+    },
+    {
+      "symbol": "JSWCEMENT",
+      "series": "EQ",
+      "direction": "UP",
+      "pct_change": 5.88,
+      "close": 131.18,
+      "prev_close": 123.9,
+      "delivery_percent": 56.9,
+      "raw_pct_change": 5.88,
+      "corporate_action": null,
+      "why": {
+        "headline": "No disclosed reason",
+        "confidence": "none",
+        "evidence": []
+      }
+    },
+    {
+      "symbol": "ICICIBANK",
+      "series": "EQ",
+      "direction": "UP",
+      "pct_change": 5.75,
+      "close": 1685.1,
+      "prev_close": 1593.4,
+      "delivery_percent": 66.77,
+      "raw_pct_change": 5.75,
+      "corporate_action": null,
+      "why": {
+        "headline": "Broker Action (NDTV Profit)",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "tier": "news",
+            "kind": "broker action",
+            "detail": "ICICI Bank, Kotak Favoured For Lower LDRs As Deposit Costs Rise, Says Goldman Sachs | Check Target Prices",
+            "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOZjIzdTlBNERoeGFUOTdubC12em9TSkpjQWJQOWlVcjdkYldLc3lIM1htRXREVmNGWDZQSGJCWDhxQmxPZEcxaURFUzNwelYzc3NwQm1XZ2psSkF4NURyX3VJOXlCUU9rRXlZeUZWcmZmbUZtOVNRZkYwN0ktNWN3U3pNc0ItSlJWU25CY1NOUlBILTBjaVB6aERnSTkxdmJVOWptVU5nRHh5Y2FPWkRjYXhDZElYeXVTQTVxUk15V2NaUHU2TVhDZlBBYmV0dnhscHJpcV84Z0puTnNCRnfSAeYBQVVfeXFMTVpaZXMxYlR2VEtjSlhMdnA0YTJXYTlwc0Nmd0djOGY1WUx4Rk1udGRHckVDWTVMbjBYQ1hYNGFHM1RlRWJaX2MtZkpGSjlCbWFlTkFnbjY5VVViUjFRU0pFZlBkaGgtSDRpcXV3YXU1aWhjOWt6TUVwYnZzcmdMd3dIUC1pRkpMa2dJZ2JzLURiQ2VTcmpubFdQOTk5R3hJNFRZTzdnTGlwRlFhX1JQNXVTR0Q2RFFVOC1HcE9xcEpwWXJvWElScnpzWVBSeTJhdDloanV5VTlBLVJlTDlYMGpMWmswSXc?oc=5",
+            "source": "NDTV Profit"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "TEGA",
+      "series": "EQ",
+      "direction": "UP",
+      "pct_change": 5.68,
+      "close": 1595.8,
+      "prev_close": 1510.0,
+      "delivery_percent": 24.63,
+      "raw_pct_change": 5.68,
+      "corporate_action": null,
+      "why": {
+        "headline": "Operations (Business Upturn)",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "tier": "news",
+            "kind": "operations",
+            "detail": "Tega Industries gets trading approval for 478,435 equity shares on preferential basis",
+            "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOT09ja1FlXzlMVDg2cnVPNkZ0cUU5XzREOENZekhHcFJVSURVbTZyS2dEc0owV25GbDFsTHhZSE9MeWFpdU5FalF3azNWR0MtNXJWejJMN3d4NDhxUGxlNXZBMjRncGQ1UjQ5VEowMWJEWG43YkM0bHpvUmFDVEx4bVBHbU5hUENVQXBHd1V0S1FTT1VJMnIzRktrdFp2azlmeGNzeFE0TXpJVHZ1TzF1SGhicUVkbnlMOFFTbTlOOA?oc=5",
+            "source": "Business Upturn"
+          },
+          {
+            "tier": "news",
+            "kind": "explainer",
+            "detail": "Why are Tega Industries shares up over 4% today? Here's what's driving the stock",
+            "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVHRhZ2YyUDl3ell1OEtSM3BTQk1EU0ZsbXZZdjZoTkt4UHE2cUxpbXNwWE5fdldWSkZUR0tnSVY3aURjcFR0ZkJiVkYxSktLejg5QzRQUGRscldDMUVwb09aVVBJdHpnd3N0NWpwSzFMRWZmRmZGRFBLOTlFWjlRT2M4aG1OQzFCWWt1MUktRFNNY1pjcUFiT0F1emxral9RX19McEhBWDRVZkFEckVmS1RmVjlXcGxfdWRZUg?oc=5",
+            "source": "Business Upturn"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "QPOWER",
+      "series": "EQ",
+      "direction": "UP",
+      "pct_change": 5.67,
+      "close": 1581.6,
+      "prev_close": 1496.8,
+      "delivery_percent": 43.89,
+      "raw_pct_change": 5.67,
+      "corporate_action": null,
+      "why": {
+        "headline": "Fundraise Or Deal (CNBC TV18)",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "tier": "news",
+            "kind": "fundraise or deal",
+            "detail": "Quality Power raises \u20b9570 crore through QIP, allots 39 lakh shares at \u20b91,459 each",
+            "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNWGgxbGxIaHlyZVFpaWM5RkJNMEFxeUpRRFZaN3dWQzdmUU84a2hMOEVqSlUyTkZtYV9vTzVnSGVrQTNzdVFhWURER0RsNlhWOUZielJ0ZWhFZFFrRkMwQkRRN0tsWDB3V3ZfU3g0OWpQQ1hVcm1LSlZ4V2NZaDJmMnlNbEc5aTZvMGJhOW5pX3ZtSEE5OHltbWJOZ0tTbC1JR0laWmExcWI3UE9XR2JiUDhEa05lZHJGN3R5b0E5OWQzeDEyOTVsZmRral9LZi1BYTFsX0w2dWFQU1FvV1kyeFNwVG14MFo3Y2RaMVpaZTlOVF82a21xY3ROSjN0QdIBgwJBVV95cUxQMXpaMDlNYzNTb3djY0ZJRzlHeVFDakpIX1lHR0FtdFhYMHBkZGhyNkRoVVRMM0F0N3p5WTUwNGk4YkExN2haMXlDVWxWM1Z0Ni1HMTJ4cFBvYzVHeUpRYVdvTmxZR2JGbFFFSWNpRXU2cXk1bUVuZEFkY3ZYVENzSllySnFlT0RXREc1WG5HV1NYOTRKc29CLTl5OHI0NTd6bVVsYU9LQ2RtUXo0ZXp2dFMzM2RqcjMwQ0RNcDR4UE41TEx0MWdyTU1WaWIwZVZ6T3FDTm14ODZmWXR4LTg1c28tR1VkYzJRaGJrS054ZDcxX3F0bVItWVNlWWltNnBUV3JV?oc=5",
+            "source": "CNBC TV18"
+          },
+          {
+            "tier": "news",
+            "kind": "fundraise or deal",
+            "detail": "Norges Bank, ICICI Prudential MF, ValueQuest lead Rs 570-crore Quality Power QIP",
+            "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQQURhcDE5SXZoZzZZR1d6blhBOWJOSWVUbHA2UlJINVVBUzRKS1NoMVZhOW1DdzlDOFl1X25rbWgwUktXSHFpbmNjQURta2VDdnBLSTBXbFpacE1VWDZCd2ZfbUw2VFRDZHdnVzl6X1ZLT0NseW14ZWN6ZmhuTndwVUhrb0pldGRLZDJtX2U5ak82c1REMHdCYjRvc2l0bEh2NzVEd0NBU2lHQzZTazlfMnA3cmwzV1JCRzd4d09HbHctVE9relV2aHNzMEM2Y1lsdUhiNXJqMFFremM?oc=5",
+            "source": "Moneycontrol"
+          },
+          {
+            "tier": "news",
+            "kind": "results",
+            "detail": "Quality Power may raise FY27 growth, margin guidance as commodity costs ease",
+            "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOR2RVb3kzTVRLVDgtNzl2d2RfRjExNnZLQ08wLTd4LWdJQ1AxVzFTeEkyaHkyaHhrQ0p4VWdCU0dVNUtiSnIwQnI5UkljaWM5aWp3ckMzVG1QMjctcWVZbF9LLWpiUFppYlBwYTdkMEJwY3dCTHN0aFhzZDRTSjhYeElkSFBYQU02cFpKb2c1a0hocFVNaUpkZmNSX2dvT0R5c1ZtQTNtZzdVNDlaOUl5YUF2bmN0N3pzX2RDbFlpTV9qaEYwcXdPREEyZkk3X2ExZDMwY9IB2gFBVV95cUxNTmNhQ1ZoOFBvZnlGNy1UQTdWQnNjT3RpMVczOHJSdVg5SmVxZmpHSl9pVUVmLWZpbnJya1BUMHlpYmxiSlVBYl9RNDk0QlNBU0VsMUl0SzFGYVJnbmZ3WU84bW5aWnVZUnE0Ui1xR2V5eXJ3X2x1VHBmdmVXYW9pdTBjWnVJcFdNam94c2lYdWNlNXNaZnAwTTJ4bmM1QVIwUHQxUF92Rkd6TnBfcnVlbjZXQUd3OWIxaEhYeVloX0FqU1VNQXQ3ZVhlTjVTcjhfZEE4c2hzUWxRdw?oc=5",
+            "source": "CNBC TV18"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "PAYTM",
+      "series": "EQ",
+      "direction": "UP",
+      "pct_change": 5.56,
+      "close": 1838.7,
+      "prev_close": 1741.9,
+      "delivery_percent": 79.0,
+      "raw_pct_change": 5.56,
+      "corporate_action": null,
+      "why": {
+        "headline": "No disclosed reason",
+        "confidence": "none",
+        "evidence": []
+      }
+    },
+    {
+      "symbol": "TDPOWERSYS",
+      "series": "EQ",
+      "direction": "UP",
+      "pct_change": 5.52,
+      "close": 651.75,
+      "prev_close": 617.65,
+      "delivery_percent": 48.01,
+      "raw_pct_change": 5.52,
+      "corporate_action": null,
+      "why": {
+        "headline": "Results (CNBC TV18)",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "tier": "news",
+            "kind": "results",
+            "detail": "TD Power Systems maintains \u20b92,900-3,000 crore revenue target for FY27",
+            "url": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxNbV9mYmNVOHhJTXotdmRNNFd5ZHlWTVY0ZFJOeWtYMkp4TlhkTFRvVmttV0RBbG9iT0wwRjBXSWhnRHFSSnNYaFIzUE9neVNBQ1c4Q1pXNXk4cVVGdGUtaXhmUU8wbTZEMmN5ZzNVOEVYZ1hhQVg5NjJ3Z3ViSWt3Z1hxTU5OM0E5RWRKSFdNNUJKTU5JWkZEMnotcy1pSGFHdkE4cXphRk1rOW5WdlVtdGdsdDNDZVM1cXk5YTBJZUNUUkFUdVNWMmVnOTE2a3o4VGg1a1c4empKSmFYRXduNlZCR3Qzanc2MFc5ZlZwcS14ZFVNMXk5Mm82WUF4RTRwZUxlYWp2V2l1Sjl4VG5mQ2VBcVhyVWc1djV2NnRLRHpVWk9pZWVuVmhOa09ENHBaUEhZazV2c0IyVVVvZldaTW1IM3RydS1RU1ZhTU5mWkptallwZ01saXZqcWdadTFWQUhF0gHoAkFVX3lxTE1idUFsLWdZc0JVaUwyX3Y1UURfd1FVUW1ITHhmNGpxMEQ3TUdwM0pKaW8zT2R0aFczOVpEbXJETlBtMmlOYlRtNkcxekVFc3VnUVdkWTExWGVBYTJGMHdsOWpjdFZQM2NRbG5RbmZLdEhEOGxyYVJrbnk0bW1WMjhwbEtqXzRuZW84aXRpQkEzT3p6V3RqcFNoVXd1RWtGZ2tzY2FXNkhqbWQ4OURILU9VNnlXY045UEo3M3lxaXNNWS1lcUxTWFNoS3cwQ0lYZTlfQjdndXY0dFVXV213M2paSTExZTRRalBVUm8zYlBNazBfanZJYVF4SUN0UGdXWC1CbXEzSlM5dURQSnk5Zm1SSWY4UG91YXVyRDh1WmI5YUt2MXJMd212blpuQi12ZktENVVfc05xQVVoVVhZRVRhUHpyUU1NT2VrZnhDdUdNbXFoc3BfaFBTZ0o0cU1MMURlQ0hCckI1WA?oc=5",
+            "source": "CNBC TV18"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "SOBHA",
+      "series": "EQ",
+      "direction": "UP",
+      "pct_change": 5.5,
+      "close": 1357.0,
+      "prev_close": 1286.3,
+      "delivery_percent": 19.68,
+      "raw_pct_change": 5.5,
+      "corporate_action": null,
+      "why": {
+        "headline": "No disclosed reason",
+        "confidence": "none",
+        "evidence": []
+      }
+    },
+    {
+      "symbol": "SCHNEIDER",
+      "series": "EQ",
+      "direction": "UP",
+      "pct_change": 5.47,
+      "close": 1088.4,
+      "prev_close": 1032.0,
+      "delivery_percent": 50.04,
+      "raw_pct_change": 5.47,
+      "corporate_action": null,
+      "why": {
+        "headline": "Results (Scanx)",
+        "confidence": "low",
+        "evidence": [
+          {
+            "tier": "news",
+            "kind": "results",
+            "detail": "Schneider Electric Infra Q2FY27 results: Net profit falls 43% to \u20b929.65 crore",
+            "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORk8tTHdER2tIQkEzRERYRjl1QlZPZ3RHT05oWGc5ckJqWmJmY0QyT20zaWxxRDMybXNZXzVIWEFzeFF2ZmJNQUtxRktCV3J0U0xkM1V2ZkQ2alBxMlY5eTZDS2RYdl92UkVFRnIwQ0hnSGhxdzdjVkJIalZHY05YZVQ2ZUo1Qm9oTG1fMzlnc0ZkQUhTWXowQzVjcURXWU93Y0ljM3lyb09GRHFvVmdJSE1rZ1luLXprREFOVDZaM3FheWNG?oc=5",
+            "source": "Scanx"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "AVL",
+      "series": "EQ",
+      "direction": "UP",
+      "pct_change": 5.42,
+      "close": 560.35,
+      "prev_close": 531.55,
+      "delivery_percent": 31.3,
+      "raw_pct_change": 5.42,
+      "corporate_action": null,
+      "why": {
+        "headline": "No disclosed reason",
+        "confidence": "none",
+        "evidence": []
+      }
+    },
+    {
+      "symbol": "FIRSTCRY",
+      "series": "EQ",
+      "direction": "UP",
+      "pct_change": 5.31,
+      "close": 168.68,
+      "prev_close": 160.17,
+      "delivery_percent": 32.64,
+      "raw_pct_change": 5.31,
+      "corporate_action": null,
+      "why": {
+        "headline": "No disclosed reason",
+        "confidence": "none",
+        "evidence": []
+      }
+    },
+    {
+      "symbol": "PRESTIGE",
+      "series": "EQ",
+      "direction": "UP",
+      "pct_change": 5.3,
+      "close": 1891.9,
+      "prev_close": 1796.7,
+      "delivery_percent": 64.07,
+      "raw_pct_change": 5.3,
+      "corporate_action": null,
+      "why": {
+        "headline": "Results (Moneycontrol)",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "tier": "news",
+            "kind": "results",
+            "detail": "Realty shares snap 5-day rally amid profit booking; Godrej Properties, Phoenix Mills, Prestige Estates fall up to 3%",
+            "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNaWtrZGhhZFgtY2FNSUJVRk5tcEFsc1NUajZVQmFHSGdDMWxwREx3TTdsUS1yWmxpZHNuX1FVZVdSVWo1bnp2S05sZWppZ0hLQlRNVVh3MnJWSmljSkgtamN6Y2dMdUM5TDFFNGZ2dkJPdTJON05wZ3dfYnRfc19uOTFqWHVZeDJaZktpcGEzYzRGZHZseFl6c1ZDSndtREgxamJIOVYzZjdIUllJTXFsYjVPVll2X0EyRVVSOWxqazFsSjRRTTI1RTNCRnc5WkVRQzY0Uml2aDVmbThxOXVvanJ6LUFNSzBWb2ZZRFdyQnY4aDFQdU1YYVJPVVIyTmRDOW01RUJPRE4?oc=5",
+            "source": "Moneycontrol"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "SAATVIKGL",
+      "series": "EQ",
+      "direction": "UP",
+      "pct_change": 5.27,
+      "close": 414.35,
+      "prev_close": 393.6,
+      "delivery_percent": 38.4,
+      "raw_pct_change": 5.27,
+      "corporate_action": null,
+      "why": {
+        "headline": "No disclosed reason",
+        "confidence": "none",
+        "evidence": []
+      }
+    },
+    {
+      "symbol": "SHILPAMED",
+      "series": "EQ",
+      "direction": "UP",
+      "pct_change": 5.27,
+      "close": 890.85,
+      "prev_close": 846.25,
+      "delivery_percent": 58.85,
+      "raw_pct_change": 5.27,
+      "corporate_action": null,
+      "why": {
+        "headline": "No disclosed reason",
+        "confidence": "none",
+        "evidence": []
+      }
+    },
+    {
+      "symbol": "ETERNAL",
+      "series": "EQ",
+      "direction": "UP",
+      "pct_change": 5.18,
+      "close": 381.8,
+      "prev_close": 363.0,
+      "delivery_percent": 69.48,
+      "raw_pct_change": 5.18,
+      "corporate_action": null,
+      "why": {
+        "headline": "No disclosed reason",
+        "confidence": "none",
+        "evidence": []
+      }
+    },
+    {
+      "symbol": "AGARWALEYE",
+      "series": "EQ",
+      "direction": "UP",
+      "pct_change": 5.18,
+      "close": 611.45,
+      "prev_close": 581.35,
+      "delivery_percent": 49.33,
+      "raw_pct_change": 5.18,
+      "corporate_action": null,
+      "why": {
+        "headline": "No disclosed reason",
+        "confidence": "none",
+        "evidence": []
+      }
+    },
+    {
+      "symbol": "DIVISLAB",
+      "series": "EQ",
+      "direction": "UP",
+      "pct_change": 5.18,
+      "close": 12158.5,
+      "prev_close": 11560.0,
+      "delivery_percent": 67.18,
+      "raw_pct_change": 5.18,
+      "corporate_action": null,
+      "why": {
+        "headline": "No disclosed reason",
+        "confidence": "none",
+        "evidence": []
+      }
+    },
+    {
+      "symbol": "CIEINDIA",
+      "series": "EQ",
+      "direction": "UP",
+      "pct_change": 5.17,
+      "close": 392.55,
+      "prev_close": 373.25,
+      "delivery_percent": 34.8,
+      "raw_pct_change": 5.17,
+      "corporate_action": null,
+      "why": {
+        "headline": "Results (Scanx)",
+        "confidence": "low",
+        "evidence": [
+          {
+            "tier": "news",
+            "kind": "results",
+            "detail": "CIE Automotive India Q2FY27 Results: Board approves standalone and consolidated financials",
+            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdm9NaGZCY2t0UnJoeWFkZWVMaFFEalVvUXBCQzVOVWxyNExZN2t0MVk4UHJ2YXk4TUZLblVFSE1tM0VLTXdTZ2d2SHRHWkt2ZVFhcVFPdkFVejJEcU5oaDBUYzFVdGJqZUJCallKeFd5eUE1dDkxbFp6c0ZESFR2a2ZOOUI0UGJsQTVMUFUwXzFNLTNMT1JvdU9WMjFCWEFiUXFuSEl5RC1ROXNuTnpwX1dGUGl6WUdPT1E?oc=5",
+            "source": "Scanx"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "MCX",
+      "series": "EQ",
+      "direction": "UP",
+      "pct_change": 5.15,
+      "close": 4100.7,
+      "prev_close": 3900.0,
+      "delivery_percent": 42.19,
+      "raw_pct_change": 5.15,
+      "corporate_action": null,
+      "why": {
+        "headline": "No disclosed reason",
+        "confidence": "none",
+        "evidence": []
+      }
+    },
+    {
+      "symbol": "OBEROIRLTY",
+      "series": "EQ",
+      "direction": "UP",
+      "pct_change": 5.12,
+      "close": 1985.9,
+      "prev_close": 1889.2,
+      "delivery_percent": 51.67,
+      "raw_pct_change": 5.12,
+      "corporate_action": null,
+      "why": {
+        "headline": "Results (Scanx)",
+        "confidence": "low",
+        "evidence": [
+          {
+            "tier": "news",
+            "kind": "results",
+            "detail": "Oberoi Realty Q2FY27 Results: Net profit rises 39% QoQ to \u20b9759 crore",
+            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYlhodE5qNkpGaDZvUDdoZjRtQUNUSFJySng3bmU1dHVYb25IVFBCenA4STV3Q256azNXLTF4YXViYjVKR0Zwc2VhVjlqOU5LNE1fcHhZeDVCSjFOUGNVNWdQVm5BaGRVR2ktN21fOUpXYllhRlFOOUpLWDlNU0VSaG9McnhEZTM0Z3o0bGdkVVJRMm42bm9pOEd5QzE1VDFRZnJyaFFHeHJyZ1JqQnlB?oc=5",
+            "source": "Scanx"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "ALKYLAMINE",
+      "series": "EQ",
+      "direction": "UP",
+      "pct_change": 5.08,
+      "close": 1581.0,
+      "prev_close": 1504.5,
+      "delivery_percent": 15.13,
+      "raw_pct_change": 5.08,
+      "corporate_action": null,
+      "why": {
+        "headline": "No disclosed reason",
+        "confidence": "none",
+        "evidence": []
+      }
+    },
+    {
+      "symbol": "NHPC",
+      "series": "EQ",
+      "direction": "UP",
+      "pct_change": 5.05,
+      "close": 79.47,
+      "prev_close": 75.65,
+      "delivery_percent": 65.77,
+      "raw_pct_change": 5.05,
+      "corporate_action": null,
+      "why": {
+        "headline": "No disclosed reason",
+        "confidence": "none",
+        "evidence": []
+      }
+    },
+    {
+      "symbol": "UTLSOLAR",
+      "series": "EQ",
+      "direction": "UP",
+      "pct_change": 4.99,
+      "close": 296.85,
+      "prev_close": 282.75,
+      "delivery_percent": 64.58,
+      "raw_pct_change": 4.99,
+      "corporate_action": null,
+      "why": {
+        "headline": "Explainer (Business Upturn)",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "tier": "news",
+            "kind": "explainer",
+            "detail": "Why did Fujiyama Power shares rally over 4% today? Circuit filter tightened to 5%",
+            "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObXQ2NmdrTWw5NG9DYktRc0c2TVFuUnNkSURNTVRWYlF0WVJKckhrcmQxdmQ2TE4wSl9sTlR1V3VlRGttYXE4bHd3U2RLdzYwU0oxZkJXU0RJbWJkMlpnVWFvM1p2YzVhejQ5SXY4NFFkcWd6MjNwNjRPVFFENGhsZTg0UVlIbGtOb1hKRUFWT3R5SHJRbmpoXzBQMElZSnZqUVJrc3hEaTBUUl9LZ2tQaWx4SGcya3RENGhBRg?oc=5",
+            "source": "Business Upturn"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "PWL",
+      "series": "EQ",
+      "direction": "UP",
+      "pct_change": 4.96,
+      "close": 137.95,
+      "prev_close": 131.43,
+      "delivery_percent": 43.59,
+      "raw_pct_change": 4.96,
+      "corporate_action": null,
+      "why": {
+        "headline": "Fundraise Or Deal (Upstox)",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "tier": "news",
+            "kind": "fundraise or deal",
+            "detail": "Lenskart, Pine Labs to PhysicsWallah: Which November 2025 IPOs delivered the best returns after 1 year?",
+            "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQcWctTERwQnFBYzhUOTAyZDdFRWszdnYwQ0Fxc2h6OW9GR1hSaDZTQ3Y2bHkxS2R0cWhYWXpvWTBySml6MmIyVEs1QzVXYVhmRnlRVEtHbUdCbFdUSExMNUlkdXNsc2Z4TzktbzZWRG1MRmJlSmtHVVBvMklsV0pyRUZkUzRSM2p1Ym1BLTZtY1BRbG9jc3JFMkFmbG5RUS0yU2ZtM01lbnpqb2Jnb1lrdHFYMkRoOUdOUDNMaVNPVDA0N3NoX2ZvQlUtRENUcnpiQndmZzlERGwyV2Zqbll4d0UzSnNCRGExVGc?oc=5",
+            "source": "Upstox"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "FEDERALBNK",
+      "series": "EQ",
+      "direction": "UP",
+      "pct_change": 4.89,
+      "close": 377.6,
+      "prev_close": 360.0,
+      "delivery_percent": 76.99,
+      "raw_pct_change": 4.89,
+      "corporate_action": null,
+      "why": {
+        "headline": "Rating Change disclosed to the exchange",
+        "confidence": "high",
+        "evidence": [
+          {
+            "tier": "filing",
+            "kind": "rating change",
+            "detail": "The Federal Bank Limited has informed the Exchange about Credit Rating",
+            "url": "https://nsearchives.nseindia.in/corporate/FEDERALBNK_27112026170344_SE_Intimation_Credit_ratings_SP_27112026-S.pdf",
+            "source": "27 Nov 17:08"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "NTPC",
+      "series": "EQ",
+      "direction": "UP",
+      "pct_change": 4.88,
+      "close": 335.35,
+      "prev_close": 319.75,
+      "delivery_percent": 82.51,
+      "raw_pct_change": 4.88,
+      "corporate_action": null,
+      "why": {
+        "headline": "Operations (Business Standard)",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "tier": "news",
+            "kind": "operations",
+            "detail": "NTPC plans 4.8 GW new thermal capacity across four states to meet demand",
+            "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOcUYzem9nZ0pRclpCb09OVUtBU0t0QVNITEJwRjRFcE51aTZKcERjTERlWVBEUk5xa1ExSXpjQ3h1S2xVSkhpUURCNDUzMUluakNDeEoyT2RrSGNfc3dRVklRYm5tTFgtbjR3cndKZXo0d0Z0R19ZSlRSUkIySWF6UkdpUlF2U1JRc2JWQjRUM2VENFBibFpVQS13MUNNazBmaEdBLVFRbVJOd3dmSmhjOW9HYmIwbGtveGlONmh4Y0dZemwwa2JmOG5RNE5ycFFWdFdDWFBGZzjSAd4BQVVfeXFMUHlqUGNNYy11OVJDOVBRSTRTcFpRV3Y4b2JvSXZZbnR1ZWZfbkZzUy0yTmVOb2RsQTE3RklaUDJiZW15VzRkTk9WOURHdGR2U1ZQRkhaa2pjWlg1a2VMNFNXcDlpWndxNVJMbHVtU1VxRlZGZFpwUXdwdGE1R2NrX3d2cm9CQ2J2SlJRYW1xeE52TkJyMmFXbWFSdlk1R0xkTi1MZzZ4ZWFGZWI0WG1aTDJLQlZuQTl6eHFORDNZT0lCTTZReXc3VmdBalNXRk1rWWI1eEdZbFBRSUVPdDBR?oc=5",
+            "source": "Business Standard"
+          },
+          {
+            "tier": "news",
+            "kind": "management change",
+            "detail": "Fake Appointment Letters Circulated In NTPC Mouda\u2019s Name, Public Cautioned Against Job Fraud",
+            "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQVVR2NktMUWZEcjhwU0ZLSEJLaTI1SGRScUVvODVGRC1LOGF4S3N6X0Z6Z2M4NEFXQ2FDRGRzMUM0TlJoaEVMSWhGVkdkZUoxYkpxTWlxaWFNbENXUEFrWUNuOVYxcW9tNGNhQ0tzUjRnUmxvMlJ6RlZhNEtSV2xjVVduN1dGQUpOaXR6QnE1SnV5MTd1aWg0b0FZaVoyOU1OV2RRRGpPZ2hzV1lNOUhRbkg0YVV2Vy14eXFGQVFReHF5X0E1MHFSTnQ0cWtkWUlaTExnWEJaUUhtZ05TN09qS2F6bmFybDRLNlQ4bkZBRlBqUlBBV2c00gH8AUFVX3lxTE9xUVZpUlRjaG84bDVTZlg2c2IzY1hNTGtHOTRzOWxER2w4ZE0yMF84RUVJNENtOEpSNUNsMlNsZ2ZDalhhVXBFR1FjTW5FYUhrY1ppRXZhTG54OE1kUzlhU1p6VkZRU2ZEU2RCei1PcGE0TEpsN2ViQlBJY0Exb1VWMjZsa2drYVZfY0NFYjA4LVdoTW5KQVdxRHlkWWZnbEg0YVo1dUNKekVCN2lJYzY5R0IxN3gwM2NsdlpLakpoTVdLTnBkdVhhVG5XNTJPX2sxbG1VMHhYc3lFbkVkeTEwckF4MGVjX01ESFZ0ZHQ0NmlpWEdhRE1VZjZjRg?oc=5",
+            "source": "Times of India"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "TECHM",
+      "series": "EQ",
+      "direction": "UP",
+      "pct_change": 4.8,
+      "close": 950.5,
+      "prev_close": 906.95,
+      "delivery_percent": 65.67,
+      "raw_pct_change": -47.6,
+      "corporate_action": "Bonus 1:1",
+      "why": {
+        "headline": "Capital Action (Business Standard)",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "tier": "corporate action",
+            "kind": "bonus issue",
+            "detail": "Bonus 1:1",
+            "url": "",
+            "source": ""
+          },
+          {
+            "tier": "news",
+            "kind": "capital action",
+            "detail": "Last day to buy Tech Mahindra shares for bonus eligibility: Key details",
+            "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQczc1MzhzSGU5eEdkdXZvQ21ObUhObkYwZDlrXzlLbWR0UjRxUDhBUUszUzkwNXhNbjVRUG9DWlJsMmo3S0haT2Z2d2dxbm1WcFdSeDV0VVBNV0FKZ3ktZl9tSVFTRTJNMWYtZmY2YkgyZ3VnOU5vTGhlV1VPTktIQ3NYZXA4azQ0ZFNKZF9IU2RiT1lmMGJYZ0dkUl9rQVdUR2FEaXBZbmNxX0VlQjZiZC1zR1lBUHp0NERjOWUyb0I5b1E1UE93SGd3amR1SndKNTNB0gHYAUFVX3lxTE0xQVRfTWVXMUMxbVlrTzN2emJQRWZRbHJvSGtnbnlDMjYzTzFkTXlLU0U0Y05CMmdrWGV2YjBCNmFLZGlJYTdFZnpBaXJDLXhjN2dNZ2xtRkpUY0F4UzJoS2VaVWJIbl9JRnlPT3RaYkdRWTBUdkdXdVpNUk1fLVJpYUtEVGR6SDc5QU5mYlpVOHdEdWZyX3FsZ1c2a2N3VEk5TVVjeUtuMFZUajVSNkRvaTBzRXVRYnp4UDBjNUVYcXRqTTBmYTRrYXhlZWxrcjhpWXRIZHAyVw?oc=5",
+            "source": "Business Standard"
+          },
+          {
+            "tier": "news",
+            "kind": "capital action",
+            "detail": "Tech Mahindra shares trade ex-bonus from today - All you need to know",
+            "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNcXFSRzRveUVTQWRObHVyY0Z1OWQ2WV91cG9lYVFhWEctSFV6T2ZOeGFUbi11X0xxUU5sdnFYY2N4NkVkanJMWVZZMUQ5b09rei1uUXJUS3NDRmVzTTVycEJWekRJSkktQWE5cTIwZHJmbzJvUUNyV3ZodDFmNHU2TWtycUd3VmlmYmcwTXhJUjF6eXY5UTc4Tjg0TUFoSmI0Q3BZcjRFNUVFWGhsd3Z5eXNxY0tIZ0NFMWJseWxRNlVWZ2c0Q0lObzBaSEQyQ3I3MzVZelk5UTRlYy1PRW1SVFhmaDlyY2UxTTR30gHwAUFVX3lxTFBWaVNYeEVuNmxUZ0JFNWo4ZkFnVk1rUFVMTDNZemxhcDhxVE12aVl0WVA0a3FidEVvWWF4Ml81YzhRdjZyYW9IcnRpQVZmOWNKZFQ0LXh0V2VzSlVKeUJOZGdkWldnRGVQc3A0aUNiazRNSWxsNWpTbGRFazBXdk5lZWhlaXhZM0Z4X0NHbG9GRjRYM1E2VUIwQ0VlYko0WGlfQ3RFd3FySFpLQTlCdVA3YmJMbV81dG9nSG5qcVNGbUNlNlVFcklJU2FyeVpuMkRkYmYtTElZczVzdTdQSlF6ZDdrZVFKSGlZMEl0cWl1MQ?oc=5",
+            "source": "CNBC TV18"
+          },
+          {
+            "tier": "news",
+            "kind": "capital action",
+            "detail": "Tech Mahindra shares in focus as firm to trade ex-bonus from today. What should shareholders know?",
+            "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQcndZQXRzQjktZkRmVU1RVzdDQV9YUjFBOVNUczJKV1RVaXpOVDRQMmV1QWp3M0g3ZUlQWTQ5OTY3MHhBdFNraUxpRTJROXZTajcyQ3JQQTVRM3dyQ2xaYVdJcnNub2NlS0ZoNk1OVXYzSlFhVVVmZ2JEbmFQYXVKM0FZZWo4VkRDaVZ4LTBvdHFNQUwzUUZNeXpnOGl1QUU1LUpiMmxVV0ZLUFUzby1kMmxRTEl4a3V6eGNpaHFlUk16UURWaTBodXdzNzczU3VnUFZMTXlxVjJ5RWRKbDZpZ3V3bVJZclFVdURMX2QzUl9TREVXR1hvWk51NG9PV05VWjhRY2l5UnRZQlXSAYQCQVVfeXFMUDZZcHJoM2ZuS3NkdUlUVkRfZjdrWlk1Y1ZvdEVjQkF2cjZybFNVanRZTm40QkJEaXN4cTRwMVR3TDdNdmFPVnBkNnZIbFhxWFRkTEMwQ3hRU0ltUjRRWWNQZUs5djBwSmdmWkxJWXlWZXVxc0U2cFFfek41aEtKb3B5eW9NaTdmN3lqMTBaMkQ0UHJaSkl3aEl1OFJMeld0amlEWmRPNHp4R1c0S3RLeW5lVU1PSUNqQzFscnktSm9UX3JMc0twMTBfdWxHVHRqWFBPOHJGT1JBMmh4RmtQMmdtam9GU1dpZ1J4S0cxenk1Vjk2LUtLamU3NFVjbzgzWkhvTjg?oc=5",
+            "source": "Economic Times"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "TARC",
       "series": "EQ",
       "direction": "UP",
       "pct_change": 4.77,
-      "close": 2576.3,
-      "prev_close": 2458.9,
-      "delivery_percent": 43.09,
+      "close": 127.76,
+      "prev_close": 121.94,
+      "delivery_percent": 65.1,
       "raw_pct_change": 4.77,
       "corporate_action": null,
       "why": {
@@ -540,14 +1161,14 @@
       }
     },
     {
-      "symbol": "TSFINV",
+      "symbol": "FORCEMOT",
       "series": "EQ",
       "direction": "UP",
-      "pct_change": 4.74,
-      "close": 449.3,
-      "prev_close": 428.95,
-      "delivery_percent": 66.31,
-      "raw_pct_change": 4.74,
+      "pct_change": 4.75,
+      "close": 21137.0,
+      "prev_close": 20179.0,
+      "delivery_percent": 29.72,
+      "raw_pct_change": 4.75,
       "corporate_action": null,
       "why": {
         "headline": "No disclosed reason",
@@ -556,142 +1177,102 @@
       }
     },
     {
-      "symbol": "MAHSEAMLES",
+      "symbol": "LUPIN",
       "series": "EQ",
       "direction": "UP",
-      "pct_change": 4.5,
-      "close": 471.65,
-      "prev_close": 451.35,
-      "delivery_percent": 47.94,
-      "raw_pct_change": 4.5,
+      "pct_change": 4.71,
+      "close": 2111.0,
+      "prev_close": 2016.0,
+      "delivery_percent": 51.25,
+      "raw_pct_change": 4.71,
       "corporate_action": null,
       "why": {
-        "headline": "No disclosed reason",
-        "confidence": "none",
-        "evidence": []
-      }
-    },
-    {
-      "symbol": "BLUESTONE",
-      "series": "EQ",
-      "direction": "UP",
-      "pct_change": 4.48,
-      "close": 689.85,
-      "prev_close": 660.25,
-      "delivery_percent": 37.92,
-      "raw_pct_change": 4.48,
-      "corporate_action": null,
-      "why": {
-        "headline": "No disclosed reason",
-        "confidence": "none",
-        "evidence": []
-      }
-    },
-    {
-      "symbol": "GRSE",
-      "series": "EQ",
-      "direction": "UP",
-      "pct_change": 4.46,
-      "close": 2144.0,
-      "prev_close": 2052.4,
-      "delivery_percent": 20.16,
-      "raw_pct_change": 4.46,
-      "corporate_action": null,
-      "why": {
-        "headline": "No disclosed reason",
-        "confidence": "none",
-        "evidence": []
-      }
-    },
-    {
-      "symbol": "DATAPATTNS",
-      "series": "EQ",
-      "direction": "UP",
-      "pct_change": 4.39,
-      "close": 4336.9,
-      "prev_close": 4154.7,
-      "delivery_percent": 17.4,
-      "raw_pct_change": 4.39,
-      "corporate_action": null,
-      "why": {
-        "headline": "No disclosed reason",
-        "confidence": "none",
-        "evidence": []
-      }
-    },
-    {
-      "symbol": "NEOGEN",
-      "series": "EQ",
-      "direction": "UP",
-      "pct_change": 4.38,
-      "close": 2870.9,
-      "prev_close": 2750.5,
-      "delivery_percent": 39.63,
-      "raw_pct_change": 4.38,
-      "corporate_action": null,
-      "why": {
-        "headline": "No disclosed reason",
-        "confidence": "none",
-        "evidence": []
-      }
-    },
-    {
-      "symbol": "KITEX",
-      "series": "EQ",
-      "direction": "UP",
-      "pct_change": 4.22,
-      "close": 127.99,
-      "prev_close": 122.81,
-      "delivery_percent": 18.92,
-      "raw_pct_change": 4.22,
-      "corporate_action": null,
-      "why": {
-        "headline": "Sector Pricing (Moneycontrol)",
+        "headline": "Operations (Upstox)",
         "confidence": "medium",
         "evidence": [
           {
             "tier": "news",
-            "kind": "sector pricing",
-            "detail": "Textile stocks: Gokaldas Exports, Arvind, Kitex Garments fall as proposed US tariffs raise export...",
-            "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxPaDlEN3A4dndVSk5fUi1DME9sQXdUcE1RblptVEdIUmFkSHExa2FqZ1RmSGtBSF9VMHZXaVZyYXdBUmJJTngzVUNFMkFqaVJZMVBnOWxWeWJKSk4wcTVuUmpEYWhWUHJYRzBWSFMxUXF1dVZOWks2dVhaVkdHRGlwOVQ4anU0UmtERnN2VC0tVUxKMHh6c0c0TU5aOVN1eUxQN05BaHlObENfZ0xJSEtaaElMMFZQVzhjODVxa29GLU13N2c1UEc2aG1QRTRDUjNFbGNHX1Y3bURJdHZEbWZ6MXZhRU5CWHJoalZ6LWM1Y01Mdzh1UWxsUkNkM05mQzhlRTNRY05aRHl1Y3VtZXY5MnQ5LXpXVUtzMHVQQzJkM0paNnM2R0FTS012Sm5QUEI3WnJIalVTQXJTeEXSAcACQVVfeXFMT2FLdHA1SUNUQ3JjVVUwYWV5ckh2bEowM3RaNFRER2VwRHFyUkdHdnJkN3VVYjFINWhQb080ZjVCNVFqZnlLbE51VGNVNm1wYkZ2TTVsbHk3OXBvTC1KOXd3YXNvM1pyRW5MRDNaTWxOUEZWVDBpNTdBS21vNVVtdjdhcnpnUFBiTkl4eks1WFdjUlQydWVBeDduWDQ5a1hHYmtZUDJsajZZcDBfbmJRUi16a3VMcF9uS2VkQkliVjA4ZXNlTXk2bTU0TEFiUHliR09HdjdVY21nUGJGYUxWUnZzem5LbTc5ZXpsdG9jaE92dG5XN3EzMXJWVjZabzBXbmlRVnJ4dGRHVTkwNGxMb0o0VW9aOGVtOUQxdWc2anJxUGNKenR0X196c1pReHg3YWhOY1cxSzNzcnY2VzF3WDA?oc=5",
+            "kind": "operations",
+            "detail": "Lupin shares soar over 5% on securing US FDA approval for launch of Sitagliptin Tablets in USA",
+            "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNTERWR2owbW1CWjJEUk9lVFVyR3NpbUtiTF9XS1hWY1VLTGJlUEhJV3dpN19fc0tZT1lFendMcFg1M01UR0hiekd6NVZ3SGZCUVhBUWIwNVhCek9aQmQzZVpJS2NweUtNY1p2ODQtYlhLT0FEVDl1XzR0NGdUaEl0NjNNaDIybEx2UjIwa0laVVJNNF8tbXNycFVhcXRiZ0RJY3F0Z3FzNkExSnpkUUJoXzhhWG4wSjlXTGoyZjg2bnBBbkk4THluZmF1eFdER0VUa2NQY19UYWt5d2NNNUw2X1ZvX09WdEE?oc=5",
+            "source": "Upstox"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "TIINDIA",
+      "series": "EQ",
+      "direction": "UP",
+      "pct_change": 4.69,
+      "close": 2348.5,
+      "prev_close": 2243.2,
+      "delivery_percent": 57.5,
+      "raw_pct_change": 4.69,
+      "corporate_action": null,
+      "why": {
+        "headline": "Results (Scanx)",
+        "confidence": "low",
+        "evidence": [
+          {
+            "tier": "news",
+            "kind": "results",
+            "detail": "Tube Investments of India Q4 FY2026 Earnings Call: Revenue Growth, EV Scale-Up, and Strategic Updates",
+            "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOdnZhSDN6c0V6X0tfaFo2YWVhcnR4MVRnSVZRQmtQSWMzeG5oRGl3VElxTC0zVGJxRUNxcTVUeHRuOUg5OFBlSzFNYjNOX245YktFVWVrSTVLOXhESXhMUWRhXy16UVdYaE5LLVpFV05wbFBrc3A4OGdkU1pCUjNobDhUMURMNjdmQ2VEU0wzeVZhWkZvT2lrLXRjVVItXzhIcGVqVy15YjYwdTVBLVRKcm12WF9fcVdIOXBXaHM3VksyQXhRdThHd0U3aGRwSGZ5eWxEMEVzREZpMWRhUGpSR1V0TTBIRFhSTHVB?oc=5",
+            "source": "Scanx"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "SUPREMEIND",
+      "series": "EQ",
+      "direction": "UP",
+      "pct_change": 4.63,
+      "close": 3348.3,
+      "prev_close": 3200.0,
+      "delivery_percent": 59.15,
+      "raw_pct_change": 4.63,
+      "corporate_action": null,
+      "why": {
+        "headline": "No disclosed reason",
+        "confidence": "none",
+        "evidence": []
+      }
+    },
+    {
+      "symbol": "PHOENIXLTD",
+      "series": "EQ",
+      "direction": "UP",
+      "pct_change": 4.57,
+      "close": 2331.6,
+      "prev_close": 2229.7,
+      "delivery_percent": 67.12,
+      "raw_pct_change": 4.57,
+      "corporate_action": null,
+      "why": {
+        "headline": "Results (Moneycontrol)",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "tier": "news",
+            "kind": "results",
+            "detail": "Realty shares snap 5-day rally amid profit booking; Godrej Properties, Phoenix Mills, Prestige Estates fall up to 3%",
+            "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNaWtrZGhhZFgtY2FNSUJVRk5tcEFsc1NUajZVQmFHSGdDMWxwREx3TTdsUS1yWmxpZHNuX1FVZVdSVWo1bnp2S05sZWppZ0hLQlRNVVh3MnJWSmljSkgtamN6Y2dMdUM5TDFFNGZ2dkJPdTJON05wZ3dfYnRfc19uOTFqWHVZeDJaZktpcGEzYzRGZHZseFl6c1ZDSndtREgxamJIOVYzZjdIUllJTXFsYjVPVll2X0EyRVVSOWxqazFsSjRRTTI1RTNCRnc5WkVRQzY0Uml2aDVmbThxOXVvanJ6LUFNSzBWb2ZZRFdyQnY4aDFQdU1YYVJPVVIyTmRDOW01RUJPRE4?oc=5",
             "source": "Moneycontrol"
           }
         ]
       }
     },
     {
-      "symbol": "ACI",
+      "symbol": "SONACOMS",
       "series": "EQ",
       "direction": "UP",
-      "pct_change": 4.19,
-      "close": 449.15,
-      "prev_close": 431.1,
-      "delivery_percent": 48.14,
-      "raw_pct_change": 4.19,
-      "corporate_action": null,
-      "why": {
-        "headline": "Management Change (Scanx)",
-        "confidence": "low",
-        "evidence": [
-          {
-            "tier": "news",
-            "kind": "management change",
-            "detail": "Archean Chemical appoints Rajesh Nair as CEO of SiCSem subsidiary",
-            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNXzFjbTBqQ1VoeUxqVXRxcEFWOUh3aGdTenRKd2E5dkdDY3RkaEF2cjNsQjlQUzhpYmIzMXBHeDYzcUVkbFFMcjA4Uk1JeHlHWUVDT0Z5THNpUG1SODE2U2lVRW1MY1pONGRicTRUWElPUzJ2cWZYbjJlSklvdzI5dDQwMlBPQ3dvU1AxaUtQbjVzZmhxUVMzYkt2VkNsaURXR3R3eXd0YkkwQkl4MEt4a3BuM0ZMbjA?oc=5",
-            "source": "Scanx"
-          }
-        ]
-      }
-    },
-    {
-      "symbol": "BDL",
-      "series": "EQ",
-      "direction": "UP",
-      "pct_change": 4.13,
-      "close": 1077.5,
-      "prev_close": 1034.8,
-      "delivery_percent": 24.68,
-      "raw_pct_change": 4.13,
+      "pct_change": 4.54,
+      "close": 918.9,
+      "prev_close": 879.0,
+      "delivery_percent": 51.62,
+      "raw_pct_change": 4.54,
       "corporate_action": null,
       "why": {
         "headline": "No disclosed reason",
@@ -700,45 +1281,14 @@
       }
     },
     {
-      "symbol": "TRIDENT",
+      "symbol": "LTTS",
       "series": "EQ",
       "direction": "UP",
-      "pct_change": 4.04,
-      "close": 23.68,
-      "prev_close": 22.76,
-      "delivery_percent": 23.9,
-      "raw_pct_change": 4.04,
-      "corporate_action": null,
-      "why": {
-        "headline": "M&A Or Stake (Scanx)",
-        "confidence": "low",
-        "evidence": [
-          {
-            "tier": "news",
-            "kind": "M&A or stake",
-            "detail": "Trident Texofab promoter group acquires 12,028 shares, stake up to 7.79%",
-            "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPV21fcFlscmtKYXYwZTQ4VHEwMlVJN0tkTUR3Vkt4Z2pRTFdEMTh3R2czemdHYndrTDZlVDd0ZFJDc3ZFYmVEZGxadU90TURUVnJvSEpxQVRRcE95dV9SOUlQb25idkhNSHF6bFB0bnVSTnl1LVBDZHpQbFFraElmUG0yY0ROcVNLaWNXeFV3aFd1TWhzRklxMVgxNVZyY1JnLUVfZlVyc29vanFDanZKZkFqeFdqNzR6UFpGUGJR?oc=5",
-            "source": "Scanx"
-          },
-          {
-            "tier": "news",
-            "kind": "results",
-            "detail": "Trident Q2FY27 Results: Net profit up 93% YoY to \u20b9176 crore",
-            "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQWNKeVBsalpFZEJEWUNVWVJNY2xzRkVNTlNoWWN1b1JkeEh0YnhKNnhEUjd1alEzN1hLbmQ3SEc1VW5vVmxCdXdUV1pKU1FqZnFibll1bmVWZkhNa3pmWnNlcndoQ2lLUjRrekItN0ZrZ3hZVmx3SkVpSGw3MGFaLURUbmxzcVV0eGYtSjVNZjY3NzlJZ05zaEJUNkh4ODlVbzV1MGhBR0pDUkpZV05sMUdmckg?oc=5",
-            "source": "Scanx"
-          }
-        ]
-      }
-    },
-    {
-      "symbol": "MAZDOCK",
-      "series": "EQ",
-      "direction": "UP",
-      "pct_change": 4.02,
-      "close": 1890.0,
-      "prev_close": 1817.0,
-      "delivery_percent": 16.68,
-      "raw_pct_change": 4.02,
+      "pct_change": 4.53,
+      "close": 4418.8,
+      "prev_close": 4227.2,
+      "delivery_percent": 51.39,
+      "raw_pct_change": 4.53,
       "corporate_action": null,
       "why": {
         "headline": "No disclosed reason",
@@ -747,101 +1297,441 @@
       }
     },
     {
-      "symbol": "ENDURANCE",
+      "symbol": "ASTRAMICRO",
       "series": "EQ",
-      "direction": "DOWN",
-      "pct_change": -4.06,
-      "close": 2587.4,
-      "prev_close": 2696.8,
-      "delivery_percent": 67.53,
-      "raw_pct_change": -4.06,
+      "direction": "UP",
+      "pct_change": 4.52,
+      "close": 1742.3,
+      "prev_close": 1666.9,
+      "delivery_percent": 55.23,
+      "raw_pct_change": 4.52,
       "corporate_action": null,
       "why": {
-        "headline": "Results (Sahi)",
+        "headline": "Results (Scanx)",
         "confidence": "low",
         "evidence": [
           {
             "tier": "news",
             "kind": "results",
-            "detail": "Endurance Technologies Signals Upcoming New Projects And Margin Expansion In Coming Quarters",
-            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRFdJNFpwTkl4a0FwVHZkSVBsM2w0S1ZjY1p4VERuSVlEN2pFbGtkdVlON2x3d2NVcmtLWmttZXhld0tXVERzVXdrb3ZFUXlvS0h2X0gzM1FDM3pGR3doTUtPekFnY1NYNEdOOHhDN2FVZ1c0bXl4Xzd6R3dXNVVVUjNUaERBeF9IZ2lOTmUtU3Z3QU05STNWSmpQUm5RSE9vUkR3OXRJSHQxbHFUbU5IUGpnU184MEl6TXc?oc=5",
-            "source": "Sahi"
+            "detail": "Astra Microwave Q2FY27 Results: Net profit jumps 127% YoY to \u20b946.91 crore",
+            "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMEQzd1hrS1ZQUUY1Y0ZRbnJ2clpYb0k1OG1NcjQyRWJKR1ZUQzl2T1dZNUtHWnhEZnJKNHh4T0tGLXlBcHRRekxoNU5hN1RXbWkwMGNUcWRLLVkwSUVmLVNGeUlJM1JuTDNIZm1YYW1KS096a1pNcG9yQlNxZWFYaFZibk51UklTVWZzOGVZNklSTGpXMG1qN0R2alRQcVBHZEhMYVJFY1RNa0o4aTdWb2xkUkE4X0RkRks1Z09rcUNVUQ?oc=5",
+            "source": "Scanx"
           }
         ]
       }
     },
     {
-      "symbol": "HYUNDAI",
+      "symbol": "CYIENT",
       "series": "EQ",
-      "direction": "DOWN",
-      "pct_change": -4.67,
-      "close": 2006.0,
-      "prev_close": 2104.2,
-      "delivery_percent": 42.53,
-      "raw_pct_change": -4.67,
+      "direction": "UP",
+      "pct_change": 4.49,
+      "close": 1208.8,
+      "prev_close": 1156.9,
+      "delivery_percent": 51.65,
+      "raw_pct_change": 4.49,
       "corporate_action": null,
       "why": {
-        "headline": "Sector Pricing (Reuters)",
+        "headline": "Broker Action (NDTV Profit)",
         "confidence": "medium",
         "evidence": [
           {
             "tier": "news",
-            "kind": "sector pricing",
-            "detail": "Hyundai Motor India to raise prices by up to 8,000 rupees from December 1",
-            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSVd6b3hkc0EzRnVLV1hqN1Rrei1uelRwSlRoTW5TdkRpb3RXSGsxRl9mbXBlWmN1dldVal9QS2o5N3JwVzQzTGo0OERDTUs4NkFkTXBid2pPbUtUTmFyWlZyWmhEU0I1NzhnZHhhOUswb0hoejNNaFlWWmFaTF84MFFCSzgwa2VTUnNBaUhjZ0ZuSTU0cXRYSDdTalE3aThqaDcyVEduTmRKek11cmc?oc=5",
-            "source": "Reuters"
+            "kind": "broker action",
+            "detail": "IT Sector Outlook: HSBC Raises Target Prices For TCS, Infosys, HCL Tech, Wipro, Coforge, Others; Upgrades Cyient To Buy",
+            "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxORjNXS3ZYdGwzS3UwblNRYzBRbjVOTTloczlzbGVqN1JHQWR2MlpmLWM3WW5ZRjB0MDJXQ3BCSExMbDNuQTVwMTVaQk5Lc1BEeklNOXdlRlhvT084ZE5GUzFyS3A3d3NCc1ZwVDJqWl9iUTE3OW5LZUVCUzJ2NlhEYUhNaU1pNmVkMnpmSHVjUVE3aWxiRVpRTV9obGRvRWs4aDFaV3hJYVZlZkZJNGszdFpGdlZodmtYMk5rRFoyeDlCMklOcnBXWjJIYzR6QVBQZkVrUTY4aVdkTGlqdU1ycjlGVDBqeDFMajFlQdIB9AFBVV95cUxQMGlHZktmV2F2LWktanVyaWlnaTNiYmRtQXVVbXc3YXlzbjdmMmJUT3YtR1kwTFM3YThNS1VqQkhZODBkMERYNnd2U21YQlJ4QkFtZnZleW42bFZIVjZIWkkwUmNvbEIxZUl3OUJTcjZkSTQyc1BReTFzWEwzbGNPVWNCRnE2MG4tZF81elZCQzVNNi12U3JTdHlvby1nWmdIZUZQN1dkRG8xS09OTTVsWDRoc2oyMGJzeGMwMEJoWFpJclVOQ1FRVXpCaU9idjhxczRYbEZnZlZBNTk2a1VEZ0hTN3h0Z1BzN2RRamg3RUlVeksw?oc=5",
+            "source": "NDTV Profit"
           },
-          {
-            "tier": "news",
-            "kind": "sector pricing",
-            "detail": "Hyundai Motor India, Tata Motors Passenger Vehicles to raise prices from December 1",
-            "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOT1dNS0RJeDVvNU9rMUE0VEhSemhDZm5hUVQ2NkVUQzVnUXlMQmFCWjU4dDg1YWVwSkRrSTJxdm8tMWFVdkUtMllzeEF1dFhtSmxzX3dmZzRaTU9GSzZwbHkyQy1PeHJNdUlCMGNmcnp6dzBWaTFkTW01MXBCZHhMckdfZ05DZVBHbW1FanU1QWhLRDhXLTNQS3hpWFJQSmgtb2ZUUHdwV0RRcFNRX0hRazhuRF9naFBxZVdLUm1ZUQ?oc=5",
-            "source": "Reuters"
-          },
-          {
-            "tier": "news",
-            "kind": "sector pricing",
-            "detail": "Hyundai Motor India to raise prices by up to \u20b98,000 from December 1",
-            "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZzI4a3B1ejdqYzlCSTJYZV9UdGpoVlVxOG5KQklMVElodWVYTlFLV21pZm5jdWp6VzZ3SDlxdjVDRXJTV3gxVXcwR0gwNW1lMVhNYV9WTGdIQjVBdldoNlhSbGk3cDZSSVBwSEJvUHF5WEFmTzl1S05ueGhIc3lhTnJLQ0xjVXlpWHk3M2J4OHBTX1pwcVR1TmR0bGFWb1BCa21McGwxc09ab1RuV18wbGI5VmNTMnloYm00LXhCNnU1Zm05YVpONlVBcXnSAdMBQVVfeXFMUG85ZUoyWXc5eVBESHZVTGRickwwQTBfWDZ1bml4MnlQUWdEc0hIMGNOeHpKTVZFUXExQmM5dFNkMXdlRVYxSWV5Qzk1enNQMFl4Y0VRWE9HZndIbXRTZDBaalBLZl9IcHNHdlRBVHRfQmN1ZlBmZzZFbFFJQlJBbWJQUk9IVVNNQTNVcE81NE8taFRrNlFGV0xTRnJHaUt0X0xQM1lZMEp1eDdEN1JXaS0tUzN5R0p3MVdHMmhDeHhsR29xbXJ5dEhwSVhKM2Uzei00UQ?oc=5",
-            "source": "Hindu BusinessLine"
-          }
-        ]
-      }
-    },
-    {
-      "symbol": "THOMASCOOK",
-      "series": "EQ",
-      "direction": "DOWN",
-      "pct_change": -5.3,
-      "close": 127.51,
-      "prev_close": 134.64,
-      "delivery_percent": 22.91,
-      "raw_pct_change": -5.3,
-      "corporate_action": null,
-      "why": {
-        "headline": "Operations (Business Standard)",
-        "confidence": "medium",
-        "evidence": [
           {
             "tier": "news",
             "kind": "explainer",
-            "detail": "Thomas Cook shares rally 14%, soar 62% in a month; what's driving gains?",
-            "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNcFNEZHI5akRxTjlaRWtLNDl0cVFKNmNHcDc1MjJKZnJpc18xR3BOMjZTVkptNTg5amhrUDNyaGFOU0VKdURxamp5UVM0eTk3bDAzYlNaZHM5cE1tR3dYZ1NsZkVTOG1pa0lJQW9KUFVqOXRvM1BiYUF2aWE5T05lbnlQZFdDbWo0WkJPbWJ6ek9lTkpGSDZYaVc4QTNwaWxOaDFJTURtTEk0RU9zLTRsaFhOVWhfNk5tZS00WHRzMml3aHlUb2tFNGdiemM3Q0nSAdQBQVVfeXFMTzhFanVqdmxNMUNsV0hlR19tZ3JiZUNzcEhQV0lFWkxmcTVsbDdoeGhTeUZGWUh2M1VuN2hiTGUzOGo4Y3ZOSjc5cGY0allKNnhBdUU4WFRpZHZDWXNoN1VkblZSZTBiQmp5UkI2endnYmtUTU96VzN3MWkyYjZpeEhNcHZUblluLTZndmFUd3FoenRLSWF6VVJ6Q1E1M2JoMFVjcldRQWprcmFoM2VXTk0yQzFzMWdzbEVWQkRoZ21WUEFxaFZwb2RNVUtfazZIX1VENmo?oc=5",
-            "source": "Business Standard"
+            "detail": "Why are Cyient shares up over 3% today? Here's what's driving the stock",
+            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZGFSRWdIWFpZaURINjJzTWlMeWhjTU05XzkyRVJQM1pGcHYyYlpKNmFsQ2xqem9INEM5dnZSV2ZUQVlMRFA2X2dBVkExekJoazQ1b0txMERKVjliSGUzWFBFdzR1T2pOejNjNE1WYlF4M3g0OHdCcks1a3lvYmljMS1QelNRVXk3b3dGZ0J2Q1VBX2FreWlhMGNtWjdqekU4VWdMMWR6dzdkbFU?oc=5",
+            "source": "Business Upturn"
+          },
+          {
+            "tier": "news",
+            "kind": "broker action",
+            "detail": "Why are Cyient DLM shares rising over 3% today? The one EMS stock JP Morgan did not upgrade",
+            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUFZCYW1iU2VwS0FZZU9vSFcwV2tTcnRwZDRwNzVrZU1HMHlULU1VS2RvcEpNM3A4Z1NhazVXWUIxY25hRWhFX1UxTzdRTTBuUVdnNUh4OWJKUlVQREJqN0hpaThXYkFEdUxDNkVxV3NpbHdXZGtVOWNMUTREVGZHa2JnM3FDNzN5Qmx5TXdLR2tsX2doZlhIYXVtUzVoU2kyTW02cnpLcXJ0SmJLRGJWOEIzZzZ0cHM?oc=5",
+            "source": "Business Upturn"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "TIMETECHNO",
+      "series": "EQ",
+      "direction": "UP",
+      "pct_change": 4.37,
+      "close": 208.92,
+      "prev_close": 200.17,
+      "delivery_percent": 33.23,
+      "raw_pct_change": 4.37,
+      "corporate_action": null,
+      "why": {
+        "headline": "No disclosed reason",
+        "confidence": "none",
+        "evidence": []
+      }
+    },
+    {
+      "symbol": "POWERGRID",
+      "series": "EQ",
+      "direction": "UP",
+      "pct_change": 4.31,
+      "close": 279.75,
+      "prev_close": 268.2,
+      "delivery_percent": 81.22,
+      "raw_pct_change": 4.31,
+      "corporate_action": null,
+      "why": {
+        "headline": "Regulatory Or Legal disclosed to the exchange",
+        "confidence": "high",
+        "evidence": [
+          {
+            "tier": "filing",
+            "kind": "regulatory or legal",
+            "detail": "Power Grid Corporation of India Limited has informed the Exchange about Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+            "url": "https://nsearchives.nseindia.in/corporate/POWERGRID1_28112026162011_BSENSEReg30dt281126_Fine_v1.pdf",
+            "source": "28 Nov 16:20"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "OFSS",
+      "series": "EQ",
+      "direction": "UP",
+      "pct_change": 4.15,
+      "close": 9633.5,
+      "prev_close": 9250.0,
+      "delivery_percent": 70.33,
+      "raw_pct_change": 4.15,
+      "corporate_action": null,
+      "why": {
+        "headline": "Results (Scanx)",
+        "confidence": "low",
+        "evidence": [
+          {
+            "tier": "news",
+            "kind": "results",
+            "detail": "Oracle Financial Services Software publishes Q1FY27 results in newspapers",
+            "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOMFhTTVMzZHdpczZiTk90Zm5CTlh5X0lvLThXWUZCTXRNUHRIaFdWZzloUzhnUUI2MUN3UE45TjdOM1dqdThWTHMwakREenhQUVlNSEJVbHZKZlUzLU1kR2RGMXV5TjJlSk9VY3ZObndBczRJQ3dOdVJCVUluRDE0QUhXYnZpWXl4SU1RRlpUR1pPTEtLXzRId2s5dVk3Yld1MW80a0dPYzhaeVJRV3RrZUdCSlpUclJlQlc0WC1XWlJuc19TTWRlOWZLQ2NWbnlySGExb0VsT0lrbGRrRDltX01wNjJqS0tLcHZGOFFibjd1UjROanlhN0pNUThzR2hwcHFwdU9leTNEY3JmVXFlN0FZOWZmQQ?oc=5",
+            "source": "Scanx"
           },
           {
             "tier": "news",
             "kind": "operations",
-            "detail": "Thomas Cook India launches Europe Summer 2027 holidays offers",
-            "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQzFEMTVZUzJ5ekhwV05jQVBNTENlOGFaQkttTWlndkRtNWhNR0ZSdk1EdGRxWjg4aU1DTUE5WXhaSEFrWG52STRwUmpSdERpN3ZHWXM2TG9KTkZ0b3lOZ3UwMlhIb0hhaGJ6NUZaSFpqelViSkxjdHAza0h2aTIwQThSQUhHN0pIYXhEQ2NaRldJOEh3MXpsdWdtOHV4aW44RVpwbUlzV0x0UlVaR2c1TElqRG8zeFQwZWJXVDVIR1Z0YTI2NkNEU3o4Q3BRSlpjVUNmRjBJa9IB3gFBVV95cUxOY2x4UzBlUzFzck1oUnppZ3lVX1JoYWFfbENYYTYxSlNEWm1IUTRVWDQxOEJmNjNjcXY4NFhOSXVkOGs5UktrckpGcGx1Y2dSMFRtWHFPTjdnVzQzSG5FS194SWRrdlF1OFBSWnpUS0FiMm5EMzhsR3JYUXpuYVhNNXJyckFQd2ZBNlpNYWhuU2dPay03XzI5LWRqWVpXd2hCaXFBWGtQT3lKREJLQkU0TFhpY2dOOWRObXRPNjJxWm5iVHlyeWRKUGRNRW9GQTBzUlVnNXBmZHU0M3ByNEE?oc=5",
-            "source": "Hindu BusinessLine"
+            "detail": "Oracle Financial Services Software seeks approval for Avadhut Ketkar as MD and CEO",
+            "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOOUJZWnkyNm52dEw3N0l3VTJRYlZXUnZ5ZWlVRmxzZnA0aUF1VlQxSmw0aDhHWVY4Y05kTFVXbXB5WEVwRlY5SlBMY2hqR3hfMEpnN0Z3SjBBeWJXRnhPQlc4ZV9nSk9CVllKeDIxMGRodXpXVmRibmNGY2pzVXVxT0Voa094SGE0WDAxQlcwQlFHbGIwMFNyQ0tPTl9TMGVCOFJZU3o3a1V2TUVqeTZFOHIzV0FfTExlYW5heUl1bWdaQQ?oc=5",
+            "source": "Scanx"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "SHRIPISTON",
+      "series": "EQ",
+      "direction": "UP",
+      "pct_change": 4.14,
+      "close": 4232.2,
+      "prev_close": 4064.1,
+      "delivery_percent": 53.16,
+      "raw_pct_change": 4.14,
+      "corporate_action": null,
+      "why": {
+        "headline": "No disclosed reason",
+        "confidence": "none",
+        "evidence": []
+      }
+    },
+    {
+      "symbol": "ABCAPITAL",
+      "series": "EQ",
+      "direction": "UP",
+      "pct_change": 4.11,
+      "close": 427.15,
+      "prev_close": 410.3,
+      "delivery_percent": 71.61,
+      "raw_pct_change": 4.11,
+      "corporate_action": null,
+      "why": {
+        "headline": "M&A Or Stake (Moneycontrol)",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "tier": "news",
+            "kind": "M&A or stake",
+            "detail": "Grasim Industries acquires 0.71% additional stake in Aditya Birla Capital in Rs 799 crore-block deal",
+            "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNRUdJNzBCaGNOSWpDbnVlNmtXMEdvcl9FbHJpWE9NZHRKWGJmeGJCLUREZUhOc2V6bFNqeXFGMlZxaGRabk9VMjJFOThNMkw1RTVzaHdxeG14UnBSVGpmbk5PRVFMaDFNMVJmS1ZBbEpSLUVFbnZxOEdKejYyMlUzSW0yOFVBZXY0MEVlOHJKVnhld1FHUnZFR3hPTEVtcDhaNG83d0F4TnB0YmZ3NlVwelh3eVc0UWpMbUFOVS1VTlo3Y1czQjJqZkRzck5rbjdoX05pdnVicVdZZjl1TVJUV0MwWllYbGZvbDVqMGZ5c19SdDhZWFZj0gH8AUFVX3lxTFA3V2JkaXJEdlZScXF5Q3lXUWV5VmpxeDhzRnNEdVRqdjFvck5IT2xMb2I2R1dUbEJLXy0wNFpBVGMwOFRsRlVOOHlCR3FKalcxcEJZMWdPY2RNSTEzRUN3Z0ZaM3pvY2p3RTdybFFmdlp3U2pSenNKcnlPTDlHYmNVbmw2bi1lN0Nocm9iMHoxclVTRnQ2cWpRYmpfVU1hM0YxeG5zNXp3aGIweXJfWWxOU2taUHJ2bEJ1Y2ZVNXJ5WFFfUlR5TkpyN1R0bWdyelItcFhYZERJWWdwbzFySldha2R1SHRGNVpLUVNKQUtoZjVmeldpQ25Dc1dxOQ?oc=5",
+            "source": "Moneycontrol"
           },
           {
             "tier": "news",
             "kind": "M&A or stake",
-            "detail": "Thomas Cook promoter buys 1.1% stake; Smallcap World Fund sells 1.1% stake in APL Apollo Tubes",
-            "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNMjNQdDQ5cEFkSHVQUERJcXB2Rll1b1E2WkpIWmI1UkpkZks2eHdQeFgweTZadVlnR3RBQmZBS2FyWFplVEMtSXREU1NrVm50MGJMVm1NTmpyTTg1M0I0T3hQWEt4Q3lkSGp6bzVDMFJpa1VLZ0dGamdZaG1mR3BjUTJTY3VFN0tRUzBpTWRKMm1jX0ZEUlhCa016T3oxOW1OQzlhcGhJN1N2WVhFRmFONTM2MHZCNUdvNVdibzduUlJjZzRQeGJTOEFuSm5KQllYT3k1N055MURiRGt3WHFGWHdkQ2tnZGxZQjZKTQ?oc=5",
-            "source": "Moneycontrol"
+            "detail": "Grasim Industries buys additional stake in Aditya Birla Capital for Rs 799 crore",
+            "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNOVVPYjJ3RDdfR29DeV9oVFRGTmFxUW1QM1AzQTFnSktxaEdxZzQtZVN5Q215Vy1ETHV1bzRmS1ZyWkJSQWp6ZFRmLUdOSHB5UENYWmM1dVFvcktyX1M0OU80MS1IV05kQVVSUUZaU2dSMGJCOHlzRmZJeVZJTld1LTdWNVAzWkd2ZUxIQlZFZU04U0ZheXZYS0F2S0FaNmR4aEhLT3hsMDVVLW9tRFB2Q3JzdkVOejgtNlZRNkhCQzdBVC1PZUJWOGVISmdoV0x4ejBFS2IxUGpvd0R1bHQwSjNR0gHnAUFVX3lxTE1pUEdGcjF1Smk1Q1gwNFJOcmdaUkxIY21Yb1hrbzlHNkxqS3VVamxLU0N2NW1fWHptQVdSaUVZRUdlaEp6STN6U2w0aXZPdmg5QnMyS19iSUJBWWZjMmMwc1pmMHRKZEVOblRJaGQ1c1VhU0tvUmkxMlE2b29Na25GZjF3WS1FRVRyd0d5ejZVQmthRFNRLVg1UDVIWm8yRVZkQ3RoNVlza0daTGdfQnAtMWdLTm1UTnZTTVJHeVNZcjM3em1NMldSLWQ1U1diNGNReGM2R29mYUZWOUg3N21IRlZoeHh2VQ?oc=5",
+            "source": "Business Today"
+          },
+          {
+            "tier": "news",
+            "kind": "M&A or stake",
+            "detail": "Grasim Industries buys 1.94 crore Aditya Birla Capital shares via block deal; stake rises to 53.67%",
+            "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNNU9RRjZVTFJvR0JRcmlPODRMYVNVSTdHdmN6d0tKSy1lYjZwTFhxMEVXM0JLSkdsS0gtNHZINEdkX1Zodm1QODk5dFp1ZFVkcW9EQU5sWjg0TnpQbjF5ci1HN3RWblM0OVJPSVZzcmtZWmRPOUxSdzhZb1FGaDlzNWpLZ2l6bUNvYXJCLWJ3Q0tSNWsxNERoR1VaVm44UW1WSk53MXJ3WWJHbDdyTERGNlBYV3ljZDVhQjBDQlJaQUUtMzRxSG5sTC1yZG9hTy1qMEpJdFQ3Y0FQRUt3Rk9zalk1SlgtRURObTlIc28wdGxSd2hubnJKRjdtSlZvUE9LZkhYb2Q5d28tcExh?oc=5",
+            "source": "Upstox"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "SHREECEM",
+      "series": "EQ",
+      "direction": "UP",
+      "pct_change": 4.07,
+      "close": 26185.0,
+      "prev_close": 25160.0,
+      "delivery_percent": 49.67,
+      "raw_pct_change": 4.07,
+      "corporate_action": null,
+      "why": {
+        "headline": "No disclosed reason",
+        "confidence": "none",
+        "evidence": []
+      }
+    },
+    {
+      "symbol": "SKYGOLD",
+      "series": "EQ",
+      "direction": "UP",
+      "pct_change": 4.04,
+      "close": 872.4,
+      "prev_close": 838.5,
+      "delivery_percent": 47.06,
+      "raw_pct_change": 4.04,
+      "corporate_action": null,
+      "why": {
+        "headline": "Results (Mint)",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "tier": "news",
+            "kind": "results",
+            "detail": "Sky Gold and Diamonds Q2 Results 2026 - Find Sky Gold and Diamonds Q2 Earnings Result | SKYGOLD Q2 results",
+            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbDdIb1d2TnNkeWpfbUM5LWdyMjRPUkxudVRNaUx5YWRVVzIzMTRTTkVvcGJvNjFxZGNxSlEwRldDNlpXVEFjOGVTanRnaGtveVo4UnBMc3ZaeEhKNnVJc2xzVmVMWnNudFltZXhwTEJVbXgwTzd1X01oRFVqS3lUM2E2d2hJNGx5MUgyOUU4SQ?oc=5",
+            "source": "Mint"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "VMM",
+      "series": "EQ",
+      "direction": "UP",
+      "pct_change": 4.0,
+      "close": 100.0,
+      "prev_close": 96.15,
+      "delivery_percent": 58.49,
+      "raw_pct_change": 4.0,
+      "corporate_action": null,
+      "why": {
+        "headline": "Results (Scanx)",
+        "confidence": "low",
+        "evidence": [
+          {
+            "tier": "news",
+            "kind": "results",
+            "detail": "Vishal Mega Mart Q2FY27 Results: Net profit up 3.7%, festive shift drags SSSG",
+            "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNLXdxSU10a0syZ3JIZzA5ZE9EWWFVVDllbDV5Z1gxV01QcmhWQk5KVXJ6djBoLTZteUo3VklhMXk3TDVIYUVORXVHS05XWk1yT2VGejh3S3pNVUZQWkpVRWlBV0EwT09lUHh6SEJ5eHR4THpRUFZvVnBsR0dUWDI1eUdXVy1QN1I3ejBxODFlZzlMNXFPTm53bkxtMWNwT0NOVldHaDFIcGtXbXhkYWhwdlpweXJqV2ZkWDNseA?oc=5",
+            "source": "Scanx"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "AWFIS",
+      "series": "EQ",
+      "direction": "DOWN",
+      "pct_change": -4.02,
+      "close": 259.7,
+      "prev_close": 270.59,
+      "delivery_percent": 57.68,
+      "raw_pct_change": -4.02,
+      "corporate_action": null,
+      "why": {
+        "headline": "Results (Scanx)",
+        "confidence": "low",
+        "evidence": [
+          {
+            "tier": "news",
+            "kind": "results",
+            "detail": "Awfis Space Solutions Q1FY27 revenue up 27% to \u20b94.25B",
+            "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOcF9tM215UVNvQmpJOU8yVTdGNDdtRG0tNXFrc3dtNWNNUWo5dTBTRHU0N0xWMWt1Nll2aTBzVmxmM1VGTmotTDZTSXF1R29FVEpzcHU0SE1xaGNxLWFkSnpDUFdIaWN0SGJEYUhheFI5LVFfVmk1djlKcU92UGdtbTRVQkRhdGM2MWZiREJEc2FKWkFqOEtiZ3lMU0VuVzNldDgtaUdrMGpnbktQME1qTmxqTmx0d1FrTGtyRU1RdUNid1FITUsxLUVn?oc=5",
+            "source": "Scanx"
+          },
+          {
+            "tier": "news",
+            "kind": "management change",
+            "detail": "Awfis Space Solutions appoints Kumar Alok Gupta as Chief Business Officer",
+            "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQYm5sR0ctNXNxZUI4NXVmd3VSNjdqYUZoVzhoREMxTnlIZ0hzYlBtMFB5YS1WZzFrVHZCLUNUYjZkWml2VTlhMmVadFU5Ni1GWnZ4WkVoTzlnRFpITmNDM3lyNW93YlRCb2VqNTNBVUxXQ24wWm9yTl9GT1lMb2xMcVR1TC1BYjhKZ1hJOHp3Y190Rjg1WkpPcGRJVFFEYUJpMFY0bHJwWUZEUG1TeHhoRkpTSlpsZ29zRVQtc3F0TUVmOU1lMGc?oc=5",
+            "source": "Scanx"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "THANGAMAYL",
+      "series": "EQ",
+      "direction": "DOWN",
+      "pct_change": -4.04,
+      "close": 3786.1,
+      "prev_close": 3945.3,
+      "delivery_percent": 44.54,
+      "raw_pct_change": -4.04,
+      "corporate_action": null,
+      "why": {
+        "headline": "No disclosed reason",
+        "confidence": "none",
+        "evidence": []
+      }
+    },
+    {
+      "symbol": "HDFCAMC",
+      "series": "EQ",
+      "direction": "DOWN",
+      "pct_change": -4.2,
+      "close": 2592.3,
+      "prev_close": 2706.0,
+      "delivery_percent": 66.65,
+      "raw_pct_change": -4.2,
+      "corporate_action": null,
+      "why": {
+        "headline": "Investor Meeting, reported by Scanx",
+        "confidence": "high",
+        "evidence": [
+          {
+            "tier": "filing",
+            "kind": "investor meeting",
+            "detail": "HDFC Asset Management Company Limited has informed the Exchange about Schedule of meet",
+            "url": "https://nsearchives.nseindia.in/corporate/DEEPTI_30112026112040_NSEBSE_59.pdf",
+            "source": "30 Nov 11:20"
+          },
+          {
+            "tier": "news",
+            "kind": "results",
+            "detail": "HDFC AMC to host Q1 FY27 earnings call on July 15, 2026",
+            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTjVTNUxDWUY0QzhzU3B5SnFSa3NUbFVVUW9ONXJpQVlhbk94YldkSURMMDlYZ19MSFphTzhiTXAyNzVJbjVrb3d1Ump5eDY1UTllV2xXbnBtUDJmOXR6dFdnOTVlM1V2RDVjRUlvdEVTaEUzanJ4QnZOX2o0SFZhWk5LeXpaWE9OcUE4TEpqN2lFWlUtYjVxem1YQjNBUnJlenZ1ejV3?oc=5",
+            "source": "Scanx"
+          },
+          {
+            "tier": "news",
+            "kind": "results",
+            "detail": "HDFC AMC Q2FY27 results: Net profit up 4% YoY to \u20b97,499 million",
+            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMWkwUkpMdElvZUh2Nk9NazhpSUlLcnJkOFRNMlhsZXFkZ010dm95eEpmV2NtcUVNQWhiRm5pVnhGY3lNTHgxS0Z6UXRucmkxY1NZR0l0T0RDa2E4cGtFVGo2VmpTNHlyTVRKei1pRlk0RVFwNzBwRTJvcWpVWjlQa2p2MUpSQTEzZklIQ25YaVBBMVQ0eW1yQWtQZ1JENG5xcHRsT2JzcjJUQzIt?oc=5",
+            "source": "Scanx"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "GHCL",
+      "series": "EQ",
+      "direction": "DOWN",
+      "pct_change": -4.21,
+      "close": 408.2,
+      "prev_close": 426.15,
+      "delivery_percent": 73.43,
+      "raw_pct_change": -4.21,
+      "corporate_action": null,
+      "why": {
+        "headline": "No disclosed reason",
+        "confidence": "none",
+        "evidence": []
+      }
+    },
+    {
+      "symbol": "GPPL",
+      "series": "EQ",
+      "direction": "DOWN",
+      "pct_change": -4.34,
+      "close": 170.75,
+      "prev_close": 178.5,
+      "delivery_percent": 66.45,
+      "raw_pct_change": -4.34,
+      "corporate_action": null,
+      "why": {
+        "headline": "No disclosed reason",
+        "confidence": "none",
+        "evidence": []
+      }
+    },
+    {
+      "symbol": "TTML",
+      "series": "EQ",
+      "direction": "DOWN",
+      "pct_change": -4.67,
+      "close": 32.23,
+      "prev_close": 33.81,
+      "delivery_percent": 50.15,
+      "raw_pct_change": -4.67,
+      "corporate_action": null,
+      "why": {
+        "headline": "Fundraise Or Deal (Business Standard)",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "tier": "news",
+            "kind": "fundraise or deal",
+            "detail": "Tata Group stocks rise ahead of board meeting as IPO buzz gathers pace",
+            "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTGhWMXhLbTJacTZhYkZnbGtmRUtPY29jakxjaGFaeHFEVlBUWlRuQ3J0OV9VbVhGMHd6cnNubFgwVUIxaXF5YUlqZXhTZWNLeWJWZ2FGNGhfZTRfMU5GQ2VDLVdsX2wybTNIQmdqMnd5cnVfaUlUS2Z2SHZEZi1icjNPSnFpb3Z6bWQtYjFTRGY1UlZDVnBRb0ZkQk9RUWtxSFJiWDRCZVRya3NSUFJ4ZTRtTUU1QXA1bVp1dFhRbjk4aDJuWWw4XzZEd1VQOXlzemJR0gHYAUFVX3lxTFAxVnFuWW1jREEzLUQzUFpPWTVsR3lxUHRPSG5TdHdOT010VW83akVFbVBFX2ZySjZ5ZHVuUTJrU0djMWoyY0hmSlNaYmtvblhwRWJMZ0VrX1ZJbDBsemJ2S2dVWlRpeVo4YnA2YXdRejlxYTlmR2Vxc1UtWHdocWh2TlAzdHN1aDg0TzJfaDVXMVZYbWRMc2JaVHowd1M3TEtXUUEwVkVzdHR1a0pUc1VJbkdUQ2wzM1dOb2NfaEZTWUFaRUdhTUJ5Njh4ejdIdVB5VXQtZnczdQ?oc=5",
+            "source": "Business Standard"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "PFOCUS",
+      "series": "EQ",
+      "direction": "DOWN",
+      "pct_change": -4.8,
+      "close": 226.25,
+      "prev_close": 237.65,
+      "delivery_percent": 10.78,
+      "raw_pct_change": -4.8,
+      "corporate_action": null,
+      "why": {
+        "headline": "Investor Meeting disclosed to the exchange",
+        "confidence": "high",
+        "evidence": [
+          {
+            "tier": "filing",
+            "kind": "investor meeting",
+            "detail": "Prime Focus Limited has informed the Exchange about Schedule of Analyst/ Institutional Investor(s) Meeting",
+            "url": "https://nsearchives.nseindia.in/corporate/PFOCUS_28112026161139_PFL_ScheduleOfInvestorMeetsigned.pdf",
+            "source": "28 Nov 16:11"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "MANAPPURAM",
+      "series": "EQ",
+      "direction": "DOWN",
+      "pct_change": -4.81,
+      "close": 265.0,
+      "prev_close": 278.4,
+      "delivery_percent": 51.89,
+      "raw_pct_change": -4.81,
+      "corporate_action": null,
+      "why": {
+        "headline": "Results (Scanx)",
+        "confidence": "low",
+        "evidence": [
+          {
+            "tier": "news",
+            "kind": "results",
+            "detail": "Manappuram Finance Q2FY27 results: Net profit up 223% YoY to \u20b9701 crore",
+            "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNEIzUGVvOVhMOVZzM0JqRnZkbUhEeGtxLV9hRHNkemtBVjBlTlBXYTE4Y0hGUkRWU1ZPSkRDVzRobzl0aFk1UElVU3BaY09zUnJ3MVZ4d3hsUFo5eGV3ajJEbDhrY2pObDA2RFVScmduLUt0NXNqVEZXV29BbTBHLS1NTlB3OHljUGd0OTdqc2RVNVlZRzhiak95UDB4WUM5eG1IaV9TWjVaMk14NXU5NGRLRmZoakExa3FDVmNraw?oc=5",
+            "source": "Scanx"
           }
         ]
       }
@@ -850,36 +1740,94 @@
       "symbol": "JWL",
       "series": "EQ",
       "direction": "DOWN",
-      "pct_change": -5.8,
-      "close": 224.84,
-      "prev_close": 238.69,
-      "delivery_percent": 7.98,
-      "raw_pct_change": -5.8,
+      "pct_change": -5.21,
+      "close": 213.12,
+      "prev_close": 224.84,
+      "delivery_percent": 35.03,
+      "raw_pct_change": -5.21,
       "corporate_action": null,
       "why": {
-        "headline": "Results (CNBC TV18)",
-        "confidence": "medium",
+        "headline": "Results (Scanx)",
+        "confidence": "low",
         "evidence": [
           {
             "tier": "news",
             "kind": "results",
-            "detail": "Jupiter Wagons eyes \u20b93,000-4,000 crore annual revenue from passenger rail business in 4-5 years",
-            "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPLTFYTDJDRC1oUFMwN0MyVENxQUhWM2YtRVowdmVTSTlDeUJ6TTFMY1RGcEdTQ2hLQjZTNlFEd2U4eUM0SFNORlZoUThaWm5jWU9BazJJRFpnOEZ1Yl9WY0hEcnFicVVxalVpWkR1cW1Nd1lDcS1VZ1p5eDNRejAyYi1jcDUwVC1xcHlsbDF4LURvTThRVzhvemRrNzl1REFsNDRKbEh5SnZwS2FKbDJwY0NoZG9oaEZkMmp3MlNn0gHDAUFVX3lxTFA4U2h1OUF6dlhuZFlla3MzUzBlVDd0dFRsTVhjVE5qZ1VWUmVXRldMY3BNZkVEY18wQ0ZqUEgwTDExNnhaR2EySDVfOWRDeXZOX1dVcmVSVmZyczJWTjRhcFgzaGpLNHdsemp0TmpjdlNTYjB4VTlyc1hlMmI5Z3FTWGp1UzdxVTlURjY4OF9JcjhoUldIX3hkZzRCMmdUaExRNXJtNDUzM2tkXzR5eHpQNk0waW9jemNnRnA0d095MU9JZw?oc=5",
-            "source": "CNBC TV18"
-          },
+            "detail": "Jupiter Wagons Q3FY26 Results and Earnings Call Reveal Strategic Growth Initiatives",
+            "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPS0hFVTBEcWdNOTBwUjJjUmtIVmhla2xxNnBaX1BRWUYyN1MtN1VXazQ5TU1Rc1VpYkRkOG0weUtYd0NjWkJGNzdUQVZkeVJaNkNCWWxRQ2s3RG1Ccm9PRzJuUDRtSG9yRWttYU13MUNmOUhTTG1RVUx2aS1mazI2N0JQTzJxNUZsMWVZbWR5T3lHV3NIdFlKYWs5bWlnYjE0czU0NnNSdURiT1h4UU9QTkota3BvaEJ0ZzQtQjVScmtobDA?oc=5",
+            "source": "Scanx"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "KARURVYSYA",
+      "series": "EQ",
+      "direction": "DOWN",
+      "pct_change": -5.28,
+      "close": 351.5,
+      "prev_close": 371.1,
+      "delivery_percent": 59.17,
+      "raw_pct_change": -5.28,
+      "corporate_action": null,
+      "why": {
+        "headline": "No disclosed reason",
+        "confidence": "none",
+        "evidence": []
+      }
+    },
+    {
+      "symbol": "NAM-INDIA",
+      "series": "EQ",
+      "direction": "DOWN",
+      "pct_change": -5.43,
+      "close": 990.15,
+      "prev_close": 1047.0,
+      "delivery_percent": 57.92,
+      "raw_pct_change": -5.43,
+      "corporate_action": null,
+      "why": {
+        "headline": "No disclosed reason",
+        "confidence": "none",
+        "evidence": []
+      }
+    },
+    {
+      "symbol": "CEMPRO",
+      "series": "EQ",
+      "direction": "DOWN",
+      "pct_change": -6.0,
+      "close": 1321.3,
+      "prev_close": 1405.6,
+      "delivery_percent": 52.71,
+      "raw_pct_change": -6.0,
+      "corporate_action": null,
+      "why": {
+        "headline": "No disclosed reason",
+        "confidence": "none",
+        "evidence": []
+      }
+    },
+    {
+      "symbol": "J&KBANK",
+      "series": "EQ",
+      "direction": "DOWN",
+      "pct_change": -6.38,
+      "close": 155.77,
+      "prev_close": 166.39,
+      "delivery_percent": 43.67,
+      "raw_pct_change": -6.38,
+      "corporate_action": null,
+      "why": {
+        "headline": "M&A Or Stake (Scanx)",
+        "confidence": "low",
+        "evidence": [
           {
             "tier": "news",
-            "kind": "broker action",
-            "detail": "Price Action: APL Apollo shares plunge 13% as ICICI Securities downgrades to Sell; Jupiter Wagons rallies...",
-            "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPZEQtU0FxWl8tVnVrX0NTaGxmNmhRZ1M0VjZ1VDA3a1FNbDU4ZEgwTW90bUlma29PU08xTkI1bWFwdmg3aEFyeGhUcWV3X2ZYTjRZbVNoYl9fOG5HMUhzbHYta01rSmF6QWRzYy1WQmNpTWFJU3J1SnVYOVJud3ZuU3hHU08wMWJ4cTM5WFdxOWpSN1lPTXY4Q0ZQWElGTzU2cUxoV1Z1UjVPVGE5UkYyY2xBTjVqcS14THREcE5ranEyQ2xScXFZWDhpUUZLdkZ4RC12X0FLWmdRQ3JQMk5HWjNDLW8weTJ1dHVxRW9OaHRXNS0wV2MtUjlWNWk2OHU4ZGNFOW130gGLAkFVX3lxTE91RTZ5eUpiU1UxZERZTWE5b0Vja09La3ZPRE4xR0s1UnNMS3U5bUV4MzdNM1pGVkhxQzk1Rk9XU3ZWdXc2X2VlRTVtajduYzJ6TWV5ZXdiNWdxQTkwdWZaNEhZSWFodmZKd19Gekx1Rmk4Rmh2NUsycm1Kc0liaUVDSllyT3lfMG1aSmx0LUFtYTEzbnl0a0JJV2ZJd2JJN2Jjek1EVTNuNldCaHRIMXNmNjJlVjUyc2tCOHVEaGM3UkdNbm5fR3B1Q3FYNS1ybWpqM1dYTld4QU9SOTZtZUJzRFNyN1dXRktOeFRfUHJVam12MjFZQW92NnRHRFUwQnFHSGFnWERkdFJHNA?oc=5",
-            "source": "Moneycontrol"
-          },
-          {
-            "tier": "news",
-            "kind": "explainer",
-            "detail": "Jupiter Wagons share gain 13% in early deals, here's why",
-            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUUJ3aGFOSzlNQ2JiYzlCeWg1VHJPOHUtc0FMUThrMmxBSHJIUkJrajN2RXJxWUtibzBWYnVNcHVpOTNZalZMLWRqVG5UNGd5M0plTVA5dy1GMU9XZDVkQXVoQmg4SkpLblpnaFVXX0lMcW5sa1V1TVNLS2xrZmVGcjVuQ3RYd1hkOFd0b0RFRExKVXpyLW1FM25lT0hCVlRCcHAyeWFqSWtKc0x1eG56UjNpTzFGUU55clHSAb8BQVVfeXFMT1dPbV9QRExZcklIb0pwVklqMTRBZXhKUGhIT0I1TW5LVFBVb3NLRVFxYm5udjgzQXpRLTdZMG9BQ2x5U20tMVV4YlA5ZlV0RWlPekJTOWQtbEVzQmtTd2dlb3BWVGFmRE9FTVJfc21NRnVlT0RldnlITWQ5WTFRd05LdlJhOVo2a21zUWZIR2tBWFdYZ2VVNzd3U0taOXViaDNnNXYzWkZEM3JMelhMOXVoTWR0dm10bnpxVFRwLWc?oc=5",
-            "source": "Business Today"
+            "kind": "M&A or stake",
+            "detail": "Kotak MF raises stake in Jammu & Kashmir Bank to 5.23%",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNVZtZjdZNlpnNFNIWHB2VDlRVlhLTUdlSnk3LU1taFVRQ0lZY01yajUwc0tRQnZ4c1B1dFZjX19JcVFhVFdJR2pMcjdMOHYyOTlFZ2dCeXNXemVIcUhrNUI0WmlKSW85TmhfMmtGTnhqR084YlpYS2hiMnRzcld0bzMtZHB4TWcyZWN3dk83Y1JhSERIS3BvbXV4MmJhemJ5YnlVYw?oc=5",
+            "source": "Scanx"
           }
         ]
       }
