@@ -5,8 +5,8 @@
 Closing moves of 4% or more on the NSE, and the delivery behind them,
 from NSE's daily security-wise bhavcopy. Rebuilt every weekday morning.
 
-Latest session: **2026-12-07**, 58 flagged of
-742 scanned. 60 session(s) available.
+Latest session: **2026-12-08**, 38 flagged of
+741 scanned. 61 session(s) available.
 
 `latest.json` holds the newest session and `days.json` lists every session; each is
 also rendered as `<date>.html`.

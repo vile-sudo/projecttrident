@@ -1,206 +1,24 @@
 {
-  "trade_date": "2026-12-07",
+  "trade_date": "2026-12-08",
   "threshold_percent": 4.0,
-  "generated_at": "2026-12-07T18:37:54+05:30",
+  "generated_at": "2026-12-08T17:50:30+05:30",
   "stats": {
-    "scanned": 742,
-    "flagged": 58,
+    "scanned": 741,
+    "flagged": 38,
     "missing": 0,
     "adjusted": 0,
     "mechanical_only": 0
   },
   "moves": [
     {
-      "symbol": "BBOX",
+      "symbol": "AURIONPRO",
       "series": "EQ",
       "direction": "UP",
-      "pct_change": 15.02,
-      "close": 1046.65,
-      "prev_close": 909.95,
-      "delivery_percent": 17.49,
-      "raw_pct_change": 15.02,
-      "corporate_action": null,
-      "why": {
-        "headline": "Fundraise Or Deal (Moneycontrol)",
-        "confidence": "medium",
-        "evidence": [
-          {
-            "tier": "news",
-            "kind": "fundraise or deal",
-            "detail": "Black Box shares surge 15% after Rs 74 crore block deal; biggest single-day gain in over 3 years",
-            "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOVkFSWERIUnpEekhpdjVibWJaQU9EVVpTRlJ5TFJpMFdZS1pIeGxLaktzTHJrQjVSc1lkZTNWeG9LQVRDX0oweWhHc0JWRnMwZHk1TlVkOFNkM05xY1ZTMFpXTTExcWlkeU9yVmh3VXBKajEyN0dJeTFMOXRNOHc3NlNDVW55X0lraFBTejJpYjlVbG1rLUxYNFo5bHdCNFZBUWFBMUVEeDY0UlRaczgtR2hENFczT3J6a1NjMTRObHhMbmZCcFlRX19wb3NaMGNsTmdVd3JZLUNoajEweE5CZDdrd0podXFXZFZ5ZWMtSUXSAfYBQVVfeXFMUFJvXy1wVWNVRVhjVnRMWS13REROTGlwOXd5YWhjYVY2cElhdVk2ejF2QnRURGFVTG9xTUZBNHNmUzVkcHI1X0JlczljaHlnWVhHTlZjbWNpMmxFSEFBcTg4TDlYakpFVmJwUHc0RmpQSGZhOTNzcTBPaEp6dlpteWdpbEhxX1ZUUXFGZElUQUk4d0RiMEk0b3cxN05UeXNPNkMwTUNZWlQ2SnVfVXlhNFVBTGdLb3lxU3NKRkhtTDBDZXAyS1loQndXRkJrQkpoQ1BzdzNiMlVIYlh2QVl3VVhsUjBmd1hUU3V4YmhWcmhMQTNSQVN3?oc=5",
-            "source": "Moneycontrol"
-          }
-        ]
-      }
-    },
-    {
-      "symbol": "INTELLECT",
-      "series": "EQ",
-      "direction": "UP",
-      "pct_change": 11.17,
-      "close": 589.7,
-      "prev_close": 530.45,
-      "delivery_percent": 11.22,
-      "raw_pct_change": 11.17,
-      "corporate_action": null,
-      "why": {
-        "headline": "Results disclosed to the exchange",
-        "confidence": "high",
-        "evidence": [
-          {
-            "tier": "filing",
-            "kind": "results",
-            "detail": "Intellect Design Arena Limited has informed the Exchange regarding 'Updates on filing the Financial Results - Q3 FY 2026-27 in Machine Readable Form / Legible copy'.",
-            "url": "https://nsearchives.nseindia.in/corporate/INTELLECT_07122026130617_OBM30102026.pdf",
-            "source": "07 Dec 13:07"
-          }
-        ]
-      }
-    },
-    {
-      "symbol": "ZAGGLE",
-      "series": "EQ",
-      "direction": "UP",
-      "pct_change": 9.67,
-      "close": 173.74,
-      "prev_close": 158.42,
-      "delivery_percent": 12.54,
-      "raw_pct_change": 9.67,
-      "corporate_action": null,
-      "why": {
-        "headline": "M&A Or Stake (Scanx)",
-        "confidence": "low",
-        "evidence": [
-          {
-            "tier": "news",
-            "kind": "M&A or stake",
-            "detail": "Zaggle Prepaid Ocean Services invests \u20b97.96 Cr in Unobanc for 19.9% stake",
-            "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQejNtMmVISFpEMnV4dXJHWjFiQkFrMmU2SjJvQ1FSem15SWNCQncwRmMxUnJ4aWZxaEZzYW8xd3lsR1JqVXRJeDg2SGtCYlQxUW1zWGlOMDdHR1g2YkdvWHRfX0taa01sYmg2a3gxMGtjaFRYYzhjYko5VlF3U0pkVmVzaEhEVS1DVnM4Y21MUFc0SFg3MXNBOFRwaWpEZmJmRDRfU0lOV3A1TXFudi15WmF0OXR5U0NnUlh5eUljbHFuN2JmaXI0?oc=5",
-            "source": "Scanx"
-          }
-        ]
-      }
-    },
-    {
-      "symbol": "CORONA",
-      "series": "EQ",
-      "direction": "UP",
-      "pct_change": 8.91,
-      "close": 2575.4,
-      "prev_close": 2364.6,
-      "delivery_percent": 41.94,
-      "raw_pct_change": 8.91,
-      "corporate_action": null,
-      "why": {
-        "headline": "M&A Or Stake (Moneycontrol)",
-        "confidence": "medium",
-        "evidence": [
-          {
-            "tier": "news",
-            "kind": "M&A or stake",
-            "detail": "ChrysCapital sells Rs 256 crore worth of Corona Remedies shares; HDFC MF raises stake",
-            "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQNVdYRmZjQVBkM1NVNklMWW9QYmljRGhYT3RmOXNzY0lDSEVfdWk5T3RVOWNwLVBTbGE4ekFRdV92cnREbGVWWWQzUm9ZbDVhMHVqMGp4SF93dHQ2OXpuMkt2MUR3TjBMOGxPcjZibmRMRTBWVGN6QXNQbG5XWFRYMkxFMTkzMFZXY2FsOU1Sa3dQWnBFcHBLa2dXUHlwanNUbXpMSXZtUXFmQ3c5cDVoOHk3X29ZemJ2dXgxalNHVFE3eHF3eGl4ZUplbUd3OUl1U1BwTnlHSFNzU3NURU1POE9uQdIB6AFBVV95cUxNNUY4Y2IzYTlLN2xEcHRiMXczWFAxcEU1M3VyYnZFaTRBSDU1TW5pbFhYTDA2Tlp3dkJUQ0huM3hVd2lUUE1DOE1qMGg3VldiZ004Z0NYcks1SDFRdE1TMTZWanpUMENTeG8zTGJ1RkwxNmpsdlJ1SU1GeE1rZjRQNkRsTDNNZG54cTRtSDZtOEczSldKNmh6dnEtSF9mRWdNM2Jlc29SY193U2FPZFlLVnV2ZEtyT1pyS2E2aGJEdFJDWEctQk1aOTY0bFZtZVN2dl82clV4VC0xRkZlUThOQXQ2Nzk5R1Z1?oc=5",
-            "source": "Moneycontrol"
-          },
-          {
-            "tier": "news",
-            "kind": "fundraise or deal",
-            "detail": "Corona Remedies shares rally 9%, extend gains for 4th day amid Rs 413 crore block deal",
-            "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNTldUUE5Kel9IajVNZ3FqWmZlLVY2VzJLU3VMRG4zU0R2ekVyaDQ3UG44a0d3SVdCOXdSOVJvVEpPaVhmWFVOY3o1Y3poejJXMlMyX0xZajByeXV1MlIwMXp5TWVIamVaSDBQdmZlMHlkUmZCMDhqbEdUR3A5YXZlRmpia0FkOHFfenUtSUxzV3hQQUZwUlZVckh5eDBaNnFqa2o5Z0FpcVBEUENKVmVpdjlISENXaFg4UEltMlNqYWNZcmhESktUZmF6aEZxNl9QRTJUUzM0aTRHNy1ZUnFDVHRHMNIB6AFBVV95cUxOUVphem9vR3QxNjVpcE4yMFBOd0dSeVp1LVB3dEkxTEFKUWdqTjJfdzYtVG9NT0JTRkRSeWtWVjVwSnk5eWVfNDBGNGM1ekh1LWtEckI1SkpnUkM0WC1OTENzZXh2RUwyVGJrdGhjVjQyQndRRGdJdjlIRWlnU2sxa3UzcFBRa1psb21ock1ZU25BMFlDM2hKaU0tTE10VUN1WTdPZndPcFZxUWpEYk5QSkZDLWphRXpNUm1xcGVkQ2FqRXVVd2ZLVWsyeVhSRThpU2IzbUtTSWY4S2N4ckZrMGtCQ0stZGhF?oc=5",
-            "source": "Moneycontrol"
-          }
-        ]
-      }
-    },
-    {
-      "symbol": "KPITTECH",
-      "series": "EQ",
-      "direction": "UP",
-      "pct_change": 7.14,
-      "close": 547.9,
-      "prev_close": 511.4,
-      "delivery_percent": 13.13,
-      "raw_pct_change": 7.14,
-      "corporate_action": null,
-      "why": {
-        "headline": "Broker Action (Mint)",
-        "confidence": "medium",
-        "evidence": [
-          {
-            "tier": "news",
-            "kind": "broker action",
-            "detail": "KPIT Technologies shares jump 7% despite 57% fall in a year | Buy or sell? Brokerages' views, target price",
-            "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPUmdwN2tEbk1SdGVFdlZRZkh0NzljZDRlZjN2QWRPbjFsdU5weC1YRkRWLU1yVGtjX3dJd0hHRWw5Z040TG1Qd0FJQWNoTlltY1lOZGg0UnU4ZFpjdlF3dHhRVEN6LXZRWEE5WTE4TVAwaE9uSHVUSFoxcVZfa1hLODA5d0lGZTR6SnY4NERxUk5rVlFtNVJ0TXhMWlRPbVR4UUl6Q1hoUlRHR0g3UEhBZG1iUzJoYnVvSm9EZFZTVWU1WjJ2bkdJc2JWazlmdVdVUGFnUmtod3BvUjE3OC1MM1hYWUFoTlI0cGplakJFQXBiUnpyUVQxc0pnemxCQdIBgwJBVV95cUxOWUZzYTRta2o5dVR2elBZdTRGcEtyY1dHbTNNbmdUSU9IWThMVUctUk9WZDg1UlhMRC1rc0kteWZBeWx5NWlackdWMUtaR0VtNGJjY0U3Y2hJOGtGX05XdjBGWWtkUTFDaWU1QnlISy1tNHg4U1E4c1dlb2s5eS1MMjMyNVp0YURKU1Z6SlVTSVNxbkNiOHR5Ti1rWkxzeXYwbThNQUo1WGUtVzdlRkZpQnMzWDBfUWY2aXQwZkZqMXpIdVZjODZiVW16NUYwOVlLdHNqOEIycU5HT0ZxUzhZTkJJdThDVnEwZGVLWWdjNndKLU53d0U3aUJ0QWZ4X0k4OExn?oc=5",
-            "source": "Mint"
-          }
-        ]
-      }
-    },
-    {
-      "symbol": "TATAELXSI",
-      "series": "EQ",
-      "direction": "UP",
-      "pct_change": 6.85,
-      "close": 4071.0,
-      "prev_close": 3810.0,
-      "delivery_percent": 12.34,
-      "raw_pct_change": 6.85,
-      "corporate_action": null,
-      "why": {
-        "headline": "Results (Business Upturn)",
-        "confidence": "medium",
-        "evidence": [
-          {
-            "tier": "news",
-            "kind": "results",
-            "detail": "Metal sector stocks today, December 7: Vedanta, Hindalco and Hindustan Zinc gain over 1%, Tata Steel trades marginally lower",
-            "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNS2gtVGUzNkFCaXlfNWwtdU5Uc2hPWjRPVWZWb1lncnlVUnlHaFFxNnRjZzgwX3BtVlRSdmRQYTZjZUw1M3pjbXBKYnFsbHB2MldwdkVtNUY5dHFWaTJNUC1wQjZPd2NpQ2pseU9BNnczbmhab1ZhNjFaOHhzSWY2VHptRWhTTUEzWE9oN1A5aVhIV2hFNFJWWlZ2eDJlb1ZPVFpjRE1LcEhiVEpib3IwRTRMUUh0Rk5NRUZQb21XbnQtWDlqbmt0YkR0WmwzMzA2SDJxOWJFRmlpa2pjRWFFX00xek5zUFJLNGY3OVlGeEQzcEs5NGlfWFpXcU8?oc=5",
-            "source": "Business Upturn"
-          }
-        ]
-      }
-    },
-    {
-      "symbol": "SWANCORP",
-      "series": "EQ",
-      "direction": "UP",
-      "pct_change": 6.84,
-      "close": 256.11,
-      "prev_close": 239.71,
-      "delivery_percent": 9.7,
-      "raw_pct_change": 6.84,
-      "corporate_action": null,
-      "why": {
-        "headline": "Investor Meeting disclosed to the exchange",
-        "confidence": "high",
-        "evidence": [
-          {
-            "tier": "filing",
-            "kind": "investor meeting",
-            "detail": "Significant increase in volume has been observed in SWAN CORP LIMITED. The Exchange, in order to ensure that investors have latest relevant information about the company and to inform the market place so that the interest of the investors is safeguarded, has written to the company. The response from",
-            "url": "-",
-            "source": "04 Dec 18:16"
-          },
-          {
-            "tier": "filing",
-            "kind": "investor meeting",
-            "detail": "Significant increase in volume has been observed in SWAN CORP LIMITED. The Exchange, in order to ensure that investors have latest relevant information about the company and to inform the market place so that the interest of the investors is safeguarded, had written to the company. SWAN CORP LIMITED",
-            "url": "https://nsearchives.nseindia.in/corporate/SWANENERGY_07122026130716_Company_Clarification_on_Price_07122026.pdf",
-            "source": "07 Dec 13:09"
-          }
-        ]
-      }
-    },
-    {
-      "symbol": "JUBLPHARMA",
-      "series": "EQ",
-      "direction": "UP",
-      "pct_change": 6.66,
-      "close": 1015.55,
-      "prev_close": 952.1,
-      "delivery_percent": 44.77,
-      "raw_pct_change": 6.66,
+      "pct_change": 20.0,
+      "close": 680.15,
+      "prev_close": 566.8,
+      "delivery_percent": 6.74,
+      "raw_pct_change": 20.0,
       "corporate_action": null,
       "why": {
         "headline": "No disclosed reason",
@@ -209,14 +27,14 @@
       }
     },
     {
-      "symbol": "COHANCE",
+      "symbol": "ACI",
       "series": "EQ",
       "direction": "UP",
-      "pct_change": 6.55,
-      "close": 549.35,
-      "prev_close": 515.6,
-      "delivery_percent": 27.16,
-      "raw_pct_change": 6.55,
+      "pct_change": 14.27,
+      "close": 536.25,
+      "prev_close": 469.3,
+      "delivery_percent": 11.46,
+      "raw_pct_change": 14.27,
       "corporate_action": null,
       "why": {
         "headline": "No disclosed reason",
@@ -225,14 +43,14 @@
       }
     },
     {
-      "symbol": "RBA",
+      "symbol": "VIKRAMSOLR",
       "series": "EQ",
       "direction": "UP",
-      "pct_change": 6.37,
-      "close": 96.12,
-      "prev_close": 90.36,
-      "delivery_percent": 26.97,
-      "raw_pct_change": 6.37,
+      "pct_change": 13.98,
+      "close": 165.96,
+      "prev_close": 145.61,
+      "delivery_percent": 10.09,
+      "raw_pct_change": 13.98,
       "corporate_action": null,
       "why": {
         "headline": "No disclosed reason",
@@ -241,131 +59,14 @@
       }
     },
     {
-      "symbol": "SAILIFE",
+      "symbol": "RATEGAIN",
       "series": "EQ",
       "direction": "UP",
-      "pct_change": 6.3,
-      "close": 1982.3,
-      "prev_close": 1864.8,
-      "delivery_percent": 34.81,
-      "raw_pct_change": 6.3,
-      "corporate_action": null,
-      "why": {
-        "headline": "Results (Scanx)",
-        "confidence": "low",
-        "evidence": [
-          {
-            "tier": "news",
-            "kind": "results",
-            "detail": "Sai Life Sciences Q2FY27 Results: Revenue up 23% YoY, capex plan intact",
-            "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRmtNa1Z3U0VNMDBLbUtRbEhWb0ZKdTNiXy12Mmh1TlM5NjBVR0YtcWtoVnhJNmd0a2FEUVYzM2lCQzYyTHp2YVFaWlRkZF9GYTkzWi1QVWNXRkcySGotaEdwc1dfLTNlc0hKY0lmOTZiRldyazJPUmpncVdySndLRDZZRVdRTm1BbXNLWjBhOU9iUDFLR1JibDgyZUh6SUQ0M3dFME5aUUJ2cU12QkZ4bGlMRUhweGJveGVTbzg1NDJiSzg?oc=5",
-            "source": "Scanx"
-          }
-        ]
-      }
-    },
-    {
-      "symbol": "GMMPFAUDLR",
-      "series": "EQ",
-      "direction": "UP",
-      "pct_change": 6.29,
-      "close": 1529.9,
-      "prev_close": 1439.4,
-      "delivery_percent": 41.68,
-      "raw_pct_change": 6.29,
-      "corporate_action": null,
-      "why": {
-        "headline": "No disclosed reason",
-        "confidence": "none",
-        "evidence": []
-      }
-    },
-    {
-      "symbol": "KARURVYSYA",
-      "series": "EQ",
-      "direction": "UP",
-      "pct_change": 6.26,
-      "close": 348.0,
-      "prev_close": 327.5,
-      "delivery_percent": 48.58,
-      "raw_pct_change": 6.26,
-      "corporate_action": null,
-      "why": {
-        "headline": "No disclosed reason",
-        "confidence": "none",
-        "evidence": []
-      }
-    },
-    {
-      "symbol": "LAURUSLABS",
-      "series": "EQ",
-      "direction": "UP",
-      "pct_change": 6.17,
-      "close": 2752.0,
-      "prev_close": 2592.0,
-      "delivery_percent": 37.16,
-      "raw_pct_change": 6.17,
-      "corporate_action": null,
-      "why": {
-        "headline": "No disclosed reason",
-        "confidence": "none",
-        "evidence": []
-      }
-    },
-    {
-      "symbol": "COFORGE",
-      "series": "EQ",
-      "direction": "UP",
-      "pct_change": 6.13,
-      "close": 2252.0,
-      "prev_close": 2122.0,
-      "delivery_percent": 39.08,
-      "raw_pct_change": 6.13,
-      "corporate_action": null,
-      "why": {
-        "headline": "Investor Meeting, reported by Business Upturn",
-        "confidence": "high",
-        "evidence": [
-          {
-            "tier": "filing",
-            "kind": "investor meeting",
-            "detail": "Coforge Limited has submitted the Exchange a copy Srutinizers report of Postal Ballot. Further, the company has informed the Exchange regarding voting results.",
-            "url": "https://nsearchives.nseindia.in/corporate/COFORGE_06122026235941_PostalBallotResultsSigned.pdf",
-            "source": "06 Dec 23:59"
-          },
-          {
-            "tier": "filing",
-            "kind": "other disclosure",
-            "detail": "Coforge Limited has informed the Exchange regarding Grant of Options under ESOP 2005",
-            "url": "https://nsearchives.nseindia.in/corporate/COFORGE_05122026095306_SEIntimationGrantofOptions5Dec2026Signed.pdf",
-            "source": "05 Dec 09:54"
-          },
-          {
-            "tier": "filing",
-            "kind": "other disclosure",
-            "detail": "Coforge Limited has informed the Exchange regarding a press release dated December 07, 2026, titled \"\"Coforge launches Cereleon, an AI-Native Engineering Organization to Scale Enterprise Transformation\"\".",
-            "url": "https://nsearchives.nseindia.in/corporate/COFORGE_07122026112137_IntimationofPressReleasellDecember072026signed.pdf",
-            "source": "07 Dec 11:21"
-          },
-          {
-            "tier": "news",
-            "kind": "operations",
-            "detail": "Coforge launches Cereleon with over 1,600 AI engineers to accelerate enterprise AI transformation",
-            "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPY25uME9MeTNWU2lhMnVENTFsVG1SQmRSamFsdHJETnJQdXRtS1FCSTNJZ3ZxVV9PZThsSE5zZ29ISEk3bXBRaWwtS0hNRFBfbFd4T0lna3I2ZGtqY1MwQmUwekhsOERYZjN0N0VneTQxQjFxdHFJb21McS1XZTBQN1U0V293bFlvajFPWUtVdFd6cEhiaUN6bVNIRy1tUW5hQWRneU04eGRnMGxLZFBmMmkyNi1GZFlOb3N1S2pvR0ptWS1vb3NVRGs5Sm45Z2JIa0lQNGM1enRETWRMYWc?oc=5",
-            "source": "Business Upturn"
-          }
-        ]
-      }
-    },
-    {
-      "symbol": "WEBELSOLAR",
-      "series": "EQ",
-      "direction": "UP",
-      "pct_change": 5.85,
-      "close": 72.68,
-      "prev_close": 68.66,
-      "delivery_percent": 31.95,
-      "raw_pct_change": 5.85,
+      "pct_change": 9.8,
+      "close": 680.0,
+      "prev_close": 619.3,
+      "delivery_percent": 31.03,
+      "raw_pct_change": 9.8,
       "corporate_action": null,
       "why": {
         "headline": "General Updates disclosed to the exchange",
@@ -374,470 +75,61 @@
           {
             "tier": "filing",
             "kind": "other disclosure",
-            "detail": "Websol Energy System Limited has informed the Exchange about incorporation of wholly-owned subsidiary",
-            "url": "https://nsearchives.nseindia.in/corporate/WEBELSOLAR_07122026114902_Intimation.pdf",
-            "source": "07 Dec 11:49"
+            "detail": "Rategain Travel Technologies Limited has informed the Exchange about General Updates",
+            "url": "https://nsearchives.nseindia.in/corporate/RATEGAIN_07122026181931_RG_Intimation_07122026.pdf",
+            "source": "07 Dec 18:20"
           }
         ]
       }
     },
     {
-      "symbol": "PCBL",
+      "symbol": "DATAPATTNS",
       "series": "EQ",
       "direction": "UP",
-      "pct_change": 5.74,
-      "close": 274.65,
-      "prev_close": 259.75,
-      "delivery_percent": 15.04,
-      "raw_pct_change": 5.74,
+      "pct_change": 9.61,
+      "close": 4812.0,
+      "prev_close": 4390.0,
+      "delivery_percent": 20.26,
+      "raw_pct_change": 9.61,
       "corporate_action": null,
       "why": {
-        "headline": "No disclosed reason",
-        "confidence": "none",
-        "evidence": []
-      }
-    },
-    {
-      "symbol": "JYOTICNC",
-      "series": "EQ",
-      "direction": "UP",
-      "pct_change": 5.74,
-      "close": 1183.5,
-      "prev_close": 1119.3,
-      "delivery_percent": 51.81,
-      "raw_pct_change": 5.74,
-      "corporate_action": null,
-      "why": {
-        "headline": "No disclosed reason",
-        "confidence": "none",
-        "evidence": []
-      }
-    },
-    {
-      "symbol": "ANTHEM",
-      "series": "EQ",
-      "direction": "UP",
-      "pct_change": 5.68,
-      "close": 1101.6,
-      "prev_close": 1042.4,
-      "delivery_percent": 42.72,
-      "raw_pct_change": 5.68,
-      "corporate_action": null,
-      "why": {
-        "headline": "No disclosed reason",
-        "confidence": "none",
-        "evidence": []
-      }
-    },
-    {
-      "symbol": "OSWALPUMPS",
-      "series": "EQ",
-      "direction": "UP",
-      "pct_change": 5.64,
-      "close": 231.59,
-      "prev_close": 219.22,
-      "delivery_percent": 13.28,
-      "raw_pct_change": 5.64,
-      "corporate_action": null,
-      "why": {
-        "headline": "Order Win, reported by CNBC TV18",
+        "headline": "Exchange Query, reported by Financial Express",
         "confidence": "high",
         "evidence": [
           {
             "tier": "filing",
-            "kind": "order win",
-            "detail": "Oswal Pumps Limited has informed the Exchange about Awarding of order(s)/contract(s)",
-            "url": "https://nsearchives.nseindia.in/corporate/OSWALPUMPS_04122026155430_SELetterPMKusumOPL04122026.pdf",
-            "source": "04 Dec 15:55"
+            "kind": "exchange query",
+            "detail": "The Exchange has sought clarification from Data Patterns (India) Limited with respect to recent news item captioned Bharat Forge, BEML, Data Patterns shares gain up to 13% on &#8377;15,000 crore AMCA project win. The response from the Company is awaited.",
+            "url": "-",
+            "source": "08 Dec 10:32"
           },
           {
             "tier": "filing",
-            "kind": "agreement",
-            "detail": "Oswal Pumps Limited has informed the Exchange regarding a press release dated December 04, 2026, titled \"Oswal Pumps Strengthens MSEDCL Partnership with additional 9,900 Solar Pumps Order\".",
-            "url": "https://nsearchives.nseindia.in/corporate/OSWALPUMPS_04122026160206_SELetterPMKusumOPL04122026.pdf",
-            "source": "04 Dec 16:04"
+            "kind": "exchange query",
+            "detail": "The Exchange has sought clarification from Data Patterns (India) Limited with respect to recent news item captioned Bharat Forge, BEML, Data Patterns shares gain up to 13% on &#8377;15,000 crore AMCA project win. The response from the Company is attached.",
+            "url": "https://nsearchives.nseindia.in/corporate/Datapatterns_08122026121051_ReplytoNSeBSEforRumourverification.pdf",
+            "source": "08 Dec 12:11"
           },
           {
             "tier": "news",
             "kind": "order win",
-            "detail": "Oswal Pumps bags \u20b9234-crore order to install solar water pumps for Maharashtra farmers",
-            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPak5DZkRVdFU4X2NmclZhWDFMNXl0U3BobGdaOUdZRklrS2JYWHZvQWZLNFFkYzJ0RXVBTFhYZnFWZ2RZOE5MLUNNRUlVcnJJVkdPay15TFlFdkd4ZjFBZS1qNnpaczlNbFVINjFJUHFoU2llWGJBSENSOE51WURNRndvLVVxclVKWFNmYnB0QXBmaEk1Z2VCVzlKR1lrbDhFckpKTlE2a2VEb1lNZllF0gG0AUFVX3lxTE1CdVo5X2NUaGgzTnNzdnVMbjVjTkd0OGtpeTFfek5XZ0JGelJiQklvVXhHZFlUOGd0TnlBb0NCSEd0dk84WDdGUTJrLVZweWZWblNjWUJROG9ZVGxqOWUwdThfejJLMi1mUmFSMXV6dlNjZjZNSHJhVVVEdTdjSE9oVUNEYk1TeEpjSHVrUUUtaGJlQ1ZianF1VHJDWTNhWkdsMFpRcUg2TUNCSnBYMHNiU2pnaA?oc=5",
-            "source": "CNBC TV18"
-          },
-          {
-            "tier": "news",
-            "kind": "order win",
-            "detail": "Oswal Pumps shares hit 10% upper price band on \u20b9234-cr order from MSEDCL",
-            "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPWjhwSVU1WlBZQmQydTVBTFM2U3FvRWhub1BOVEtFT1FxSGhHdjZybzhoNHhZTDdJWlVsanU2VXVxZTBvd1g5cmVNVTRsY2tLd0RLbnk5Wk5SSjZHSlI4THhmZnpVci1nc3B2eUZUaFdXNVdMc2J4X2lZQUNhWURTMmt3b2RHVG1wLWtSUWd4VEJfUUl3T0RxbC1FUWZBT1JOVndZSU10Uk5oSjA2YzR5eUJBUnJDaElrOU5LQnB4dW1WdkR6RkpCWEROSEFGeHJSZHdv0gHYAUFVX3lxTFB5OGprTWxYY2Q0WDNYcElHWXZTUDBoN2FvOVcwOVFHblZ6S3l1dklQMlVycjFJLTBUQXV5YmRxclhWN3dFZVJ5T2NfR3Nna3gtYkhhUHEyMEtTV00yMUc4aF9pcUFhelUxWVh0SVo2VE5jVTRLR0dYd3ZsMnloZXZ5S1VBTmdLbUEtaEw0bjFwM1NGeXRwZkdRU0F6Zm9qMHN2ZzFxa1B5S0Q2WUVsNG9BSi1XS0U2aDc3SFlCOTNSeWw0NWc2bjFzWWt4blE5TU1yRHJrRWJVMg?oc=5",
-            "source": "Business Standard"
-          },
-          {
-            "tier": "news",
-            "kind": "order win",
-            "detail": "Price Action: Oswal Pumps, Saatvik Green Energy shares gain 3-6% on order wins",
-            "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVFVMNnhlZ1VtZTM5SHFmcXJJa1luYXF2T2x4ai14QkNQRFo1T1E4NHZHWjR4MllGZmVJV3dMdW5NSkpuTGRyQVlBbjdRcWxfWXJuNnlmdXowdi00M0czS3YyN3FpWm4yZUhGOHF6NWU3eFNNV2k2c1dpY0JpSU8ySXlnQ3VmZkRsMkpEcThibXUwdVFOeEY2Ty1iN0dCdk1jaU9aQ1RNcFFHWkhoZ05abENaSWVobjRVbWl1N3hSQU9NOVowbEpiaEJCRDVqUVdIb1RyRHBB0gHbAUFVX3lxTE51QnE0T2R2YXBSVkowd3gtX0d3VGFrT3dKRnZlekcyZUxNVVpIMlFwdWRFdEZSMDZfVnNtRnFneTJya0JfMUpQZkJXTndvejNtMVVnXzdfSzViYlRTS0pDSXVNM3hNWEhoWjlSSFdhZjdySkdnWUo5ZHlXRXZJVjQ1MmlCUXRhMV96Tm03U2o5RHVibGl6emY1amhrQkIxNnl6UlUtMndJN1pOWWkzbUUzNjlqREZWY0xwMGpOTjQzd1V1ejJIV0Z3TGlUWkNXcmpMbDBWRkZKQy01UQ?oc=5",
-            "source": "Moneycontrol"
-          }
-        ]
-      }
-    },
-    {
-      "symbol": "OPTIEMUS",
-      "series": "EQ",
-      "direction": "UP",
-      "pct_change": 5.51,
-      "close": 782.25,
-      "prev_close": 741.4,
-      "delivery_percent": 42.68,
-      "raw_pct_change": 5.51,
-      "corporate_action": null,
-      "why": {
-        "headline": "Results (Mint)",
-        "confidence": "medium",
-        "evidence": [
-          {
-            "tier": "news",
-            "kind": "results",
-            "detail": "Optiemus Infracom Q1 Results 2026 - Find Optiemus Infracom Q1 Earnings Result | OPTIEMUS Q1 results",
-            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNOHh0T1pzXzNNbEVRRXJUYzc1bWFobnFJcDByWk02WGp0TVRiWmcxdkZ4Mm1rNzNBaVAyQm1rT0cyaGdSLVU1TWpLenFlQVRnTzREZWJlOGFRRDkwb19HaWtkWjRNdUhJeXQ2RFhubnNBRzdlU244ZWdQWERNN2YwRHpuWEtEMFA5RkE?oc=5",
-            "source": "Mint"
-          }
-        ]
-      }
-    },
-    {
-      "symbol": "SONATSOFTW",
-      "series": "EQ",
-      "direction": "UP",
-      "pct_change": 5.49,
-      "close": 234.17,
-      "prev_close": 221.98,
-      "delivery_percent": 34.38,
-      "raw_pct_change": 5.49,
-      "corporate_action": null,
-      "why": {
-        "headline": "No disclosed reason",
-        "confidence": "none",
-        "evidence": []
-      }
-    },
-    {
-      "symbol": "DIXON",
-      "series": "EQ",
-      "direction": "UP",
-      "pct_change": 5.41,
-      "close": 13477.0,
-      "prev_close": 12785.0,
-      "delivery_percent": 31.19,
-      "raw_pct_change": 5.41,
-      "corporate_action": null,
-      "why": {
-        "headline": "Investor Meeting, reported by Mint",
-        "confidence": "high",
-        "evidence": [
-          {
-            "tier": "filing",
-            "kind": "investor meeting",
-            "detail": "Dixon Technologies (India) Limited has informed the Exchange about Analyst/Institutional Investor Meet Outcome",
-            "url": "https://nsearchives.nseindia.in/corporate/DIXON_04122026180903_InvestorMeetOutcome04122026.pdf",
-            "source": "04 Dec 18:09"
-          },
-          {
-            "tier": "news",
-            "kind": "results",
-            "detail": "Dixon Technologies (India) Q2 Results 2026 - Find Dixon Technologies (India) Q2 Earnings Result | DIXON Q2 results",
-            "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZjJZb2Y3eDNmb29uM1E2ZU1PdWZWTmxadjl2QzFUaXdvNU1sMWkwUHhWQXhKRWoxelRlLVlDa0pPVE1TMENwa0U2UHgwUXFqWkZYdy03RWtHLUJOdjRIdnR6UFdaa2N5aWxRd2xtNFJ0NXBSRW1vY0pselFjdE9RUnhqbmMxWGVGV0thcTFnUVRMTUE?oc=5",
-            "source": "Mint"
-          },
-          {
-            "tier": "news",
-            "kind": "broker action",
-            "detail": "Dixon Technologies shares jump 4% as brokerage sees 28% upside, check target price",
-            "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOUWQ5Zk5FVzgtcDVFc01fd0tlUTZxNnFrYVVWYUszR29SU3ZiWHhNMzlLeVJsME9jUHd5blowajJVTUQzTVdsLVAtTWlSRktPM0dLQzR6NHJmR2I4c0NJTmJwOUVNeGVOTWYwV3pIZlV0NmF6aGh1Wi1qWEc1MExXbTFlc3FSdEpQaURWV0Q3ZUxCclliSGJwenpna3J0eklMQmljMHUweU94VWdZckh0eW51dHozeF9xT29lRTk1NHVuYXdxcVlRMi1KYmVjYXZaZWw5TkNJSFdNNHA3NEVBc9IB5gFBVV95cUxNdkN3aUQyNmJkS1dNVmZZU3BZRVZ0Y1BsY2oyVU9KRXJsRmFEWE9Fc1p2Z2c0VXZjbnpCbDFnTXlOMnRlWThzMHg4a3BOTVhKamJTMW9ybGJSV3BPSVZybDV4SjVNeVVqNWsxeFNNYU9HckpkcVItWnZxWDFic182a1BsQTl5N09hMGtTOFpCVUE5VHlweFJONmxad2lhWFQ0T0FhVDJ6clVOVzhIN2lHaVhJVXphMC1HejVlNXcxeTI4T21aR3dQdkQzempZd2NTLTQxaVVWRTJiWVdMbnJsUWotZUQzdw?oc=5",
-            "source": "Business Today"
-          }
-        ]
-      }
-    },
-    {
-      "symbol": "TECHM",
-      "series": "EQ",
-      "direction": "UP",
-      "pct_change": 5.38,
-      "close": 963.05,
-      "prev_close": 913.9,
-      "delivery_percent": 45.85,
-      "raw_pct_change": 5.38,
-      "corporate_action": null,
-      "why": {
-        "headline": "Investor Meeting, reported by Business Standard",
-        "confidence": "high",
-        "evidence": [
-          {
-            "tier": "filing",
-            "kind": "investor meeting",
-            "detail": "Tech Mahindra Limited has informed the Exchange about Schedule of meet",
-            "url": "https://nsearchives.nseindia.in/corporate/Apekshakhemka_04122026193703_IntimationforInvestorConference_S.pdf",
-            "source": "04 Dec 19:37"
-          },
-          {
-            "tier": "news",
-            "kind": "operations",
-            "detail": "Tech Mahindra launches FDE unit, plans to deploy over 2,000 AI specialists",
-            "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQOGV6SEUyRTJRODU0QU0tNGVvTGZVTl9HZFRlMW9PbVlJQ29KZFFLb0dycElCX2pVamxTWXJDaWZzSGRlZXJ3SG82TXNuenY3aXA4XzRNWlh3VU5fRHV2bVRaZVJuQnNOdFZhaW9XOGJFVURjMXRaVDgzLVQyN3RPaW9acmVYQlVvemFzRzludU5SZWUxeXp5SzhVMjUyYzdmeG5QY1h6TGV4ZnQtZHBjMTB6QjhINVdhcTRxWW1pdlBhclk2Qm1vOE5RRWZvRENwUGVoSXVIS3VSQjhBNmU4bE1R0gHnAUFVX3lxTE0td2pVWmlQX0FRaFpGSF9reDlRMXYzbmZfbmh1YkZhemM3TXJmVk80ZUJVU2xabWZZUHVSTnBHOTg5V09QZnBOTkFCRzhRWVRRU2xka3FoNlVxakwzeVVGNDNIQnFYSV85YWg5dnVHZWtyQURXVGNYZ0ZJV3Z2OUt3eTRBbnphM28wcElvRHFlMlpUNGdkZ21oclVWUDFwckc0VTdWcTJicU9iYzNZLUNLd2VUVU1ia2RsLW9XVHZNc0NZRDVtN3RnWk1fNEFYcEdSdGNNT1JGaFFKWGV6R2l6WlZEMjIzTQ?oc=5",
-            "source": "Business Standard"
-          },
-          {
-            "tier": "news",
-            "kind": "broker action",
-            "detail": "RBI repo rate hike: TCS, Wipro, HCL Tech to TechM \u2014 IT stocks rise up to 4%; which one to buy? Target prices, stop-loss",
-            "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQcEtycDhaTndEM2tMOE9mNWYxV1NsMkJFdmJSdFN5dnlJVktDQVh1YlZnNEVLaHJ0UGtHbFFDOTdsWGhGcXlrcjNFMkFCQzVkWnNSZHNBM3ZZNDJPUlp4MlFPQUJHSUUxVG9iQlZvLWdsc1BFUTR5N1pycHMxaGp5RTZLdG5sZEx3eXhnQWFpNTYxR01veUthemJlS3h4czA0NG9ReEx5VkZtQjZwNU1WdnJzdnM1NHpWQndScmxSWVBnWHpkRlpqZXJYdTBVQkRGYk5lMmROLUxpSEZheHdUbjdmMk1lM2FvZ2NoSlVJMXVhX0taamlUVnA1b09nbE1IMy03Nlg0U3F5YTTSAZACQVVfeXFMUGtMZFRWcFBHc2FZYTcxZDl3RF9NcTloWlU3Z3RnakVWNmdGQ09PanNOUk1WWTBKUE4wUFVaWE1BblkyazZTNnROUjBHdnNJUlZtbUJKdVpFR0VMTDN5azh3RElXRWxodER5V2J5ZGs1cVBmMkpVd2kwbEpYbnRGUmg1TWhWNzlYMi1HbUEzYzllb0hxdG9ESWZnUFBXbkF5dW9vQm94Tnk4S1hBQnlfQkhXVjlzMnFqWTNjcXItNXlvOUtYcjd6WEhwcjJoNUxFTlhOUmpsVkFBcGYtUVA1ZFVCU1U5bjdLZVRNa3lKS000TW9jYkFHdUVDZEZxc0dBd1R0YXVuMDAyYmZta0NwdGw?oc=5",
-            "source": "Mint"
-          },
-          {
-            "tier": "news",
-            "kind": "M&A or stake",
-            "detail": "Tech Mahindra plans merger of US subsidiaries to streamline operations",
-            "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMjI2aGMzRUNYU0tlWVYzNDAxWUtJTXVDb3J2MVhLZjlXQkhHdlRIMHNlZlNYY3l1OG5RVmNRWUdqNjhsR0hTS2RFYjM5X2pKY2JLVER6YWZPZU4zSVVwRXRJTGxETzRyd21jblRLRjYyeURVNkhtRDZmam42UUwya2pEVk4zSXBfazFYTEtaVi04bHBTenV6RGxKV3J4M3NJY3NwUzR6WjdhbEpRNmxEaGx0N3VNTGloZjNRUGsxUlJKR1ZnMmZIMzFR0gHQAUFVX3lxTFBqbVZ4RHFjT3pUZEIwRmp2QzBmenFNWkwwblU5MG5JVi1FSlhRN09WRVpYQzBlODRQa0N5dzgtTGVDdXN1MVZ6emt3Q2loTFJzWmJSWTBIT2tjU2tpVW55bXZzV2RTM2lkLVJkQ0JtdVlmalZadDlvNk1mWHBGb1dfSmt3TkIzWl9qbE93RVQxcEZXZWdyMU8tbVJ5QmRidnZoWUlza3o0NlZVTmRzYWM2bXpLcjI0YVEybmpNQUR0dXFDWks0c0NWSEdPTExSWFQ?oc=5",
+            "detail": "Bharat Forge, BEML, Data Patterns win Rs 15,000 cr AMCA bid \u2014 Where CLSA sees value now",
+            "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNQ18xaVA5X2NUUUxpVmRmaGtlUE1sRmxnZTFiR1lBdW52VDZGLVRYY2o0YzNlNi1XVU5qc05weDl5M0steUlGajNaalU4TjdoZWZwQ204TDVOTVk1VG5fYVo0VzFpZDJDX1Y4VmRvcjdoVUtPaTU4WG9xMXFKdmh2TmhodUdIUmdBLVlJbWpXbmROTWV1cFhPWm50ZElHdjE2ajdVNDJTdHVlZXA3cDY1X21yQUNGdEVBVUZzbU9aSmwzT0JqZ21NcFdtb9IB0gFBVV95cUxQenIwQ1FDVFhwekZZQXA2REJMMUtNZlc1Nnk3NGV5VUVaRm1sMzNVS2trUm93TmVuX18ySG1FQ2l3LVFhZWxZejJRYU16UElGN2RndGh5d3I5SVF1THdUVUtkaDBWS1VQV2JCakZYWk9uMmx2RnpiVUd6aElJdFhLWE5LY0hZMEN2VGFtQmZEUzJvdFBOOEU4MlZBb2U2cnhiNzh1WDZmQzNSekxPejk1YVdmYlJDYWhHbXMtelpkcVVnZ0NaUVpxbGc1V3VJVDVXTHc?oc=5",
             "source": "Financial Express"
-          }
-        ]
-      }
-    },
-    {
-      "symbol": "NEWGEN",
-      "series": "EQ",
-      "direction": "UP",
-      "pct_change": 5.14,
-      "close": 431.85,
-      "prev_close": 410.75,
-      "delivery_percent": 31.81,
-      "raw_pct_change": 5.14,
-      "corporate_action": null,
-      "why": {
-        "headline": "No disclosed reason",
-        "confidence": "none",
-        "evidence": []
-      }
-    },
-    {
-      "symbol": "HCLTECH",
-      "series": "EQ",
-      "direction": "UP",
-      "pct_change": 5.09,
-      "close": 1512.0,
-      "prev_close": 1438.8,
-      "delivery_percent": 45.81,
-      "raw_pct_change": 5.09,
-      "corporate_action": null,
-      "why": {
-        "headline": "Capital Action (Economic Times)",
-        "confidence": "medium",
-        "evidence": [
-          {
-            "tier": "news",
-            "kind": "capital action",
-            "detail": "HCL Technologies - ONGC, Coal India among top 10 dividend-yield stocks. Do you own any?",
-            "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQZ1o3RnVmcmQ3Y2pFTWFZQTA5by10dXhsbFR6QThYWE9mdGRoVHI5YXJXc0FGU3h4Y2NHekZ3MWhyTHlQYkJYRWJDZXRVaXZlRTFmSjZMQjh1ZkprWmtBSEI3ZFN4ZlF3cnR0OURRbV9ubnhJa3hFWlZ5bE1RQzF3dGVzT296LUJmMjJBM1VOMUd1T2FiTHVFNlV0a3lnN1dQN0JqdGdEU29oWDlsSVgxTnBXMkpGaUV0c1hmSWNYTDdRYUItaDFIQlZ6TVFpSkZCdWFsMEIteXo5aTFiUFI5cHJ6RC01MDZMM0E?oc=5",
-            "source": "Economic Times"
-          }
-        ]
-      }
-    },
-    {
-      "symbol": "BECTORFOOD",
-      "series": "EQ",
-      "direction": "UP",
-      "pct_change": 5.02,
-      "close": 234.74,
-      "prev_close": 223.52,
-      "delivery_percent": 46.3,
-      "raw_pct_change": 5.02,
-      "corporate_action": null,
-      "why": {
-        "headline": "No disclosed reason",
-        "confidence": "none",
-        "evidence": []
-      }
-    },
-    {
-      "symbol": "TANLA",
-      "series": "EQ",
-      "direction": "UP",
-      "pct_change": 4.94,
-      "close": 675.05,
-      "prev_close": 643.3,
-      "delivery_percent": 29.44,
-      "raw_pct_change": 4.94,
-      "corporate_action": null,
-      "why": {
-        "headline": "Results (Mint)",
-        "confidence": "medium",
-        "evidence": [
-          {
-            "tier": "news",
-            "kind": "results",
-            "detail": "Tanla Platforms Q2 Results 2026 - Find Tanla Platforms Q2 Earnings Result | TANLA Q2 results",
-            "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaE1fZHpsc3g5ZjdIQjBneGFVRUtlR185M1JiejVrZHpDb1BKdFNQNnhZUHJQZHJkbjY4SERnSUYtSUMyUnNZZTNGVDRxWC1RN29tLU1kVk9Wb1cyQUJQZW5YX0pWby0yRmJSQi1JYTVuTGJNTzU2bnBuT2JlNlNQMjZwYlFWeTA?oc=5",
-            "source": "Mint"
-          }
-        ]
-      }
-    },
-    {
-      "symbol": "LTM",
-      "series": "EQ",
-      "direction": "UP",
-      "pct_change": 4.92,
-      "close": 4470.5,
-      "prev_close": 4260.8,
-      "delivery_percent": 26.3,
-      "raw_pct_change": 4.92,
-      "corporate_action": null,
-      "why": {
-        "headline": "No disclosed reason",
-        "confidence": "none",
-        "evidence": []
-      }
-    },
-    {
-      "symbol": "BSOFT",
-      "series": "EQ",
-      "direction": "UP",
-      "pct_change": 4.89,
-      "close": 301.25,
-      "prev_close": 287.2,
-      "delivery_percent": 37.14,
-      "raw_pct_change": 4.89,
-      "corporate_action": null,
-      "why": {
-        "headline": "No disclosed reason",
-        "confidence": "none",
-        "evidence": []
-      }
-    },
-    {
-      "symbol": "MPHASIS",
-      "series": "EQ",
-      "direction": "UP",
-      "pct_change": 4.73,
-      "close": 2480.0,
-      "prev_close": 2368.0,
-      "delivery_percent": 34.36,
-      "raw_pct_change": 4.73,
-      "corporate_action": null,
-      "why": {
-        "headline": "M&A Or Stake (Moneycontrol)",
-        "confidence": "medium",
-        "evidence": [
-          {
-            "tier": "news",
-            "kind": "M&A or stake",
-            "detail": "Blackstone exploring strategic review of Mphasis stake to unlock value",
-            "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSVdoSWZ3N0V1czNoYi0wUlRMTUtuSWZBaDZFM1ZBRmt4ZDhzOGlVMmlfc2laUkZscjZaQmo1LWlaZ1Q2UWRJMlRpUTZHVnl0eDdKbFVXYmJuQ2NJUmduVkt1bFN3SDlDcEtGZ0RVN1pVZ0RxM05NdEdlNzcyYS1NLV9RSWpUTmhKdFJDeUxQVkI5OU9OU0pOX3pLQlE5UFpQaUYtYmdwWTUtdXhQcjJPakhXZGZlT05OQXhZcXd5ZUpITUhuSXfSAcsBQVVfeXFMUHM1eGVDTTFzN1NrS0l2NEdEaV9uZ1BNd3Y1ek5wN1Nwa1pIV0tVNU14bVlyZExsUlEtV0tKcFhDS25oYVFrdVFYZHk0dGlkOHJEaDY4bnBLcmRhdUZLYjRvS2lycmw4OGxfY2tJdTZkYjZYQ1lpS1FYNGIyd29acUtJYkJyNFRNQmd2UDg5ckt6cFZ6Y0pKVV9IYXh0aWExUUhxRVV4UUtvb3JWU2JrR1ZfaGNDckttQnhobG5DX09WRkpKMXk4cE55WVk?oc=5",
-            "source": "Moneycontrol"
           },
           {
             "tier": "news",
-            "kind": "M&A or stake",
-            "detail": "CNBC-TV18 Exclusive: PE firms, strategic investors eye Blackstone's stake in Mphasis",
-            "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVFR4ak9BQW94ZkVweVVxWVRYQlVCYkR4MWtLRURnWjIyUUFqMFVUZDNHZHc1ZHJUOW45c3ZhMFJjbGdkYTZrbDdNUE04azYwOGh3R1hjN0ZBR29xT3dZTUZuaUloNmpzN0NlOHdHU1lIeE4zcWotV2lwc0lMTGpXMndyN1U2T2haUWNlQ0JLWGpQMlRnbUNzVzlmYzZaVWNLU0FRdjlDVDR5SmxRcXVPRS05dnM5b2JkWjJLUmtuOW5yajTSAcgBQVVfeXFMTkMwSnpZQTlaMG9RQWozLTF3RUctaV9BblktZmdER2t5ZXNQOTNOZEZWM3g2VndnWnJJanRMbVpaQV9QdVprVlNrQ0RyQWI4WEloSU9WblBUZHdmMzVXQVgtZFhHUzZFOGRENGFabGNLeHZkWThDNndTTFpOU3Y5WDRGTFluOFVqcWZ1YjRDUHJ4aDVTWEhiYWpKQlpqT2MxU3EtRF90UnB4VU4yRjY2NnVJMTZIZ1A2YjBwZ1AzRExwNEh4cVRwdHk?oc=5",
-            "source": "CNBC TV18"
+            "kind": "order win",
+            "detail": "AMCA Fighter Jet Project: What Brokerages Expect From Bharat Forge, Data Patterns After AMCA Order Win",
+            "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNNXkyS1VQemppS0ZGcTdEamtRajR6bURueFlSb0doMGczVFk3YmdmZGRUSHZPbFJRQmhDblZXVFp2SVN1VGxmUXp3V3VzNGEzb2lMemlBY0dkX3QybUpoU2YzeFhxTUJEeko2bVR4bm1zeTg4bENLd05UOFJYWnhpQlFTOThadWxwMXh1Tl9EY1FBcWZ3V3lzZWlKTHhTeElCem01WWV1bTdUbndmR252akJpOTY1VlBQdVgyY1NFQ3loTGhUYU1BdmN3NVV3ZENUZVI2NldyanoxWW110gHkAUFVX3lxTE92ckkzUkR3c2Fqb01DNHJnd3pVNUlvQ0s4eXl5UHN4aFRtb0xrdWxpMXhULWppODFSWE9SaUFELUNqTDZXQ2FVY2lkTHdybGdVXzB5Um80WGtndkM1ZEpKdXVQMGpxUVpBOGFjUXozc1MzUzdYTTFLZ1lRcGhva1RNMlpyOUdRUFUtRVZ0amZpSkIyMm5WTkNSVDhOVG5VOWJWNWRKX2Jwbm50M0FaRlItckUtZzNaLW1BVzdHUlU5QlE0TkNWLWlzZnpOYXVCSFFTUXZpb0FMLVF3bVItYlloZGFiVQ?oc=5",
+            "source": "NDTV Profit"
           },
           {
             "tier": "news",
-            "kind": "M&A or stake",
-            "detail": "Mphasis share: Blackstone stake sale review, 30.53%",
-            "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNY3VaM05WOERPb2FBQjlqQjhlU09DU1NuUzRWMDNtMl9hX3VzNjVudG9EN2RUcDBxdkV5bUNRX2VoSENYNm80dTdqYndfanlOZTZ3N0l1TnNhYXdieVVFSHE1WmFZdHlZaU9SVlJXZnpzYzlrSk4zY0o4WkFIWWkxRmt2UWpWaHEwT0JTaEw2aHNZNm0yNFZZejZNOXBRUlpoSHhva0lJYWs3Q21TQll2ZWNMQUE4b1RDUllTd2huUEZtZjJqRkljeUxtbF8xRmo1cFZJb2o3eUFRRFZQblNzRmtPSi1Xd3B1MUZmYmxkRVBqR1dycm80?oc=5",
-            "source": "Business Upturn"
-          }
-        ]
-      }
-    },
-    {
-      "symbol": "REDINGTON",
-      "series": "EQ",
-      "direction": "UP",
-      "pct_change": 4.71,
-      "close": 324.8,
-      "prev_close": 310.2,
-      "delivery_percent": 18.62,
-      "raw_pct_change": 4.71,
-      "corporate_action": null,
-      "why": {
-        "headline": "Results (Mint)",
-        "confidence": "medium",
-        "evidence": [
-          {
-            "tier": "news",
-            "kind": "results",
-            "detail": "Redington Q3 Results 2026 - Find Redington Q3 Earnings Result | REDINGTON Q3 results",
-            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5WTkhHZ0l4UU1CUlNnZ0VTNlJaTW80SXNzNEhNT0hWYUZsM3NhZVNWZ2dmN2xoQVpQR29lcjNKbEZtX19WU0ZGWTQyOVg4R3NWSGx5dGNWWTRkc1NCTHFUeVN6Y2RhYld5NkJHNEM2bjhmZi1pSzdRYy1sVTdjbVU?oc=5",
-            "source": "Mint"
-          }
-        ]
-      }
-    },
-    {
-      "symbol": "TCS",
-      "series": "EQ",
-      "direction": "UP",
-      "pct_change": 4.66,
-      "close": 2664.6,
-      "prev_close": 2546.0,
-      "delivery_percent": 43.42,
-      "raw_pct_change": 4.66,
-      "corporate_action": null,
-      "why": {
-        "headline": "Capital Action (Economic Times)",
-        "confidence": "medium",
-        "evidence": [
-          {
-            "tier": "news",
-            "kind": "capital action",
-            "detail": "Tata Consultancy Services (TCS) - ONGC, Coal India among top 10 dividend-yield stocks. Do you own any?",
-            "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQN1lZTzdIZm1fUkE2REU4MGdGMWY5RE9iNm9rX05FcjFSTGpPZGdtN0g1aVBWUXpFeVE2andKUklDVmx0Sm9oNURlaFZJZXM1dEktV18wVTdXZndzNjRsNl9ILXdfc1RfMkJab1ROU1ZDV3VmeTVzcEJNZ3Fham9ZTEt1UmoxWXFpQk15WUYtd1QtY0NtN1FaYm9PUzlvVk5WWWJveWJRWGM5d0c1R1J0SFVGMzVyanRTTjAxOEdBdVZyeDByVFFTODZSRlA0SVE2blBJX0NzT1RCUFI2TlB4Q1NjNU9ZMmxidjZ3d010VlNTN1hBelN4aEVFNA?oc=5",
-            "source": "Economic Times"
-          }
-        ]
-      }
-    },
-    {
-      "symbol": "OLECTRA",
-      "series": "EQ",
-      "direction": "UP",
-      "pct_change": 4.62,
-      "close": 1032.75,
-      "prev_close": 987.1,
-      "delivery_percent": 24.41,
-      "raw_pct_change": 4.62,
-      "corporate_action": null,
-      "why": {
-        "headline": "No disclosed reason",
-        "confidence": "none",
-        "evidence": []
-      }
-    },
-    {
-      "symbol": "MASTEK",
-      "series": "EQ",
-      "direction": "UP",
-      "pct_change": 4.56,
-      "close": 1517.0,
-      "prev_close": 1450.8,
-      "delivery_percent": 38.6,
-      "raw_pct_change": 4.56,
-      "corporate_action": null,
-      "why": {
-        "headline": "Investor Meeting disclosed to the exchange",
-        "confidence": "high",
-        "evidence": [
-          {
-            "tier": "filing",
-            "kind": "investor meeting",
-            "detail": "Mastek Limited has informed the Exchange about Schedule of meet",
-            "url": "https://nsearchives.nseindia.in/corporate/MASTEK12_05122026131159_investoranalystmeetDec52026signed.pdf",
-            "source": "05 Dec 13:12"
+            "kind": "order win",
+            "detail": "Data Patterns Hits 10% Upper Circuit After Rs 15,000 Crore AMCA Project Win; Bharat Forge, BEML Rally Up To 7%",
+            "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQTE0yTkhtdnBXTkxIaHRKZ29ZZ2dzYWNXYmtZOW44cjJDYzRMcFFCT1dvMm9XQl80X1g1MWdIQ2xpUk5HRzBIX2x1VXFwTE9ZeDI0QnpiM3l6Zm8tLVNXQ3dqREVxb0s5UmdjeXJMeWNpNW1ab0tKbXNsbWt5RjdfRS1lZ3JxOEY5Snd5WUQ2Y0Exb2xuVVNiQjU3OTV6NDhFdUdMQXppWWN5YXUyREozWHVQQ29jSFgyU3AzcWVnMm9Cdzc1UmRMS0tjcFU2dGFfNTRMNFNZWnJxRDQzcWNCVXhyd3ZDd9IB7gFBVV95cUxPM2hRVzRDRTRST3VnLWpHWnBPdVlQcUMtZ2h1V1RpWkJiMDRUMldvcDZnaWJqaFJ3SVdOSkh2anFWb0MwR0xOa2drVzE5ZVJmeXVnQ1lHLU4zWENHQlVodWJ5WDN1Sl96TGlCemJXQy1nR3MxdUZJSmZwRjdEb1h0Vm9PWk5vSWpESXpJWTlUV3h6WUxxUXBubjlsejQ2QkxJUUYxZUoxaGZPbkw1MHZlRGRIYXZqcGRpTTMweG9YVkJHS3c4d3gtZlhNaVl2R3BqYjU5b184SmJ2cTBUMzFqT2d2bnIwMUVJdkphNzVR?oc=5",
+            "source": "NDTV Profit"
           }
         ]
       }
@@ -846,11 +138,11 @@
       "symbol": "HSCL",
       "series": "EQ",
       "direction": "UP",
-      "pct_change": 4.53,
-      "close": 564.0,
-      "prev_close": 539.55,
-      "delivery_percent": 24.98,
-      "raw_pct_change": 4.53,
+      "pct_change": 8.88,
+      "close": 614.1,
+      "prev_close": 564.0,
+      "delivery_percent": 6.9,
+      "raw_pct_change": 8.88,
       "corporate_action": null,
       "why": {
         "headline": "No disclosed reason",
@@ -859,14 +151,14 @@
       }
     },
     {
-      "symbol": "WEWORK",
+      "symbol": "RRKABEL",
       "series": "EQ",
       "direction": "UP",
-      "pct_change": 4.46,
-      "close": 714.0,
-      "prev_close": 683.5,
-      "delivery_percent": 56.26,
-      "raw_pct_change": 4.46,
+      "pct_change": 8.53,
+      "close": 1793.5,
+      "prev_close": 1652.5,
+      "delivery_percent": 22.97,
+      "raw_pct_change": 8.53,
       "corporate_action": null,
       "why": {
         "headline": "No disclosed reason",
@@ -875,62 +167,330 @@
       }
     },
     {
-      "symbol": "SAGILITY",
+      "symbol": "AVALON",
       "series": "EQ",
       "direction": "UP",
-      "pct_change": 4.43,
-      "close": 47.1,
-      "prev_close": 45.1,
-      "delivery_percent": 50.79,
-      "raw_pct_change": 4.43,
+      "pct_change": 8.4,
+      "close": 2218.0,
+      "prev_close": 2046.1,
+      "delivery_percent": 37.97,
+      "raw_pct_change": 8.4,
       "corporate_action": null,
       "why": {
-        "headline": "Capital Action (Scanx)",
+        "headline": "No disclosed reason",
+        "confidence": "none",
+        "evidence": []
+      }
+    },
+    {
+      "symbol": "CPPLUS",
+      "series": "EQ",
+      "direction": "UP",
+      "pct_change": 7.08,
+      "close": 4524.6,
+      "prev_close": 4225.6,
+      "delivery_percent": 39.3,
+      "raw_pct_change": 7.08,
+      "corporate_action": null,
+      "why": {
+        "headline": "Operations (Economic Times)",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "tier": "news",
+            "kind": "operations",
+            "detail": "Aditya Infotech starts production at Kadapa camera housing plant",
+            "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNUW9KakY0S2RUdjFYY2NtVHRqdF82RktnM1FqZ0pjbkRsdVM4QjZhSEIwM3VId2RxVGc5Znk3Vk1MQjl5a1dxQjE4ZnY0MjE2T2xkbk1hWFpqV1V4M2ZhZnZ4UDNnVXRPaG0tbFpiMkZZQUw3b2FQa1l1SlMtUUVGUUVpUU5ZbF9OeTRGNE92MGdzb3lBbVlXWk8tSnpUc21aUGhPMEtjenl2STB1Mi1HcktzX2ZPSUxEdXRXZU5fUFVXQmN2RDhrOUsyV0d4UnNRUnV4UnNVdGpIY2stdFRFd0VKNlpUR3fSAecBQVVfeXFMTVFvSmpGNEtkVHYxWGNjbVR0anRfNkZLZzNRamdKY25EbHVTOEI2YUhCMDN1SHdkcVRnOWZ5N1ZNTEI5eWtXcUIxOGZ2NDIxNk9sZG5NYVhaaldVeDNmYWZ2eFAzZ1V0T2htLWxaYjJGWUFMN29hUGtZdUpTLVFFRlFFaVFOWWxfTnk0RjRPdjBnc295QW1ZV1pPLUp6VHNtWlBoTzBLY3p5dkkwdTItR3JLc19mT0lMRHV0V2VOX1BVV0JjdkQ4azlLMldHeFJzUVJ1eFJzVXRqSGNrLXRURXdFSjZaVEd3?oc=5",
+            "source": "Economic Times"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "BHARATFORG",
+      "series": "EQ",
+      "direction": "UP",
+      "pct_change": 6.8,
+      "close": 1967.2,
+      "prev_close": 1842.0,
+      "delivery_percent": 26.09,
+      "raw_pct_change": 6.8,
+      "corporate_action": null,
+      "why": {
+        "headline": "Exchange Query, reported by Bloomberg",
+        "confidence": "high",
+        "evidence": [
+          {
+            "tier": "filing",
+            "kind": "exchange query",
+            "detail": "The Exchange has sought clarification from Bharat Forge Limited with respect to recent news item captioned Bharat Forge, BEML, Data Patterns shares gain up to 13% on &#8377;15,000 crore AMCA project win. The response from the Company is awaited.",
+            "url": "-",
+            "source": "08 Dec 10:32"
+          },
+          {
+            "tier": "filing",
+            "kind": "exchange query",
+            "detail": "The Exchange has sought clarification from Bharat Forge Limited with respect to recent news item captioned Bharat Forge, BEML, Data Patterns shares gain up to 13% on &#8377;15,000 crore AMCA project win. The response from the Company is attached.",
+            "url": "https://nsearchives.nseindia.in/corporate/ANILSHINDE_08122026121612_SEIntimationPriceMovement-sd.pdf",
+            "source": "08 Dec 12:16"
+          },
+          {
+            "tier": "news",
+            "kind": "order win",
+            "detail": "Bharat Forge-Led Group Wins Bid to Make India Fighter Jet Models",
+            "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOb0p1VTBhRlVmNjFCd0dfUkRsYU93d2w3clcwRWt5SDEtd0Z0LXB5M2c1ZVpWSDktMklGOUtZLUlNNWdQUmpEbndoNjloUVJ2cHFCSlRuSVdlNk8xNXdON2ZWa1VpU3VrZ2RVcU9Xb3p4RnBEbFpfb1laTWRPcm5GOWNIRUpIVlQtak5vbXB4cENEOVNHRjluVklheVU3UDd3UXNrdEVTNkh1djNwMGFHLTY1dm1Ud2RHUHdtVTVwTVU0UVB4THhROFFITE43Qk5UY0E?oc=5",
+            "source": "Bloomberg"
+          },
+          {
+            "tier": "news",
+            "kind": "order win",
+            "detail": "Bharat Forge consortium outbids Tata by 10%, bags \u20b915,000-cr AMCA fighter jet deal",
+            "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNSXpfUTRNSFBLVVdfUlBleExnUldUb2ZRQi1ubVlFYU1ndE04X3Z6bmFkRGNrQVJKUzRTQmlZaFdyVVpFUHpUQTBnaFVsXzhuRWZSYVBGZU1IVXExNGM2MGwyU1dtSHNiYU9XRjNHWnE1US1vekxoSXdyekpWZnI0OWhfX0hMR1VQSkt6clNXTFZyWGNES3B4ZURFU293YzBCMDlCY1JNYVBpeUJPTThaOFBLVDNrVXJ4clNOanNMOURmNDhtNkhWcTFQMm9ua0RhWW9VcG94Rms0ZjFvY3hnQVRfSdIB6gFBVV95cUxOeElKTnpwekFtZGtfTC1ZaVl4WE9PWnpJNDU4OVo4dm1Ma2ZoNlVOUXFXbUVyNU1SRXJQYkhKWGJUMEc0XzI0eFZ2YW5UQlZxUy1XMTNKU1prQXhHeENUUmJKTGU1Y3ZVaEphU3RtVzZabjNXTWZpYVlyY0RPQ0tvVk5feGoyenhLcURuSHRXMy11bWU0M1Q0S0N5T1liV05wY1gyMHVNbE1nUlpjcW9xSGt3eEt6MGhvOFdfdVpYelh6cXppWktITnRhVm9FemZWSHRvOHZQV3dfUG85N1Z3WUY3TmhVVFowdlE?oc=5",
+            "source": "Hindu BusinessLine"
+          },
+          {
+            "tier": "news",
+            "kind": "order win",
+            "detail": "Bharat Forge-led consortium wins project to develop India's indigenous fifth-generation fighter jet...",
+            "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNNml6Ym9vUzlLLTBmemRoT0ZQZlJFV1p2Z0luMWJtN3RrS3ZaWFhVUmFFSU1jQmRSbHNIdXEtSTdYTEpyZlNOQVVfWjZlQnlBMWgxdFo2V3Z1dkZKSlV3bVAxTGZyNDNIY3ZJRktnNjNWYzFjelFWYXdVSTdjcFRmTlIwbzliMUJUN0dEZU5NN1VydFZUMF9aZDBKX0k3d1JJY0Y3ZldhNWE1LXVXZTRENTA4SGlER2J0U3Y5UkRucDhVa05GZkdsc1c0TUE4YjJDaE1hYzdXYkdyMmc1RVVMcmVkUFlwWnRSb1lScVBLc0hBNmVuTXROMkNrVVJXVXJ0SlV6aGJYQk5Id9IBjwJBVV95cUxQYlRpb19Ndkd4ajJJYXdrbE43a0d6Z2MxSW5yN3F2VTk4VWpkMzQ4UnZDLWt5T1hGODgxV2NuaVM0SUZxdDRJbjQtNGhSaTBxRkZNMDdqeEx0NTJ1ZUtYQ3h4dE5mX0Z0NFdacEZIbktmQ3QtYTNWOVpGRFF5dFJleGY5al9uc3hUbkxpcE85WlZUdVFtNldDdV9LUFpVMElRdXlzLU9PWHdXUXByQzRmeTBGRHdwZ3NlRUJKeEdnampzQktldmtPZVcwZXd2UHZic3FFQllXc0VZT2R1ZkkwVUxOenh3cVlTcWp3SVJnejNTTjdpMWk5LTVLRkxNMDJKOGNjZjlVWXBGVXZSVkhv?oc=5",
+            "source": "Moneycontrol"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "FORCEMOT",
+      "series": "EQ",
+      "direction": "UP",
+      "pct_change": 6.47,
+      "close": 24190.0,
+      "prev_close": 22720.0,
+      "delivery_percent": 30.01,
+      "raw_pct_change": 6.47,
+      "corporate_action": null,
+      "why": {
+        "headline": "No disclosed reason",
+        "confidence": "none",
+        "evidence": []
+      }
+    },
+    {
+      "symbol": "SAFARI",
+      "series": "EQ",
+      "direction": "UP",
+      "pct_change": 6.31,
+      "close": 1591.5,
+      "prev_close": 1497.1,
+      "delivery_percent": 43.54,
+      "raw_pct_change": 6.31,
+      "corporate_action": null,
+      "why": {
+        "headline": "No disclosed reason",
+        "confidence": "none",
+        "evidence": []
+      }
+    },
+    {
+      "symbol": "WEBELSOLAR",
+      "series": "EQ",
+      "direction": "UP",
+      "pct_change": 5.92,
+      "close": 76.98,
+      "prev_close": 72.68,
+      "delivery_percent": 34.15,
+      "raw_pct_change": 5.92,
+      "corporate_action": null,
+      "why": {
+        "headline": "No disclosed reason",
+        "confidence": "none",
+        "evidence": []
+      }
+    },
+    {
+      "symbol": "AARTIDRUGS",
+      "series": "EQ",
+      "direction": "UP",
+      "pct_change": 5.83,
+      "close": 541.8,
+      "prev_close": 511.95,
+      "delivery_percent": 37.52,
+      "raw_pct_change": 5.83,
+      "corporate_action": null,
+      "why": {
+        "headline": "No disclosed reason",
+        "confidence": "none",
+        "evidence": []
+      }
+    },
+    {
+      "symbol": "PFOCUS",
+      "series": "EQ",
+      "direction": "UP",
+      "pct_change": 5.56,
+      "close": 245.81,
+      "prev_close": 232.87,
+      "delivery_percent": 8.51,
+      "raw_pct_change": 5.56,
+      "corporate_action": null,
+      "why": {
+        "headline": "No disclosed reason",
+        "confidence": "none",
+        "evidence": []
+      }
+    },
+    {
+      "symbol": "GABRIEL",
+      "series": "EQ",
+      "direction": "UP",
+      "pct_change": 5.16,
+      "close": 1518.0,
+      "prev_close": 1443.5,
+      "delivery_percent": 35.76,
+      "raw_pct_change": 5.16,
+      "corporate_action": null,
+      "why": {
+        "headline": "Results (Scanx)",
         "confidence": "low",
         "evidence": [
           {
             "tier": "news",
-            "kind": "capital action",
-            "detail": "Sagility seeks bank updates for \u20b90.15 interim dividend payout",
-            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQR1g5NXRDLTQ1MzJwYkI5eVdJUmhJT3QyUHZra010MGxINUZJUlBkM2dtUDhLU09rbWxycW9Ma3F0NWtzaElLSnBEeGJ6TWdIRXJhMlQ3NFBrcVpzRTFWRTdrVGM1SWtEZFdHUGo2Y1czTGVTYVVyY1RUTVoxUndBT0xneS10Tk01Z2gxWk8wZ0FWcFdTaWVhdVVlYnRCOGpZVGVHbVZxNV8wN2FadkRxYllsOA?oc=5",
+            "kind": "results",
+            "detail": "Gabriel India targets Rs 50,000 crore revenue by 2030",
+            "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNaVI4V1pEbEt0cWd4WjVOSW5SRE4wV1YwNGY1RUtHaE5lWmtOREZlMjNDeGJDU0padVI4dlA5eTlXMnNjSF9GbnhIMEdlem0tUm5CLTYzWnFZTnY3RmNyYmNBa1hDU0VJUUZ0U3VfZUF6ZmVJT3g1Y2haRzFCNXZvMExEMl9ScW9ISFZ1NkNEWldHbVdWaGtVcF9rZjNlUE9CLUdmMVpFNkMwVVBYRmtIWTQ0d3NGUGc0bVpWZm9iWTk5QzFJMFpyVHRjdFY?oc=5",
             "source": "Scanx"
           }
         ]
       }
     },
     {
-      "symbol": "POLYMED",
+      "symbol": "AETHER",
       "series": "EQ",
       "direction": "UP",
-      "pct_change": 4.38,
-      "close": 1640.2,
-      "prev_close": 1571.4,
-      "delivery_percent": 27.79,
-      "raw_pct_change": 4.38,
+      "pct_change": 5.1,
+      "close": 1974.7,
+      "prev_close": 1878.9,
+      "delivery_percent": 36.31,
+      "raw_pct_change": 5.1,
       "corporate_action": null,
       "why": {
-        "headline": "Results (NDTV Profit)",
-        "confidence": "medium",
+        "headline": "No disclosed reason",
+        "confidence": "none",
+        "evidence": []
+      }
+    },
+    {
+      "symbol": "AFCONS",
+      "series": "EQ",
+      "direction": "UP",
+      "pct_change": 5.0,
+      "close": 228.71,
+      "prev_close": 217.81,
+      "delivery_percent": 7.51,
+      "raw_pct_change": 5.0,
+      "corporate_action": null,
+      "why": {
+        "headline": "No disclosed reason",
+        "confidence": "none",
+        "evidence": []
+      }
+    },
+    {
+      "symbol": "ATHERENERG",
+      "series": "EQ",
+      "direction": "UP",
+      "pct_change": 4.97,
+      "close": 2032.9,
+      "prev_close": 1936.7,
+      "delivery_percent": 26.34,
+      "raw_pct_change": 4.97,
+      "corporate_action": null,
+      "why": {
+        "headline": "No disclosed reason",
+        "confidence": "none",
+        "evidence": []
+      }
+    },
+    {
+      "symbol": "SIGNATURE",
+      "series": "EQ",
+      "direction": "UP",
+      "pct_change": 4.96,
+      "close": 902.45,
+      "prev_close": 859.8,
+      "delivery_percent": 16.94,
+      "raw_pct_change": 4.96,
+      "corporate_action": null,
+      "why": {
+        "headline": "No disclosed reason",
+        "confidence": "none",
+        "evidence": []
+      }
+    },
+    {
+      "symbol": "SUBROS",
+      "series": "EQ",
+      "direction": "UP",
+      "pct_change": 4.83,
+      "close": 661.95,
+      "prev_close": 631.45,
+      "delivery_percent": 18.78,
+      "raw_pct_change": 4.83,
+      "corporate_action": null,
+      "why": {
+        "headline": "No disclosed reason",
+        "confidence": "none",
+        "evidence": []
+      }
+    },
+    {
+      "symbol": "KEI",
+      "series": "EQ",
+      "direction": "UP",
+      "pct_change": 4.8,
+      "close": 3895.0,
+      "prev_close": 3716.6,
+      "delivery_percent": 33.32,
+      "raw_pct_change": 4.8,
+      "corporate_action": null,
+      "why": {
+        "headline": "No disclosed reason",
+        "confidence": "none",
+        "evidence": []
+      }
+    },
+    {
+      "symbol": "POLYCAB",
+      "series": "EQ",
+      "direction": "UP",
+      "pct_change": 4.64,
+      "close": 7648.0,
+      "prev_close": 7309.0,
+      "delivery_percent": 48.52,
+      "raw_pct_change": 4.64,
+      "corporate_action": null,
+      "why": {
+        "headline": "Investor Meeting disclosed to the exchange",
+        "confidence": "high",
         "evidence": [
           {
-            "tier": "news",
-            "kind": "results",
-            "detail": "Video | Poly Medicure Targets 2x Revenue By FY30; New Therapies To Contribute Over 50%: CEO",
-            "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNUE1sejl3T0lkWU02NVFHeHdYNy15NmZzZjluRUFBUWttOHYzWEtxZUc1UXJ5X0lEc2RLaW5ObEZvOVhJVUllVFBla1hSeXJsTEdQdVYtUVVYTl9qZFlGbTF5cUZwRTV6VXFpZEVXenZUVFB1eDFOSFRYMjF1YnJ3cXhiaklwWUJEZGZ6Q190SktjSC1YNm9lVjFGNHJ1YnkyWmZIU1NabHFTaGNNdG1zeVg3NnJsSEN2QkJpSGFzMGJOMmtqM3RGbzhfWEZBY1A0cW9UeU1kWEJhaDdaNWNiejB2cDJBdw?oc=5",
-            "source": "NDTV Profit"
+            "tier": "filing",
+            "kind": "investor meeting",
+            "detail": "Polycab India Limited has informed the Exchange about Analyst(s)/Investor(s) meet.",
+            "url": "https://nsearchives.nseindia.in/corporate/POLYCAB_07122026165211_Intimationtostockexchange.pdf",
+            "source": "07 Dec 16:52"
           }
         ]
       }
     },
     {
-      "symbol": "INFY",
+      "symbol": "THOMASCOOK",
       "series": "EQ",
       "direction": "UP",
-      "pct_change": 4.32,
-      "close": 1221.9,
-      "prev_close": 1171.3,
-      "delivery_percent": 48.08,
-      "raw_pct_change": 4.32,
+      "pct_change": 4.61,
+      "close": 138.28,
+      "prev_close": 132.19,
+      "delivery_percent": 28.88,
+      "raw_pct_change": 4.61,
       "corporate_action": null,
       "why": {
         "headline": "No disclosed reason",
@@ -939,14 +499,59 @@
       }
     },
     {
-      "symbol": "SYNGENE",
+      "symbol": "GODREJPROP",
       "series": "EQ",
       "direction": "UP",
-      "pct_change": 4.31,
-      "close": 467.0,
-      "prev_close": 447.7,
-      "delivery_percent": 53.78,
-      "raw_pct_change": 4.31,
+      "pct_change": 4.58,
+      "close": 1873.1,
+      "prev_close": 1791.0,
+      "delivery_percent": 23.81,
+      "raw_pct_change": 4.58,
+      "corporate_action": null,
+      "why": {
+        "headline": "Operations, reported by Hindu BusinessLine",
+        "confidence": "high",
+        "evidence": [
+          {
+            "tier": "filing",
+            "kind": "other disclosure",
+            "detail": "Godrej Properties Limited has informed the Exchange regarding a press release dated December 08, 2026, titled \"Press Release\".",
+            "url": "https://nsearchives.nseindia.in/corporate/GODREJPROP_08122026055433_SEIntimation081226.pdf",
+            "source": "08 Dec 05:54"
+          },
+          {
+            "tier": "news",
+            "kind": "operations",
+            "detail": "Godrej Properties sells homes worth \u20b92,300 crore on launch day of Bandra Bay project in Mumbai",
+            "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOZHlMRUZsRVpFeTkwM1BzUzcwcGllU1JKWjBOdlVfZHNZRWF1aGNhRjhMUDNrX0R1RjhIMjRYTWZQZ2NkRmVuZFg3dHNsTDVTVzJmWVJNTWg2cWluUGNYb3FXczBuN2NETG02RHlzRzltam01MWQxZWNqV1J0aGJTZ3NaUldaYnZVbjBXYkl6Zmo1YzUtZXlJeWRQb1pmcHZCYURucXNmNUUwZlRleVItRVhPSHdocGhIYkRFVGJIbG4tQzRZSlUwRDM5X3NyeUZFZWJ6cGE0N2V1ajNHVTI5a21DWllERHloZmNXQ1FFeU1ma3VQSkJpWGpn0gGAAkFVX3lxTE1MWkJDYjM5UHNORUZEM0I0dFFtMldqRktHOVBxM0ZyQWdEWC1HcDNQRHVwT01YenliYTg1S25xVWthYUVMSlhxUlRTT1RMUGxFZlRYYmExYi1xSTBzdjQyOGc2aV81X3dKNUN6X3FtZFpZTl9kbnVUVl9nRUNLV1hrTm9VSDdydmRMQVJqbWVpcUN4X0NSTXFYMm1lQm0zeGlUNlRTTktSMjVqM21PVlpHaGJMNVktbVNMNmR1T181OGV4bFp6aWUxWUNUY0lvRHQtNmM0YndmNEZUN1NURVh6WDMyelFiMF9vaUp6SWZlWEM3SUNIbmhabjV3dXkyRGs?oc=5",
+            "source": "Hindu BusinessLine"
+          },
+          {
+            "tier": "news",
+            "kind": "operations",
+            "detail": "Godrej Properties sells homes worth record-breaking \u20b92,300 crore on launch day of Bandra project",
+            "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQVlBHSGhsTFhubUN6T1lkVWpVeDNBbU05TXE1NllyYVZreWVyWWJWN1pncFNFclhKU3h6VE1KTW42WlZKUzRRVnVzQV9BOWM5aG9PQWZDcWZIQjlwTHJJdnEzVEZpVnZWbkQ2bGtKejlVQjNRLWlTTEtTcGdBSWkxWUFDdHlYeUUwQ2VIOUd2QUlmdUNUWXF6SE9tdEVrazkxZGQ4R080T0pKRUpBdkVvTlJyd2szbkJmZTBOZTZHRU82R3JwdjMyZk5YOGZCMkVfQjNTWks4akxCbXJSZzJiM2UwWl9kMERYdWVTT9IB8gFBVV95cUxQMjFKaEFpaEVOdVloSGdLVjQ1WkpHRUhlQVhEWnJ3VUM4TUFkU2ZvbHhaMXlPUUdTSWs3UWZIV0dEcFNQU25wblhRXzl3RnVpNEdqRXA4VC1hOWdhalNJNUF5TkxEc0FlVjl4cUN3LTFtdmh4emtFa3pBb0lwbkNXVUluS3EwR2JqR2FyMjNPUldldS1FeTVFMGQ4RW9SY2xVYmhzUjZYbjhoQUIyUEpVUHFXYmxJYUtHaEJmdzNWRllMTHpvTnk3eXh3VllRdE9kZjBpeUdSNzBsSS1HZXRwUmUwRldMNFlrcGNfbUM1b2xpQQ?oc=5",
+            "source": "CNBC TV18"
+          },
+          {
+            "tier": "news",
+            "kind": "explainer",
+            "detail": "Nifty Realty index up 2%; Godrej Properties, Brigade Enterprises rally up to 5% - what's driving the...",
+            "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQVW1VT2ZhMHlRMXFweUdYNnp4R2xGdHdJVEhOR2RZS2xlVWtBRUVDMno3ZGJnRTZrcjRNTER3Q1h6NG1idnVzRl9wc1kzaDYwU1VQZF8tamhFZXdyQU1ZNTlCTU9LcUUxT3VPWEp6MS1JOC14YU9VUkZIWGpzLVJETXZFZ2VEODZSTzM0a1BheTl0WmgzUjA4ay1NUnlQLVFBclYtRWtfUGlkdThwN2xycjlNYVpXS3RzSzJyb0hvVTRST1BFUUlMMjFSRzFiNFR4QV8tUS05UzlVTUFtZ2M0X21CNTJJMFhWUEktMDlSM1ZVMVpPM1ZmMtIB_gFBVV95cUxQU25yb0NnOXowdnkzMEpBRzZwVm42Tnpzb3kxMThFRFAtV1U1Wkk3dm9xUVdwdGNGN1I1cmY0bHlNLXVjRnJYSDhuWmFTVUl3VVk4OWF6NWV6TjczaVhvdU9Jd2Rjbjh5dTZlZmJBYTY1Mmh0U1pyTTR1U2ZkeHdnTEFkazBzLVBCaHpwR1NVb2FvbnJjeFFWUUtKSUFGUVljT0lreVlJSkZXWWtsVGFrODk0S3R1dEs0QjVfLUo2cWowQkNYMGRzUG5DMUEyVUVLRWtseEZIXzE4emM5TFFYM01vbXlDbWJzOThUM2RmNU53NFd3ZUZuT0ZoUmkwdw?oc=5",
+            "source": "Moneycontrol"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "ASAHIINDIA",
+      "series": "EQ",
+      "direction": "UP",
+      "pct_change": 4.58,
+      "close": 1239.7,
+      "prev_close": 1185.4,
+      "delivery_percent": 46.63,
+      "raw_pct_change": 4.58,
       "corporate_action": null,
       "why": {
         "headline": "No disclosed reason",
@@ -955,29 +560,69 @@
       }
     },
     {
-      "symbol": "BOSCHLTD",
+      "symbol": "GOKEX",
+      "series": "EQ",
+      "direction": "UP",
+      "pct_change": 4.4,
+      "close": 813.6,
+      "prev_close": 779.3,
+      "delivery_percent": 45.75,
+      "raw_pct_change": 4.4,
+      "corporate_action": null,
+      "why": {
+        "headline": "No disclosed reason",
+        "confidence": "none",
+        "evidence": []
+      }
+    },
+    {
+      "symbol": "SUDEEPPHRM",
+      "series": "EQ",
+      "direction": "UP",
+      "pct_change": 4.36,
+      "close": 1513.4,
+      "prev_close": 1450.2,
+      "delivery_percent": 45.91,
+      "raw_pct_change": 4.36,
+      "corporate_action": null,
+      "why": {
+        "headline": "No disclosed reason",
+        "confidence": "none",
+        "evidence": []
+      }
+    },
+    {
+      "symbol": "WAAREEENER",
       "series": "EQ",
       "direction": "UP",
       "pct_change": 4.27,
-      "close": 56300.0,
-      "prev_close": 53995.0,
-      "delivery_percent": 31.22,
+      "close": 2444.0,
+      "prev_close": 2344.0,
+      "delivery_percent": 38.26,
       "raw_pct_change": 4.27,
       "corporate_action": null,
       "why": {
-        "headline": "No disclosed reason",
-        "confidence": "none",
-        "evidence": []
+        "headline": "Operations (Moneycontrol)",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "tier": "news",
+            "kind": "operations",
+            "detail": "Waaree Energies: Can retail expansion, US manufacturing reignite growth?",
+            "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPOVkwVWpyRTVERlFkdmtUdmE2c3FucVFrSW9hNkJ4QlJMVTh1UXJRSGtPcUd1UWluS0FNQThSajVWYUVvbEZPRmg3VzBqODJucWxKUWdwLXUxSWMwV0RwakNZanY5R3hQZmx2cUtubW9VaHBaYUY5UTJqSk1vdEFwRWdRVU5CTmxVUDhvTE1EM090WEtCWHJhQldJSGU3VmpRNzJuTWRnemJNMjBDeXFaZTBpamRISnB4QzF1LVhGendzWFRVbHl6clRnQUVsOGRwSUh1UHB0clRtWE1nb04zWGZB0gHnAUFVX3lxTE9YSG1CdW9GYS1tNUtfd3VXUWtGTWlIQ0ZDcHBxN2YwSm5oYUx4X2ZRU0Y4MFUzQm5DTG1vbGdOeGhORUhIc011ek9YbmJZLVA0UEctdXdacmZOV0Fydy1wN1F4ZThzUVlac0xUYUp5bmpnb09jYUpSSnZMWHhJR2JwX0ZZd2V4ci1zZkNBeWpCaER0OXFFbVM1OWczQnlXSy1Yc28yY292MkJtRlE4S1k4d0VhSHhqbGdmQzVSWkJLc25WMnA4LURlWFdIbkhqMVk4NWtsV0xMc0dPR083UlI5a2xWTU5uYw?oc=5",
+            "source": "Moneycontrol"
+          }
+        ]
       }
     },
     {
-      "symbol": "PRIVISCL",
+      "symbol": "STARHEALTH",
       "series": "EQ",
       "direction": "UP",
       "pct_change": 4.23,
-      "close": 3894.5,
-      "prev_close": 3736.6,
-      "delivery_percent": 63.66,
+      "close": 630.3,
+      "prev_close": 604.7,
+      "delivery_percent": 49.54,
       "raw_pct_change": 4.23,
       "corporate_action": null,
       "why": {
@@ -987,35 +632,112 @@
       }
     },
     {
-      "symbol": "FLUOROCHEM",
+      "symbol": "BRIGADE",
       "series": "EQ",
       "direction": "UP",
-      "pct_change": 4.19,
-      "close": 5397.4,
-      "prev_close": 5180.3,
-      "delivery_percent": 36.82,
-      "raw_pct_change": 4.19,
+      "pct_change": 4.17,
+      "close": 630.6,
+      "prev_close": 605.35,
+      "delivery_percent": 34.97,
+      "raw_pct_change": 4.17,
       "corporate_action": null,
       "why": {
-        "headline": "No disclosed reason",
-        "confidence": "none",
-        "evidence": []
+        "headline": "Explainer (Moneycontrol)",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "tier": "news",
+            "kind": "explainer",
+            "detail": "Nifty Realty index up 2%; Godrej Properties, Brigade Enterprises rally up to 5% - what's driving the...",
+            "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQVW1VT2ZhMHlRMXFweUdYNnp4R2xGdHdJVEhOR2RZS2xlVWtBRUVDMno3ZGJnRTZrcjRNTER3Q1h6NG1idnVzRl9wc1kzaDYwU1VQZF8tamhFZXdyQU1ZNTlCTU9LcUUxT3VPWEp6MS1JOC14YU9VUkZIWGpzLVJETXZFZ2VEODZSTzM0a1BheTl0WmgzUjA4ay1NUnlQLVFBclYtRWtfUGlkdThwN2xycjlNYVpXS3RzSzJyb0hvVTRST1BFUUlMMjFSRzFiNFR4QV8tUS05UzlVTUFtZ2M0X21CNTJJMFhWUEktMDlSM1ZVMVpPM1ZmMtIB_gFBVV95cUxQU25yb0NnOXowdnkzMEpBRzZwVm42Tnpzb3kxMThFRFAtV1U1Wkk3dm9xUVdwdGNGN1I1cmY0bHlNLXVjRnJYSDhuWmFTVUl3VVk4OWF6NWV6TjczaVhvdU9Jd2Rjbjh5dTZlZmJBYTY1Mmh0U1pyTTR1U2ZkeHdnTEFkazBzLVBCaHpwR1NVb2FvbnJjeFFWUUtKSUFGUVljT0lreVlJSkZXWWtsVGFrODk0S3R1dEs0QjVfLUo2cWowQkNYMGRzUG5DMUEyVUVLRWtseEZIXzE4emM5TFFYM01vbXlDbWJzOThUM2RmNU53NFd3ZUZuT0ZoUmkwdw?oc=5",
+            "source": "Moneycontrol"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "PURVA",
+      "series": "EQ",
+      "direction": "UP",
+      "pct_change": 4.09,
+      "close": 207.18,
+      "prev_close": 199.03,
+      "delivery_percent": 15.41,
+      "raw_pct_change": 4.09,
+      "corporate_action": null,
+      "why": {
+        "headline": "Operations, reported by Business Upturn",
+        "confidence": "high",
+        "evidence": [
+          {
+            "tier": "filing",
+            "kind": "other disclosure",
+            "detail": "Puravankara Limited has informed the Exchange regarding a press release dated December 08, 2026, titled \"Puravankara launches Purva Parkhill, a resort-themed ultra-luxury residential project in Pali Hill, Mumbai, with a GDV of Rs. 2,700 crore\".",
+            "url": "https://nsearchives.nseindia.in/corporate/PURVA_08122026145434_SEintimation_SD.pdf",
+            "source": "08 Dec 14:56"
+          },
+          {
+            "tier": "news",
+            "kind": "operations",
+            "detail": "Puravankara launches luxury project Purva Parkhill in Mumbai with GDV of \u20b92,700 crore",
+            "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOLURNSmNGQ2o0dDRRcFo3dVdPNWRUY3VOX0ZSaEU5MGVVVEJ4cWdLQjRyX1p0VUVVR3diU2pza1VmVnlVUWthLVdrQnJ0aVVqYm40X3NURUNWZGVsVGFGTlRwY2dOVGlnSDBfZldzRGpSU25ibXNfUUsxNWdxNDQxRWJaS1h0andsRXpWSXg2UDRXTEZLMUR5bW5jeXFzeDJERDRWTjhQaklUeU42a0dqSDVpVE9KWlk1WTVxMlhETG5NY0RvM2c?oc=5",
+            "source": "Business Upturn"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "CORONA",
+      "series": "EQ",
+      "direction": "DOWN",
+      "pct_change": -4.02,
+      "close": 2471.8,
+      "prev_close": 2575.4,
+      "delivery_percent": 42.13,
+      "raw_pct_change": -4.02,
+      "corporate_action": null,
+      "why": {
+        "headline": "M&A Or Stake (Moneycontrol)",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "tier": "news",
+            "kind": "M&A or stake",
+            "detail": "ChrysCapital sells Rs 256 crore worth of Corona Remedies shares; HDFC MF raises stake",
+            "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQNVdYRmZjQVBkM1NVNklMWW9QYmljRGhYT3RmOXNzY0lDSEVfdWk5T3RVOWNwLVBTbGE4ekFRdV92cnREbGVWWWQzUm9ZbDVhMHVqMGp4SF93dHQ2OXpuMkt2MUR3TjBMOGxPcjZibmRMRTBWVGN6QXNQbG5XWFRYMkxFMTkzMFZXY2FsOU1Sa3dQWnBFcHBLa2dXUHlwanNUbXpMSXZtUXFmQ3c5cDVoOHk3X29ZemJ2dXgxalNHVFE3eHF3eGl4ZUplbUd3OUl1U1BwTnlHSFNzU3NURU1POE9uQQ?oc=5",
+            "source": "Moneycontrol"
+          },
+          {
+            "tier": "news",
+            "kind": "fundraise or deal",
+            "detail": "Corona Remedies shares rally 9%, extend gains for 4th day amid Rs 413 crore block deal",
+            "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNTldUUE5Kel9IajVNZ3FqWmZlLVY2VzJLU3VMRG4zU0R2ekVyaDQ3UG44a0d3SVdCOXdSOVJvVEpPaVhmWFVOY3o1Y3poejJXMlMyX0xZajByeXV1MlIwMXp5TWVIamVaSDBQdmZlMHlkUmZCMDhqbEdUR3A5YXZlRmpia0FkOHFfenUtSUxzV3hQQUZwUlZVckh5eDBaNnFqa2o5Z0FpcVBEUENKVmVpdjlISENXaFg4UEltMlNqYWNZcmhESktUZmF6aEZxNl9QRTJUUzM0aTRHNy1ZUnFDVHRHMA?oc=5",
+            "source": "Moneycontrol"
+          }
+        ]
       }
     },
     {
       "symbol": "WOCKPHARMA",
       "series": "EQ",
-      "direction": "UP",
-      "pct_change": 4.11,
-      "close": 2502.1,
-      "prev_close": 2403.3,
-      "delivery_percent": 16.82,
-      "raw_pct_change": 4.11,
+      "direction": "DOWN",
+      "pct_change": -4.15,
+      "close": 2398.2,
+      "prev_close": 2502.1,
+      "delivery_percent": 33.77,
+      "raw_pct_change": -4.15,
       "corporate_action": null,
       "why": {
-        "headline": "Operations (Moneycontrol)",
-        "confidence": "medium",
+        "headline": "Regulatory Or Legal, reported by Moneycontrol",
+        "confidence": "high",
         "evidence": [
+          {
+            "tier": "filing",
+            "kind": "regulatory or legal",
+            "detail": "Pursuant to the applicable provisions of SEBI(Listing Obligations and Disclosure Requirements) Regulations, 2015, we wish to inform you that the Company has identified a cybersecurity incident involving a ransomware attack. upon detection, the Company initiated its established cybersecurity incident",
+            "url": "https://nsearchives.nseindia.in/corporate/WOCKPHARMA_07122026180429_Covering_Letter_regulation_30.pdf",
+            "source": "07 Dec 18:15"
+          },
           {
             "tier": "news",
             "kind": "operations",
@@ -1033,202 +755,98 @@
           {
             "tier": "news",
             "kind": "operations",
-            "detail": "Wockhardt targets up to $2 billion in peak sales from antibiotic Zaynich as India launch begins",
-            "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQMHlXcld2Tl9veDNkbFJKOURQOXpJelZCc1dmUm9pcmszd25IR2hOcEJlWVJ6ZGJrZ0toampoYVNjRzhiQ0lTUml6Wk1CV3NjeTVBOERDVUFkYlRGU0tJQk5EQWhnazdrcHlBNUR6eFJ4alNmMlBiYmZ5blNRSGFxLTRsXy1IQ01KRkMxMXRxbk9zSWRyRmZEcGdJNVRYZ05uRDNDc2E0NWlLLXQ0Rnp6QUp3MHFYNW1IazMxblZXcmVJOXpxVDNoME1QNDI5MldWNFI0MWNvSFZQZ1VoZUhrc25aMW9wVldGNTV3a24xbWgyUdIB8gFBVV95cUxQMHlXcld2Tl9veDNkbFJKOURQOXpJelZCc1dmUm9pcmszd25IR2hOcEJlWVJ6ZGJrZ0toampoYVNjRzhiQ0lTUml6Wk1CV3NjeTVBOERDVUFkYlRGU0tJQk5EQWhnazdrcHlBNUR6eFJ4alNmMlBiYmZ5blNRSGFxLTRsXy1IQ01KRkMxMXRxbk9zSWRyRmZEcGdJNVRYZ05uRDNDc2E0NWlLLXQ0Rnp6QUp3MHFYNW1IazMxblZXcmVJOXpxVDNoME1QNDI5MldWNFI0MWNvSFZQZ1VoZUhrc25aMW9wVldGNTV3a24xbWgyUQ?oc=5",
-            "source": "CNBC TV18"
+            "detail": "Wockhardt to launch superbug-fighting antibiotic Zaynich in India this week",
+            "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPb0M4TENEWkJIQ1NUSzVuSGNHZjRhSW5YaFM5ZDBDX0ZHSzk2bjBuWWRzamthcUdNdEp5OHRQQ1hGNnNaMHpBZ0psUFltNl9uYVNReW5QellqSm1pYjV2UjU4d0MzbE9nSm84TlJldmFpSVlhcTZNU05wVl8ybkVNdHVyT1BIc253ajRLRXVRSS00R0xVNmlha3U5TGtHWUlkQkhyVUlRQldYd1BmMVZLaFRlQUlGTkhNZjJPenNIdm90eTd3ZS05Tzk2NXBVNGpMNXfSAdIBQVVfeXFMT29DOExDRFpCSENTVEs1bkhjR2Y0YUluWGhTOWQwQ19GR0s5Nm4wbllkc2prYXFHTXRKeTh0UENYRjZzWjB6QWdKbFBZbTZfbmFTUXluUHpZakptaWI1dlI1OHdDM2xPZ0pvOE5SZXZhaUlZYXE2TVNOcFZfMm5FTXR1ck9QSHNud2o0S0V1UUktNEdMVTZpYWt1OUxrR1lJZEJIclVJUUJXWHdQZjFWS2hUZUFJRk5ITWYyT3pzSHZvdHk3d2UtOU85NjVwVTRqTDV3?oc=5",
+            "source": "Moneycontrol"
           }
         ]
       }
     },
     {
-      "symbol": "DOMS",
+      "symbol": "HGINFRA",
       "series": "EQ",
-      "direction": "UP",
-      "pct_change": 4.05,
-      "close": 2349.5,
-      "prev_close": 2258.1,
-      "delivery_percent": 43.65,
-      "raw_pct_change": 4.05,
+      "direction": "DOWN",
+      "pct_change": -4.21,
+      "close": 380.85,
+      "prev_close": 397.6,
+      "delivery_percent": 28.72,
+      "raw_pct_change": -4.21,
       "corporate_action": null,
       "why": {
-        "headline": "No disclosed reason",
-        "confidence": "none",
-        "evidence": []
-      }
-    },
-    {
-      "symbol": "DCBBANK",
-      "series": "EQ",
-      "direction": "UP",
-      "pct_change": 4.02,
-      "close": 219.11,
-      "prev_close": 210.65,
-      "delivery_percent": 41.13,
-      "raw_pct_change": 4.02,
-      "corporate_action": null,
-      "why": {
-        "headline": "Investor Meeting, reported by Mint",
-        "confidence": "high",
+        "headline": "Broker Action (Moneycontrol)",
+        "confidence": "medium",
         "evidence": [
           {
-            "tier": "filing",
-            "kind": "investor meeting",
-            "detail": "DCB Bank Limited has informed the Exchange regarding allotment of 14000 securities pursuant to ESOP/ESPS at its meeting held on December 07, 2026",
-            "url": "https://nsearchives.nseindia.in/corporate/ujwal727_07122026111952_BSENSELetterAllotmentOfSharesESOP07122026.pdf",
-            "source": "07 Dec 11:21"
+            "tier": "news",
+            "kind": "broker action",
+            "detail": "Momentum Stocks: Sula Vineyards, HG Infra Engineering, Shree Rama Newsprint gain up to 7% on strong buying...",
+            "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOdks5VkRlVzE3aktpckNTYjcxTXlzUWdRZ1BXLUFJNEtEc1BYRlNIUkkwT19TRmFFcDRSY1BuMnlXTjBhdElKYVpYZ0pxTmFZbTM5TTd6dXJpQlh2VUY5VVBOTHZfYmFQc254bnQ0RlZFWHI3YlFZclBPdFZNcFVKZHpfZmYybUlnMzFwbjE1bG5fSHZPUjQ1N3ZlaXJ2bGhtaHl0eEs1bFBMeEVTc0VxUlF2QnloSGxmaDZvTlBoMG1FSklNdDNRS3IzdkFXYW9XckVzNWgyQVl0Sll5VFl6U2s2T0YwRXl1aVcxcEVfN1N1UThuUExMbEl6OEstLXc3enYxbnNB0gGLAkFVX3lxTFBLeGpWamlHVjVFcGpZOG03U0dnd3B1NVl4YWlvc0tCUW01eXl3VEVzN21XZlNqUnNuY2JGUUFpUmd1dXJXYks3MF9pbzM4UWd6Q3BzNUNqaV9KN3RfdUpGWEJXbXhOUF9GQ2FxR2hVal9sQmNYTTktXzRBWXNnNGlxbUZnVU5nUnhFQ000UVhxV3Y4RHRBMmRYaVhsOW5PQWt1ZWZQUlBXXzhfMzY4T0x6NV9VUU1KS19uMk5HZGtpLW9NcnJ2NUdxUHNVckFPOEFnSngwc3JxamoxQmpaU0hFNG1HeHNlUjNyM3d2ZUhBdnFlbG5xeHk2YlhDXzBtR0JOYkczM3JmaW1ldw?oc=5",
+            "source": "Moneycontrol"
           },
           {
             "tier": "news",
-            "kind": "pledge or encumbrance",
-            "detail": "Gold loan stress surfaces: Why Fedfina, Bajaj Finance and DCB Bank are auctioning pledged jewellery",
-            "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOVUZfYWtucnIyZ3gzZVo5SnR3cHhORzdlUC1hWTFQUXdJR3NzQ2Ywd2REQmJYYkhKS284TEFqY1BwM2pLUGJuZ1RkdlpHNnFUdFVGMko2cjVWazhQaDFJS2VveXBVY2Q1clBCMVZLbjlXa2ZrYnkwVVJaaTZSY3ZMUG1ucmZPWlBzZEtCbU1hb0ZLZkNaSXA3YTBDR0xHcHlRRHFQWjRka3g3YTVNb011TVJwNVJfdXZ4YWdHX1dqWU1rNVF3TFpxWTFhY3NndTFCUFA3ZHFPQUVfNnRCZmMydC0yTFFkNlAzVGtnX19VczhTQmRxc2w0Y9IB_gFBVV95cUxQSHY2a01wRHNUVmE0dHZmNDVQUHZET1JiZDduZ3VDcGdNNG50WFBHUFd0MnVzQ1JFSmdySWlGUFNhLThTSi12bmQ1TzZTNlpxRVhTNjFKTU5uV3Z1LW5pelBXY3oyU1RSeW5XdWpTaWdrTnFqWHZZNG5yV2JLb1hGaEIwdVFiVjl4TnNMd2RMbEdyZm5zWERJaWk1Zkp2QnlPUm8tNWlwTUpVeWRINk1LaU5vSGFfTHo5ZmtlQnRiUXV3ZlBWaXprYTdxV1dmN2VMQmJ1b2tHU3VsR0xQcmMwLVZyOTY4bjU0N3plYTIxb1M2djNJOHBveDJlQkJ3dw?oc=5",
-            "source": "Mint"
+            "kind": "order win",
+            "detail": "H.G. Infra shares jump over 12% on REC transmission project win",
+            "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQXRsTF9SLTQ5NEduOUo5aEdEbzlBQy10ZzdNRnk1NVFfNDNWWGRmSHlwUG1NUDB4MWNuNHdXYWZWM21FdGgyVUFYbkxhd1ZyNmhjN1VlWUtrM3dZY0lSNl9PazNhS241VmJ1QkpCTHhUVTZMWmk2WDhESVAwZnhMRUgyQTk3YWxWcWFyTU5TLVV0ejdiOVZvX3phcERfM0ppMlZUNG12SGtxS2V2Sy1FTHc5dnhDZE5CTjZtWjlCeElaNV9Ic1A00gHMAUFVX3lxTE1HOTBRM1JkSTd0WlRYNVhMc1JjanpLRGZVT0l2OGdGSE9NWjlOT09YRmdjZ28xNXVvUV9TV3JudmJWRWxjNGpKZ0VJOWttcXlZcC1aLUJEZ29aU2NtSUZpYTh5bDBaV0dKZmJsdEZVM2RTVXpCRTY0X3JhNExSWm0yTXVsdmlPenJOaWRwYWJDTmx5Z0dYTEhmU3U0OWJDbE4tNzlrQkZPQzhTOUxtUk8wS1lwY2dDMHZSSFk0cEc2aV9PT245MXFoMnBVTw?oc=5",
+            "source": "Business Standard"
+          },
+          {
+            "tier": "news",
+            "kind": "order win",
+            "detail": "HG Infra shares rally over 12% after emerging as L1 bidder for Madhya Pradesh power transmission project",
+            "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPOXNndUVodzlWV25sZVBScHVkbFlDeWxCUVVWYTFmU2lHVjlueHN5Qklza2tZMC1nY25vNWc4c19MOFh6LVlKWWd0a3ZxQ1pOWGJVMFI0YUlhd3VzMlRjdkJURWdidlJjZmNERGRjSG1BakYxZGh4dmd2VUd4WG42cWplXzd3Q3NKaTdMMTFSU1M3RTFrTFdYaTl3blkyam5zNmlFTGFmT0VFSF9qdExrd2I0YVdyZVdjZUxQSXRaY3J2eEk4UTBnT1FiMTFFRGJNWFVmWmtlNW9fRTlVc1ZXcFRFSkxSQlE?oc=5",
+            "source": "Business Upturn"
           }
         ]
       }
     },
     {
-      "symbol": "VIPIND",
+      "symbol": "ADANIPOWER",
       "series": "EQ",
       "direction": "DOWN",
-      "pct_change": -4.03,
-      "close": 232.64,
-      "prev_close": 242.41,
-      "delivery_percent": 64.51,
-      "raw_pct_change": -4.03,
+      "pct_change": -5.47,
+      "close": 186.94,
+      "prev_close": 197.76,
+      "delivery_percent": 69.76,
+      "raw_pct_change": -5.47,
       "corporate_action": null,
       "why": {
-        "headline": "No disclosed reason",
-        "confidence": "none",
-        "evidence": []
-      }
-    },
-    {
-      "symbol": "URBANCO",
-      "series": "EQ",
-      "direction": "DOWN",
-      "pct_change": -4.14,
-      "close": 189.25,
-      "prev_close": 197.42,
-      "delivery_percent": 34.83,
-      "raw_pct_change": -4.14,
-      "corporate_action": null,
-      "why": {
-        "headline": "No disclosed reason",
-        "confidence": "none",
-        "evidence": []
-      }
-    },
-    {
-      "symbol": "TRITURBINE",
-      "series": "EQ",
-      "direction": "DOWN",
-      "pct_change": -4.17,
-      "close": 459.6,
-      "prev_close": 479.6,
-      "delivery_percent": 48.84,
-      "raw_pct_change": -4.17,
-      "corporate_action": null,
-      "why": {
-        "headline": "No disclosed reason",
-        "confidence": "none",
-        "evidence": []
-      }
-    },
-    {
-      "symbol": "YATHARTH",
-      "series": "EQ",
-      "direction": "DOWN",
-      "pct_change": -4.18,
-      "close": 1097.5,
-      "prev_close": 1145.4,
-      "delivery_percent": 36.14,
-      "raw_pct_change": -4.18,
-      "corporate_action": null,
-      "why": {
-        "headline": "Investor Meeting disclosed to the exchange",
-        "confidence": "high",
+        "headline": "Fundraise Or Deal (Business Standard)",
+        "confidence": "medium",
         "evidence": [
           {
-            "tier": "filing",
-            "kind": "investor meeting",
-            "detail": "We hereby submit intimation regarding Schedule of Analyst/Investor Meet.",
-            "url": "https://nsearchives.nseindia.in/corporate/YATHARTH_05122026130138_Intimation.pdf",
-            "source": "05 Dec 13:01"
-          }
-        ]
-      }
-    },
-    {
-      "symbol": "SAREGAMA",
-      "series": "EQ",
-      "direction": "DOWN",
-      "pct_change": -4.27,
-      "close": 589.35,
-      "prev_close": 615.65,
-      "delivery_percent": 57.33,
-      "raw_pct_change": -4.27,
-      "corporate_action": null,
-      "why": {
-        "headline": "No disclosed reason",
-        "confidence": "none",
-        "evidence": []
-      }
-    },
-    {
-      "symbol": "FIRSTCRY",
-      "series": "EQ",
-      "direction": "DOWN",
-      "pct_change": -4.8,
-      "close": 164.35,
-      "prev_close": 172.64,
-      "delivery_percent": 28.59,
-      "raw_pct_change": -4.8,
-      "corporate_action": null,
-      "why": {
-        "headline": "Fundraise Or Deal, reported by CNBC TV18",
-        "confidence": "high",
-        "evidence": [
-          {
-            "tier": "filing",
-            "kind": "other disclosure",
-            "detail": "Brainbees Solutions Limited has informed the Exchange about filing of Prospectus by Swara Baby Products Limited, a Subsidiary of Brainbees Solutions Limited.",
-            "url": "https://nsearchives.nseindia.in/corporate/BRAINBEES_06122026090210_DisclosureunderReg30_Prospectus.pdf",
-            "source": "06 Dec 09:02"
+            "tier": "news",
+            "kind": "fundraise or deal",
+            "detail": "Adani Power plunges 9% amid block deals; clocks \u20b917,600 crore turnover",
+            "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOOWEzMEpJUlR6aF9Nb3hfdVFsbnVvZnBqbjc2SFYzbG1iQlh4ZWdVOEQ3dWVPM3pIaUJ6VGsxSms4YWwxcHl0RWl4SjNkTk9ZYzRYTkU0YVhiTTI2NDZnRUY4YVF5NkxLMmhXZmF2Z1pTbFZBNWpwaV9EWlFRdFowdlNHb3B5dmxBOU8xTFhDZk1TNlZqNlgyNGlmb1dtdUV6bnpHSzRtRG16Mlc3aVVHa2UwOGtZOEw5M1FNQ0FidVFRRWZfdjhheHlvai1KcUnSAdQBQVVfeXFMTjRzR2RVSHlqS0pVX2FvSmNUdjFZYjhYOWZ6blYzNjFid1loR1o1OW5KTDk4dE9acUJSX3FNS1AxamRmNWtkdkpNN0NfQW8wektsYzNldE9wZEJQb0lzTkR1eF9semRhRTI0ZTF3N3ZNQmJtbDFTQ25rMUZCUkR6SmJWUUxPT0VzOXk5VDBBZW9LeU9Fd2t0YnJGTTIzRzBuLUVJbEszOWVHYmtJaWM0YjJjTGdXTGdxaGpZNllJM2I2bU5hTUFEYXE3MTZrT2Q0Yms0V0Q?oc=5",
+            "source": "Business Standard"
           },
           {
             "tier": "news",
             "kind": "fundraise or deal",
-            "detail": "Brainbees Solutions shares fall up to 3% after Swara Baby IPO size cut",
-            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOXpiQVU1U29TMTVtX2FqMDk0d2ZRZkIxNkx1N0ZpWDNtakxLdVhTVkZhQWNVTzVDOHQwVjJTUWpFcm80OXhEVEN4Tkp0WmlYN0hTR045XzhVRnVvQTZja01zek5yVzNXcV9pRlA0Wnlydk5IOFA3NkotOHVBNjl2V0xjdUpObGxlY3pEVThnaGtRUzA3dUxLNlpZV0lyTEtib0R2cUVHQkw3dWJMUzZyYllGb1pTd9IBuwFBVV95cUxQNFhQRzZjVU9LQ2MtQmJBTnZQdmx1emlOa3dlenIyLUt1Yy1jVnRaZE03X1NGSmJkdFhqLW1QUFU1ZkdSNG4takRKOGxDcGRndFRveUR1OE5jWlFYUWQzMmxyUFJOMk8tTkRELWwxOVZuZ0dneTdwcE1vRURvUnM2UEVSN0Rrb0pZbEJ1YkZQYzlOYkJ2Nk1oSUNNaW1ubmtPakQzdmFIaFFpN2QzMlZ5UFlQOXMyalViMUtn?oc=5",
-            "source": "CNBC TV18"
-          },
-          {
-            "tier": "news",
-            "kind": "fundraise or deal",
-            "detail": "Brainbees Solutions shares fall 5% as FirstCry parent cuts Swara Baby Products\u2019 IPO size to Rs 632 crore...",
-            "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPOFBPRzdRQ0hacVZ5MEZaM2MtRDM0aXZSc1NlWEg3RS1VWGtWOU41V3d6Qzd0cGJJTDJvY2Y3U3FFR3Foc196VmZQWGJBZGp2OE9RaHFmUnVDVlhRdkItbXlHUGxGN2ZSMFFHWnR0eDV6VDZhb3l3bkYtZ210ZGtoRDgwM1Z1ODI3ejdyN0FWMEJuRGotU1k2cUFSbXdqT05mNTV4NjNzNjJ3Wko4Q0g4Umk1T21ULXFsR2FBT1NvSHZEM1IxWEQ4Yy1Qdk5mM2lraW8yaGMxd0JrbGVHVEF5b3N2a19naW9DZGZBejZKZzFveWlzdVRVQXFIRmNJb1VzeUpVQ0xoRUo3cDZ6UFFBOGxEUdIBmAJBVV95cUxOT21iLUJFNkZzQl9pb2t2SFdYVUo1TnZTeWJjeWFjVy02UkZaT0gteEZKWWlWYTZoZTZZVzAta25aTUdvc280ZElMa2ttSTJvT1NsYXdtTkFNRVFmSG5OeXVDQ2pZcVk3dm12MW82YnNTV3ZubHhZOUNPcUgyeTJXVlpLUndqVkpZQWZoOEtHRFRjWXoxT1ZJMHhNSWdOeEhWd0poQkxaWlZFWW1vZWxqcl85TmNyZjdZYTRHaE9vajdWUFd5SE1SX0l5ZkVIY05pS194X0s1UDFfTjRTSlFwS2ZvdWRjYlQ4aFFsSHptX3IwMXhSeGM2S1JUQlFGdVM2MXQzZmtzSlFDbHRVaFBRSFhRMERoZmpw?oc=5",
+            "detail": "Adani Power shares fall 9% intraday as Rs 13,700-crore block deals see 3.8% equity change hands",
+            "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPUDJtV0hocGpTeFNINVhqNVpvUWxEaUNkX2M4akJsMzd6c2tDby1EangwNWtqaTFlek1VdWlOV3BDdm92TjV6NUktcnJ2TTgwM0Y0U0RfUVdKd04wbURsMTFJdlZZalRLM2JOTHV5cU5Mcm9DQnNlWUQyc0ZRbUV2Q0pIUFdoYkpMU3RmRW03eUZNMWd0U0lZZVI1ZzBQdVYzV2EyV0pyRjhiVlVzaGZubzgwNlZNc3c2NS1oaDVlQnA0WkJ0SW80UGtMdDZhQnkwQlUyWnZ0NlNPMURyTHpFYWVzZ2Nqc3pPc3Fuem5hd9IB9AFBVV95cUxQa3lsRE9CMFROZmp2a1daQ0RPZkRTSWZiUVkyU2gtWEpmOVF4Z1Y4QUk0ZEM2U3hBYXdCVWdGMjktU1lUbzVFSTBoYUoweDFDcFdZcWZDNVZxanlOaUFZT0EtbC1PXzdDOE05TWtHUXNUT29NWjAwOUZuQmdKR1dFWk5LTEdXdHpROG1zbTQxTDlNajIxRDRNSmtGcExyQjNjbDd5QXpvM0lBaWhmSlh2Ni1PMW5hNWJSdjJSSjJDU3J0VEJYbU91YXNIOVpDV3psS0c0OUdNNzVvejh6dXRhNm9EakF3WEJPbkl1M1BtRFQxeVFM?oc=5",
             "source": "Moneycontrol"
           },
           {
             "tier": "news",
             "kind": "fundraise or deal",
-            "detail": "FirstCry parent Brainbees Solutions cuts Swara Baby IPO size to \u20b9632 crore; files prospectus",
-            "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRXlwVXlaMzVYV2x1YVYwWXVKMWxxTTVLc0pRYkU5T1M5OW9qZF8xLUFJcDVPNHNxSnZ2TXZqQ3pUN3Z1dk1VTVA1MWlWQ21XTWhDTFFyMURKNW5oTWhEdm1YM1lUeDdob29ROG9BR3EtUENjWm4yZS1aRkZTY3ZGZGRjajlmaFR0SHJjdk5vSVR6NzRUbjVjejhjRF9FMWI1THhZNjJNZEY5emdzWEp4RWJYV3ZGQVExenE0VmthTUtiYmpmdGtRQnVId3F0U3dD0gHWAUFVX3lxTE4yNmpmR010eFlwRlY0SW5JOEI2RGpSU19KQkRudFFzSXZDRER0QU0zSGxSUHVLbXdpcHlRMlB1ZGNtT2Q4TlEtTGRpRVZnUlFHeXdVdl9lRHF4Z3BlNFE2bjFJWDlOa1JGdV9sbmtZNDV5dThEUEd3aGtfaGJhSzNIbDJBTXJLbnNodEZEc3BWR2xmSTlNM2lwNlpuUDhqM29vbUp3LTBPbGh1N3ViNy1vME1IVVE3ZXQyNWI1LXdDTlhkOUdvbktSaWM5N3ZpWWtnak5JZWc?oc=5",
+            "detail": "Leading global fund likely seller in \u20b913,650 crore Adani Power block deal: Exclusive",
+            "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOaExIZVdDLTBFempOYURQR3d6OGh0RGpjRmExNVVVbWk3c21BZU5IbS1iYjk4T2daU3JTQ2NDYm1sWFc0V0pUSmc2MEpjdFVmUlY2bmtSWmNQTUUtU25RSVhuT3RYd0JodUVBeXFhX193OFFVWDhVc2tlX2QtOC15WHNxUlJ2THAzSm1wUEROOHJOX2Roa01jd3VveXNRaE9OUFBKdG9YSi02ZklRZ19rRzlkNHZMZzc4YUQtcmVLOVUyUUZFaklXbUlqV0hOdFlhQ0o0d3I1LVBuME5CZEdOLXZQcXdDRWQ00gHuAUFVX3lxTFB0cGR1ZHFWTFFNYzF4RkFQWWdJdGlKTk5ScW8tcnBmcVNqUnVhUVdRNUdSOHNkRnJYdVV3Vi1uRVJoNmJIWTQzaU5fRW9vbUIzc1NMS3ppSWpxb2lONEt1TkVhcXFqQTNJY0s1MDU0eXA2R3d4REFxbEQ1a2F5dmdCalRvbllIdEJwdXVXMWs2b3hfOThtYjVGYWNKT21iUk10Nm9pS01lWGo1MjRIYldSVl84a0JtVnluZDQyWFIxVVdvTWR2NzFERjE3emthR1pYYV90ajlqdkxPbGl3U01OTjdubi1BMTRNZ3B6VkE?oc=5",
             "source": "CNBC TV18"
           }
         ]
       }
     },
     {
-      "symbol": "DBREALTY",
+      "symbol": "PTCIL",
       "series": "EQ",
       "direction": "DOWN",
-      "pct_change": -5.32,
-      "close": 75.62,
-      "prev_close": 79.87,
-      "delivery_percent": 50.64,
-      "raw_pct_change": -5.32,
+      "pct_change": -6.75,
+      "close": 24815.0,
+      "prev_close": 26610.0,
+      "delivery_percent": 45.31,
+      "raw_pct_change": -6.75,
       "corporate_action": null,
       "why": {
         "headline": "No disclosed reason",
@@ -1237,105 +855,27 @@
       }
     },
     {
-      "symbol": "OLAELEC",
+      "symbol": "ANTHEM",
       "series": "EQ",
       "direction": "DOWN",
-      "pct_change": -5.39,
-      "close": 32.27,
-      "prev_close": 34.11,
-      "delivery_percent": 20.5,
-      "raw_pct_change": -5.39,
+      "pct_change": -7.58,
+      "close": 1018.1,
+      "prev_close": 1101.6,
+      "delivery_percent": 28.51,
+      "raw_pct_change": -7.58,
       "corporate_action": null,
       "why": {
-        "headline": "Broker Action (Mint)",
+        "headline": "M&A Or Stake (Moneycontrol)",
         "confidence": "medium",
         "evidence": [
           {
             "tier": "news",
-            "kind": "explainer",
-            "detail": "Why is Ola Electric share price falling? Stock down 27% in 6 months | What lies ahead for EV stock? Key levels to watch",
-            "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNSi1HSUhlRVUzdk56ZVpGS0EweTg3MVBFSXp0UW11TFFPdFlSR3J2NjBITk1sRWUxZWFGMVBWQmhJTlZ0UV9wZXlSSTAyRzVoSm93bUxKNlhwN1VuWFV3Y0ZrekVUU3FUZVA1X3BYWFp1eGpRWk5uemxsT1JkTTRGMEgzREppOUpoM2tfNEw1WjlYQ2NxYXE4V1NWVElWSHpIMkViSXZmU3kxOHY3QnV0QjBSX20yRVdhUDdXS3F1enVkUXlQbGctZFJfT1hRT1pXOVctYVA1VmV5bTJpMDBlM2R4VG5ZTGxxdmlTazYzR2xiQWVCcUQ2Y2JUNTRwbkh2Q1cwN0pGSG1Pd0pveFNsSXhn0gGXAkFVX3lxTE1BOXN3UTFWWFJIemkxT2wxR1J0LTV2YVZVWDJUSnRCMlBKb2Q4dVlkeXZ5bXQxSlVTb3dpRFQyZ0NLaDBjdGU2UTJwRFZzRGRqbGVmZGtUOWxNR0RKX19EQzZOa0NrTkxYanVpOU8xRWUwRE9rZkRvdmF3VE50MXZzMVJ3QUJWakY0bUdYY2t3bmdaMk1ZTkZIVWVMMDVVN0tqSWxOWWxOMnpKOHliQTdnc1B2aE5QX2M1WnJfS3QtTWdDM0czT1ZrZ1Y3emkzaWVyZThEN0Y5b29IVUZvVUUtRVJRZWdvR3R0c3liYkJmSVdPZzF0QkVOOF9qYnp1THJnQWxGZHpVR3pHUVdvbXpOQ0t6ZHlPcw?oc=5",
-            "source": "Mint"
-          },
-          {
-            "tier": "news",
-            "kind": "explainer",
-            "detail": "Ola Electric Share Price Tanks 10% In Seven Days: What's Driving The Decline?",
-            "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSGJ3aFV0eFE2T2dSVjc3anYzZ1NxTjVwR3dIV2lnWUZseHRJRm1CTVM2RG50LVdRRjBnOXh0bE42Nkk5UFE5amhIUjQyTTdMWUxjSlQ5MnNVVjNmT3dMaHFnWGdBWVAwd3JWNmN5bUlpQnQxUnFTa2VHM05HMDkzNzZBYlYtdzRTX1oza1NyTFZ2V1JnMFRPUmt0ank2c1JBb3ctdHlwNmd4dkJhRnROMFZ1VGdHa0RTYmo4NEhod1JOd0HSAcsBQVVfeXFMT0FqdWJvSlZSTGY1TXViSzJHUjQ3MFVRdTA4aThWUmMxakxnamhsY2RsS044WDdjUGgwMTdZenpUT25NM1lNYlM0eDJ4M0FURWNJbVEzZVpSMTBpVm9zeDNOSGhEWEt5bXkyY1lTaGlZeEhqZnJoRHVCYkFvYXZXRlYtOUszR2lGeWFZcnpwblc3a3FHNFlYS2QzZExEalQ3Z3BZWlBTNk9KZjFGTG1YUU9DckY2TGNHZ0w1N0xubUMxblUxb0xYcGxZZ0U?oc=5",
-            "source": "NDTV Profit"
-          },
-          {
-            "tier": "news",
-            "kind": "broker action",
-            "detail": "Ola Electric, IEX, Groww: Top stocks to trade \u2014 Check key levels, target price & stop loss",
-            "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPRkszeTIya3BPaXRmb0pabkJjUk9YZkNIdzNpUS1kR1UzUEdrbU82a2t3cmR4VFAtTjBpX0N1RHNTUzRrZl8zSjk5T0JsVHptVW1hRnBWOE9ZQ3pjSnc5YTRrT3RIdmtDZnhIOTJNajdGN2pmOXRfWDhub0NsczJVM09oMi1kd0h6X3ZjbFAtWnpUWWprd3NoR0dMUjQtajdSYTdmUkoxcEVPaWhTZ214TGkwYUpQZTZic2FhM2tjRkhDczN0ZE5YNl9MY0NPbXhtY1hQZElLM2hiUTdvWTY4aXBta01WektoR1BBMU9LWTPSAfYBQVVfeXFMUHNpb1VEMGI4a0FrU0FKV2treVBRMmtpdlVLS2RTSzEtTlpRNDBpa25ub19PZV9RTG05aGxVTEFtU3Nka1JCX0FtSzVhWjk3NGdIajg1bUpMSlctRVk5MS1kMmFBRnRheHdiQVVzeE1GMXlDcDR0VmthRVNZOHNMR0NfUnFJUk9TcXZqSDN2UC1QX0NFdVJrWkJUcUx4YWc2TE1kdmlJazFnVnAtSXBvVG9FOUExQ1VMb1gzUTlDaVBUQlJialhFSkhncnZ2dkpxVW9YanJVekFWMU5rZXFlZTJXVVJZUEtFNDZ4X0lIYkpnTWxacmVB?oc=5",
-            "source": "Business Today"
+            "kind": "M&A or stake",
+            "detail": "Anthem Biosciences shares fall up to 9% as 3.4% stake changes hands in Rs 1,934-crore block deals",
+            "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNRF8zTHdLSV9ya1FDcnpRSHU2YU1hZ0lCWmRrSC1rQ3dCTmR6OVp5TmlwQjJ5ZnQ4LUdtNDl4QjdyV3ItdURRazd0aXIzX2RPbDhJOE1yaWx6STFmZkt1cUFoazI3VElVQ2pQbFpKTmc2bmdjYlJIRHVoaVFScjdvMGQ5c1JFZG0tclR6NlBfSXVVckpkRnVLT0lOWmJWZHljQ0wzbmFTdGZ5bHhVYUE2M3NsQUF6Qk8za2NNS2pjYkd6dVA2bG5UclBLWml5UERLc0JQazVDZXlHSTZwbzFteThkbkt3YV90ZjFxVXY5SEdCd9IB9wFBVV95cUxQclEyQkZRTWNZTHFmX3hpZDFZZWNOTEYwTTAyZE5MRHpyTzJVSm1zelVWNnFSRE55WnFObEd2Yzd6aWNpOGFMeWlGaTZzWjFwZ1NnTjBmT3lWbW1JQWZzLUI2bFRsLVVsS0o4VXdsT25PUi1nTXVrM01WZW15TnF1M2VnYnFROUtyUGRlYkJaXzRaMWxuSjNEZG5tM3VPYW1NRnI2dGhHZ2M3bzlyRHQ3dm9HUFg3NGZJT3BmbVZiSWpCdDNsMmxRbHpMSmUwTEdjR0pobVZhdExnNVBjSkJZT01XRmFFdUNxaFFOV3djQi1DTFl0cVE4?oc=5",
+            "source": "Moneycontrol"
           }
         ]
-      }
-    },
-    {
-      "symbol": "BLUEJET",
-      "series": "EQ",
-      "direction": "DOWN",
-      "pct_change": -5.41,
-      "close": 494.25,
-      "prev_close": 522.5,
-      "delivery_percent": 49.28,
-      "raw_pct_change": -5.41,
-      "corporate_action": null,
-      "why": {
-        "headline": "Results (Mint)",
-        "confidence": "medium",
-        "evidence": [
-          {
-            "tier": "news",
-            "kind": "results",
-            "detail": "Blue Jet Healthcare Q4 Results 2026 - Find Blue Jet Healthcare Q4 Earnings Result | BLUEJET Q4 results",
-            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOVG0zS0ZaMXNLLVRNajNJWU51aUZsUXE1RTU0S01yZ1pDREFGX21jV3pzMHZVd2w0bVVlSS1fbDdLaURtSUg4UzBXWUQwSHpwaTVQUXNjMFozZ3M3c2c5czBEWUJiXzRINGQ4UFNKMTR4TFNzdGdILVBYRFhzaUM4YVhNQmFTV0VTVG9fTg?oc=5",
-            "source": "Mint"
-          }
-        ]
-      }
-    },
-    {
-      "symbol": "GRWRHITECH",
-      "series": "EQ",
-      "direction": "DOWN",
-      "pct_change": -7.14,
-      "close": 6968.5,
-      "prev_close": 7504.5,
-      "delivery_percent": 69.21,
-      "raw_pct_change": -7.14,
-      "corporate_action": null,
-      "why": {
-        "headline": "Regulatory Or Legal disclosed to the exchange",
-        "confidence": "high",
-        "evidence": [
-          {
-            "tier": "filing",
-            "kind": "regulatory or legal",
-            "detail": "Reporting under SEBI (PIT) Regulations, 2015",
-            "url": "https://nsearchives.nseindia.in/corporate/GRWRHITECH_05122026160600_GHFL_Intimation_under_PIT_Regulation_Signed.pdf",
-            "source": "05 Dec 16:10"
-          }
-        ]
-      }
-    },
-    {
-      "symbol": "KITEX",
-      "series": "EQ",
-      "direction": "DOWN",
-      "pct_change": -9.37,
-      "close": 167.76,
-      "prev_close": 185.11,
-      "delivery_percent": 21.36,
-      "raw_pct_change": -9.37,
-      "corporate_action": null,
-      "why": {
-        "headline": "No disclosed reason",
-        "confidence": "none",
-        "evidence": []
       }
     }
   ]
