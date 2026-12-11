@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trident &middot; 2026-12-11</title>
+<style>
+:root {
+  color-scheme: light dark;
+  --bg: #f6f7f9;
+  --panel: #ffffff;
+  --border: #e3e6ea;
+  --ink: #14181d;
+  --muted: #667085;
+  --up: #0f7b45;
+  --up-bg: #e8f5ee;
+  --down: #c0342b;
+  --down-bg: #fdecea;
+  --accent: #2b5cd9;
+  --mark-a: #7ee0d3;
+  --mark-b: #3fb3a6;
+  --mark-ink: #0b3b36;
+  --highlight: #b0641c;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0f1216;
+    --panel: #171b21;
+    --border: #262c35;
+    --ink: #e8ebef;
+    --muted: #949eab;
+    --up: #4ade80;
+    --up-bg: #12301f;
+    --down: #f87171;
+    --down-bg: #351a19;
+    --accent: #7ea2ff;
+    --mark-a: #86e6d8;
+    --mark-b: #3aa99d;
+    --mark-ink: #08302c;
+    --highlight: #e0a45c;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 15px/1.5 ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  -webkit-text-size-adjust: 100%;
+}
+.wrap { max-width: 960px; margin: 0 auto; padding: 20px 16px 56px; }
+header { margin-bottom: 18px; }
+.brand { display: flex; align-items: center; gap: 14px; }
+/* Without this the text column keeps its intrinsic width and overflows. */
+.brand > div:last-child { min-width: 0; }
+.mark {
+  flex: 0 0 auto;
+  width: 52px; height: 52px;
+  border-radius: 14px;
+  background: linear-gradient(155deg, var(--mark-a), var(--mark-b));
+  color: var(--mark-ink);
+  display: grid; place-items: center;
+  box-shadow: 0 1px 2px rgba(0,0,0,.18);
+}
+.mark svg { width: 40px; height: 40px; display: block; }
+h1 {
+  font-size: 34px; font-weight: 800; margin: 0;
+  letter-spacing: -0.025em; line-height: 1.05;
+}
+.tagline { margin: 3px 0 0; font-size: 14px; color: var(--muted); }
+.tagline em { font-style: normal; color: var(--highlight); }
+.daybar {
+  display: flex; align-items: center; flex-wrap: wrap; gap: 8px 12px;
+  margin-top: 16px;
+}
+.daybar .label {
+  color: var(--muted); font-size: 11px; font-weight: 600;
+  text-transform: uppercase; letter-spacing: 0.09em;
+}
+.picker { position: relative; display: inline-flex; }
+.picker select {
+  appearance: none; -webkit-appearance: none;
+  font: inherit; font-weight: 700; font-size: 15px;
+  color: var(--ink); background: var(--panel);
+  border: 1.5px solid var(--mark-b); border-radius: 999px;
+  padding: 8px 38px 8px 16px;
+  cursor: pointer; max-width: 100%;
+}
+.picker select:focus-visible { outline: 2px solid var(--mark-b); outline-offset: 2px; }
+.picker svg {
+  position: absolute; right: 14px; top: 50%; transform: translateY(-50%);
+  width: 13px; height: 13px; pointer-events: none; color: var(--muted);
+}
+.updated { color: var(--muted); font-size: 13px; }
+.sub { color: var(--muted); font-size: 13px; margin-top: 12px; }
+@media (max-width: 480px) {
+  h1 { font-size: 28px; }
+  .mark { width: 44px; height: 44px; border-radius: 12px; }
+  .mark svg { width: 34px; height: 34px; }
+  .tagline { font-size: 13px; }
+}
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 10px; margin: 18px 0 22px; }
+.card { background: var(--panel); border: 1px solid var(--border); border-radius: 10px; padding: 12px 14px; }
+.card .n { font-size: 22px; font-weight: 620; font-variant-numeric: tabular-nums; }
+.card .l { color: var(--muted); font-size: 12px; text-transform: uppercase; letter-spacing: 0.04em; margin-top: 2px; }
+.card.up .n { color: var(--up); }
+.card.down .n { color: var(--down); }
+h2 { font-size: 14px; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); margin: 26px 0 10px; }
+.panel { background: var(--panel); border: 1px solid var(--border); border-radius: 10px; overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; }
+th, td { padding: 10px 12px; text-align: right; white-space: nowrap; }
+th { color: var(--muted); font-weight: 500; font-size: 12px; text-transform: uppercase; letter-spacing: 0.04em; border-bottom: 1px solid var(--border); }
+th:first-child, td:first-child { text-align: left; }
+tbody tr + tr td { border-top: 1px solid var(--border); }
+td.sym { font-weight: 600; }
+td.num { font-variant-numeric: tabular-nums; }
+.chg { display: inline-block; padding: 2px 8px; border-radius: 999px; font-variant-numeric: tabular-nums; font-weight: 600; }
+.chg.up { color: var(--up); background: var(--up-bg); }
+.chg.down { color: var(--down); background: var(--down-bg); }
+.bar { height: 4px; border-radius: 2px; background: var(--border); overflow: hidden; min-width: 44px; }
+.bar > i { display: block; height: 100%; }
+.bar.up > i { background: var(--up); }
+.bar.down > i { background: var(--down); }
+.why { margin-top: 6px; font-size: 13px; color: var(--muted); white-space: normal; }
+.tag {
+  display: inline-block; font-size: 11px; font-weight: 700; letter-spacing: .04em;
+  text-transform: uppercase; padding: 2px 7px; border-radius: 5px; margin-right: 7px;
+  vertical-align: 1px;
+}
+.tag.high { color: var(--up); background: var(--up-bg); }
+.tag.medium { color: var(--highlight); background: color-mix(in srgb, var(--highlight) 14%, transparent); }
+.tag.low { color: var(--muted); background: var(--border); }
+.tag.mechanical { color: var(--muted); background: var(--border); }
+.tag.none { color: var(--muted); background: transparent; border: 1px solid var(--border); }
+.why a { color: var(--accent); text-decoration: none; }
+.why a:hover { text-decoration: underline; }
+.why .src { opacity: .75; }
+td.reason { white-space: normal; min-width: 240px; text-align: left; }
+.raw { font-size: 12px; color: var(--muted); }
+.empty { padding: 28px; text-align: center; color: var(--muted); }
+footer { margin-top: 28px; color: var(--muted); font-size: 12px; line-height: 1.7; }
+footer code { background: var(--panel); border: 1px solid var(--border); border-radius: 4px; padding: 1px 5px; }
+@media (max-width: 560px) {
+  .hide-sm { display: none; }
+  .wrap { padding: 16px 12px 40px; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="brand">
+    <div class="mark"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+  <g fill="currentColor">
+    <path d="M32 2l4.2 16h-8.4z"/>
+    <path d="M17.5 4l3.4 11h-6.8z"/>
+    <path d="M46.5 4l3.4 11h-6.8z"/>
+  </g>
+  <g fill="none" stroke="currentColor" stroke-width="4.2" stroke-linecap="round">
+    <path d="M32 26V17"/>
+    <path d="M32 26c-11.5 0-14.5-4-14.5-11.5"/>
+    <path d="M32 26c11.5 0 14.5-4 14.5-11.5"/>
+    <path d="M32 26v30"/>
+    <path d="M23.5 42h17"/>
+  </g>
+</svg></div>
+    <div>
+      <h1>Trident</h1>
+      <p class="tagline">Closing moves of 4% or more,
+      <em>and the delivery behind them</em></p>
+    </div>
+  </div>
+  <div class="daybar">
+    <span class="label">Market day</span>
+    <span class="picker">
+      <select id="day" aria-label="Choose a market day"><option value="2026-12-11.html" selected>Friday, 11 December 2026</option><option value="2026-12-10.html">Thursday, 10 December 2026</option><option value="2026-12-09.html">Wednesday, 9 December 2026</option><option value="2026-12-08.html">Tuesday, 8 December 2026</option><option value="2026-12-07.html">Monday, 7 December 2026</option><option value="2026-12-04.html">Friday, 4 December 2026</option><option value="2026-12-03.html">Thursday, 3 December 2026</option><option value="2026-12-02.html">Wednesday, 2 December 2026</option><option value="2026-12-01.html">Tuesday, 1 December 2026</option><option value="2026-11-30.html">Monday, 30 November 2026</option><option value="2026-11-27.html">Friday, 27 November 2026</option><option value="2026-11-26.html">Thursday, 26 November 2026</option><option value="2026-11-25.html">Wednesday, 25 November 2026</option><option value="2026-11-23.html">Monday, 23 November 2026</option><option value="2026-11-20.html">Friday, 20 November 2026</option><option value="2026-11-19.html">Thursday, 19 November 2026</option><option value="2026-11-18.html">Wednesday, 18 November 2026</option><option value="2026-11-17.html">Tuesday, 17 November 2026</option><option value="2026-11-16.html">Monday, 16 November 2026</option><option value="2026-11-13.html">Friday, 13 November 2026</option><option value="2026-11-12.html">Thursday, 12 November 2026</option><option value="2026-11-11.html">Wednesday, 11 November 2026</option><option value="2026-11-09.html">Monday, 9 November 2026</option><option value="2026-11-06.html">Friday, 6 November 2026</option><option value="2026-11-05.html">Thursday, 5 November 2026</option><option value="2026-11-04.html">Wednesday, 4 November 2026</option><option value="2026-11-03.html">Tuesday, 3 November 2026</option><option value="2026-11-02.html">Monday, 2 November 2026</option><option value="2026-10-30.html">Friday, 30 October 2026</option><option value="2026-10-29.html">Thursday, 29 October 2026</option><option value="2026-10-28.html">Wednesday, 28 October 2026</option><option value="2026-10-27.html">Tuesday, 27 October 2026</option><option value="2026-10-26.html">Monday, 26 October 2026</option><option value="2026-10-23.html">Friday, 23 October 2026</option><option value="2026-10-22.html">Thursday, 22 October 2026</option><option value="2026-10-21.html">Wednesday, 21 October 2026</option><option value="2026-10-19.html">Monday, 19 October 2026</option><option value="2026-10-16.html">Friday, 16 October 2026</option><option value="2026-10-15.html">Thursday, 15 October 2026</option><option value="2026-10-14.html">Wednesday, 14 October 2026</option><option value="2026-10-13.html">Tuesday, 13 October 2026</option><option value="2026-10-12.html">Monday, 12 October 2026</option><option value="2026-10-09.html">Friday, 9 October 2026</option><option value="2026-10-08.html">Thursday, 8 October 2026</option><option value="2026-10-07.html">Wednesday, 7 October 2026</option><option value="2026-10-06.html">Tuesday, 6 October 2026</option><option value="2026-10-05.html">Monday, 5 October 2026</option><option value="2026-10-01.html">Thursday, 1 October 2026</option><option value="2026-09-30.html">Wednesday, 30 September 2026</option><option value="2026-09-29.html">Tuesday, 29 September 2026</option><option value="2026-09-28.html">Monday, 28 September 2026</option><option value="2026-09-25.html">Friday, 25 September 2026</option><option value="2026-09-24.html">Thursday, 24 September 2026</option><option value="2026-09-23.html">Wednesday, 23 September 2026</option><option value="2026-09-22.html">Tuesday, 22 September 2026</option><option value="2026-09-21.html">Monday, 21 September 2026</option><option value="2026-09-18.html">Friday, 18 September 2026</option><option value="2026-09-17.html">Thursday, 17 September 2026</option><option value="2026-09-16.html">Wednesday, 16 September 2026</option><option value="2026-09-15.html">Tuesday, 15 September 2026</option><option value="2026-09-11.html">Friday, 11 September 2026</option><option value="2026-09-10.html">Thursday, 10 September 2026</option><option value="2026-09-09.html">Wednesday, 9 September 2026</option><option value="2026-09-08.html">Tuesday, 8 September 2026</option></select>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+           stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+    </span>
+    <span class="updated">Updated 11 Dec, 22:34 IST</span>
+  </div>
+</header>
+<div class="cards"><div class="card "><div class="n">21</div><div class="l">flagged</div></div><div class="card up"><div class="n">13</div><div class="l">up</div></div><div class="card down"><div class="n">8</div><div class="l">down</div></div><div class="card "><div class="n">741</div><div class="l">scanned</div></div></div>
+<h2>Gainers (13)</h2>
+<div class="panel"><table>
+<thead><tr><th>Symbol</th><th>Change</th><th class="hide-sm"></th><th>Close</th>
+<th class="hide-sm">Prev</th><th>Deliv</th><th>Why</th></tr></thead>
+<tbody><tr><td class="sym">BANCOINDIA</td><td><span class="chg up">+14.74%</span></td><td class="hide-sm"><div class="bar up"><i style="width:96.5%"></i></div></td><td class="num">798.10</td><td class="num hide-sm">695.55</td><td class="num">6.7%</td><td class="reason"><span class="tag none">none</span>No disclosed reason</td></tr><tr><td class="sym">SWIGGY</td><td><span class="chg up">+12.67%</span></td><td class="hide-sm"><div class="bar up"><i style="width:83.0%"></i></div></td><td class="num">217.23</td><td class="num hide-sm">192.80</td><td class="num">19.6%</td><td class="reason"><span class="tag medium">medium</span>Broker Action (Moneycontrol)<div class="why"><span class="src">Moneycontrol &middot; </span><a href="https://news.google.com/rss/articles/CBMihgJBVV95cUxQTnkxLV9PRUtUcUw2Ul9YajZEZmVYZFFDWFM4elhQUlF4YUZsdnNMXzFCNUx6S01DWUFYUC1fQXlrVDQ1VlV0WmpEajBpcEVkQzZuNmk5MGhwZU1majB2YUJ6MkVCdXEydlVwSFduWXY4SGRiYTcydHB3YmtXX0c2aVRJYkxHLTNmc3VIZklTVDFXVE84Rkp4aU1PTWxJTU1CdkRBeE5pU2lLSUQyRDJNa2dGdnFxUUU3cDhNTzNFV01OblJ2YTA5T1JPR0VNZ1FRYXBvOEx5X1RicFg1R1BQekl2LVlGaldEOGtudWQzSVZkT3lNMTFBOE5uQXVBSlBrQmJrZHBB0gGLAkFVX3lxTE9yZ3pnUmVxa2JNdHNBeHV6S3ZXYVhPMUEtQWVEMzE5eDd6OXJmWnNkMGY5OW84WEd4dkJCYVNHZE84REFmZjM3cy1tbGtNQ3Y2eHRYNi1MN0x6dDBnNGlEb3EyMXJVaENRbGFtWEpyZFZPQkxXNG04NXJoWnFGRkozR0VINnhDTmRUMF80MTZUNU9pWnJIZ3huRjhZcWI3NGYyOFpmUExxTnpEWjhMU3dtdVlFeEZMN2FPQy1iLXRfVTR6M1BjYWJZYXV1R3VibG50SWlOOTdTd1hoVElFVEJzNTNxQ3RlQVRSLWUxOEc1Q1FGVkQ1b19sbVQ5bzN1WGxjYXA0ZFJjOGdMQQ?oc=5" target="_blank" rel="noopener">Swiggy shares rally over 22% in 3-day rally on Instamart’s cost-cutting measures, brokerages see up to...</a></div><div class="why"><span class="src">Economic Times &middot; </span><a href="https://news.google.com/rss/articles/CBMipwJBVV95cUxPUTBkWk9xY1NKeUN0VG5uVjZoYmZmVTBTUnBsMnlNUGVObC1yRm0wZER6cWJsbFpVRHlCejljZ3N6UUV5NXZLTlgtUUlUVVRmZVVzNnotZzFlVWlHa3Q1TUVOMVlvSnZGLTBKOFNKVEpXekFIYWtmM3RhNEpXTjJGZWVLRW5EVjJOQ3NXNlY4V3N6NlhJT3NmQW14VHIwUEJVQ1Rpc2QxZHFFZjRkZUFCSVFoWWVvaTB4UlViMDRnU3pSQW1jYU1LUWJTZ2hLMmxoUFI4Tkl4WWdEQXJEWUFsZmpRaVg0NXZYZEhnSG9CSDhuZXUyM2htQ2NGOGUtX2xzN0xIcWtDZHJoMC1CM0RxUXM1SlhtZ0VGdk1icTVKbFczN2FMSnZN?oc=5" target="_blank" rel="noopener">Jay Shree Tea &amp; Industries - Swiggy, ixigo and 8 other stocks saw sharpest decline in FII holdings in Q2. Check full list</a></div><div class="why"><span class="src">NDTV Profit &middot; </span><a href="https://news.google.com/rss/articles/CBMi6gFBVV95cUxNV25PeDNsSmNnZ3puNjcyLU5qWHBsbHJnMlA5UkFMeDdtVlhpbFpMNnpoWk1TYWxOT2xYOUZoaHQ4Qzh4QzVlY3ZJc3d4Nlg4U2ppX1JaM3RTdkJrTEIxSHdGRHhaWmlDYmh1dEktc2g1b1pNQlE3VFRvVDJpTUZPVDA1SkhIX19LcnMyZ2lJa2hnWkVkR29jcDViNEJXTnhLYzZvR09CVHV3MDhTUUR5ZWNxeGwwM1hmaUFTM2dwa3RQLUg4ME9CLTlTTjFPd0ZNcFJrYlMzVGgtVnVKNHdEcmhmdzZnVW9Zb3fSAfIBQVVfeXFMUFg5YTh4bnhodEdUcjg3ZVFDU3pieG0zbzg3U3BZeHlYdDNsU3JSbXpoRDBraUc4NzBWTjFTTmVKZS1CLUx6Rnp1V2NHX2lacjJNQ2FNMmlQWEgtTXpwc2Jna2h1UDFVNDgyS0MzcEp6STl2am52cU1ZMFdrczVaa0tIbjJWcm9oaGlpMTdaaFhaYXo2WW5TSGVnTWxTdmRZbUFSY3ByQnNsN0dlZ0NVWWFlajNLZTBZSjlocDk5bVVzSGhlU3JONi02a2l5Z2Z0REZqSGV5QWo1S1F0UlJvekNKYzQ1cHFnUnpXOUd2T25VckE?oc=5" target="_blank" rel="noopener">24% Jump In Three Sessions: Swiggy Share Price Extends Rally; ICICI Securities Expects Stock To Double. Here&#x27;s Why</a></div></td></tr><tr><td class="sym">DBREALTY</td><td><span class="chg up">+9.07%</span></td><td class="hide-sm"><div class="bar up"><i style="width:59.4%"></i></div></td><td class="num">84.89</td><td class="num hide-sm">77.83</td><td class="num">15.5%</td><td class="reason"><span class="tag none">none</span>No disclosed reason</td></tr><tr><td class="sym">CRAFTSMAN</td><td><span class="chg up">+6.81%</span></td><td class="hide-sm"><div class="bar up"><i style="width:44.6%"></i></div></td><td class="num">13,606.00</td><td class="num hide-sm">12,739.00</td><td class="num">19.1%</td><td class="reason"><span class="tag none">none</span>No disclosed reason</td></tr><tr><td class="sym">CARBORUNIV</td><td><span class="chg up">+5.19%</span></td><td class="hide-sm"><div class="bar up"><i style="width:34.0%"></i></div></td><td class="num">1,088.90</td><td class="num hide-sm">1,035.20</td><td class="num">10.5%</td><td class="reason"><span class="tag high">high</span>M&amp;A, reported by Business Standard<div class="why"><span class="src">10 Dec 19:43 &middot; </span><a href="https://nsearchives.nseindia.in/corporate/CARBORUNIV_10122026193936_reg_30_sd.pdf" target="_blank" rel="noopener">Carborundum Universal Limited has informed the Exchange about incorporation of wholly owned subsidiary.</a></div><div class="why"><span class="src">10 Dec 19:33 &middot; </span><a href="https://nsearchives.nseindia.in/corporate/CARBORUNIV_10122026193104_reg_30_sd.pdf" target="_blank" rel="noopener">Carborundum Universal Limited has informed the Exchange about Strategic Partnership Agreement with M/s. Infineon Technologies AG for setting up a Sili</a></div><div class="why"><span class="src">10 Dec 19:27 &middot; </span><a href="https://nsearchives.nseindia.in/corporate/CARBORUNIV_10122026191643_outcome_10122026_sd.pdf" target="_blank" rel="noopener">Outcome of Board Meeting held on December 10, 2026.</a></div></td></tr><tr><td class="sym">EDELWEISS</td><td><span class="chg up">+5.09%</span></td><td class="hide-sm"><div class="bar up"><i style="width:33.3%"></i></div></td><td class="num">120.47</td><td class="num hide-sm">114.63</td><td class="num">30.9%</td><td class="reason"><span class="tag high">high</span>M&amp;A, reported by Scanx<div class="why"><span class="src">11 Dec 09:44 &middot; </span><a href="https://nsearchives.nseindia.in/corporate/EDELWEISS_11122026094336_EFSL_-_Exchange_Intimation_RS_trade_v1.pdf" target="_blank" rel="noopener">Edelweiss Financial Services Limited has informed the Exchange regarding Acquisition of Shares by Mr. Rashesh Shah, Promoter of the Company.</a></div><div class="why"><span class="src">Scanx &middot; </span><a href="https://news.google.com/rss/articles/CBMiwAFBVV95cUxNR1NPamt3R2NjbW5jLWhVeDBOUndCU2VkTU16dU4yV2hIc2s5ZlVlSGd1U3hlbWRTZUU1MV9Gc0JLaktjeEdSX0dWbm1UVTJaYVc1ZjFhd2s1TWlQbVVnRVVfcGhmUU5qYWVmTndoMlV3ZnV0UlU1Nzl3WEViU01UQXdkcml1TkptMzFyUDVPWU5fVjRQTDU0TnlXMUpsQ0ZaRzdhMmpSQnhZQVJRcm5ET1FVMFN5NkQxd2NMUDFyb0U?oc=5" target="_blank" rel="noopener">Rashesh Shah acquires 17.38 lakh Edelweiss shares; family stake hits 25.54%</a></div></td></tr><tr><td class="sym">CROMPTON</td><td><span class="chg up">+4.97%</span></td><td class="hide-sm"><div class="bar up"><i style="width:32.5%"></i></div></td><td class="num">202.72</td><td class="num hide-sm">193.12</td><td class="num">30.5%</td><td class="reason"><span class="tag high">high</span>Operations, reported by Sahi<div class="why"><span class="src">11 Dec 14:26 &middot; </span><a href="https://nsearchives.nseindia.in/corporate/Crompton123_11122026142632_SEIntimation11122026.pdf" target="_blank" rel="noopener">Crompton Greaves Consumer Electricals Limited has informed the Exchange regarding a press release dated December 09, 2026, titled &quot;&quot;Crompton Greaves C</a></div><div class="why"><span class="src">Sahi &middot; </span><a href="https://news.google.com/rss/articles/CBMiswFBVV95cUxOT3FDcWVCSWlzUGlkVHFCYzgtY1NQYUx6ZE5zMy1JVk1FTVNUSHVXOS14ZktZS3NFUFFFd2F6V1EtVnA0NkNSXzdneGI2SkhaeWhGZlY4dTNjM0Itd2ZXWFhHNEltSmxPQzM5eHV4Uk9oVnhKOVJ5WENYcGp1M1NZZFQ5T0VLd0xEQTRfeWQ2YnMtbHNyU0RVYnVvd3ZzaVJmSUNZTUEyMzRHOHFqNVZNX0lOUQ?oc=5" target="_blank" rel="noopener">Crompton Greaves Consumer Electricals Launches Solarium Blaze Dark Edition Water Heater</a></div><div class="why"><span class="src">Scanx &middot; </span><a href="https://news.google.com/rss/articles/CBMixgFBVV95cUxQTVFQbFlla3pUQUhHY01jbmlVSHJtWlYwaFBFbnAyQ2VVcmNWd2JrN1BPQWtLcE40SUdBdzhQMWlnZ3JQdGtDWHN5MWw2SlZPOGdMbWpOQWVRQkR3UFBsU3dKYmxoZUliaG1hS0huQm83LXNIckRWejJVTmNncWdsOXhKemJxbTN3M25xdzQ4aVJNT2s3dVBLNzdWZUpLcm9yVXAyMEN2Q3B3LTlQbXcwd1ZqWGdwLVFUSEJtRkxhemV2NnFGWEE?oc=5" target="_blank" rel="noopener">Crompton Greaves enters industrial motor segment with Energion brand launch</a></div></td></tr><tr><td class="sym">PFOCUS</td><td><span class="chg up">+4.94%</span></td><td class="hide-sm"><div class="bar up"><i style="width:32.4%"></i></div></td><td class="num">242.79</td><td class="num hide-sm">231.37</td><td class="num">14.4%</td><td class="reason"><span class="tag high">high</span>Management Change, reported by Business Today<div class="why"><span class="src">10 Dec 19:04 &middot; </span><a href="https://nsearchives.nseindia.in/corporate/PFOCUS_10122026190302_IntimationOfResignationsigned.pdf" target="_blank" rel="noopener">Prime Focus Limited has informed the Exchange regarding resignation of Mr. Bjorgolfur Thor Bjorgolfsson as Non-Executive Director of the company w.e.f</a></div><div class="why"><span class="src">10 Dec 19:04 &middot; </span><a href="https://nsearchives.nseindia.in/corporate/PFOCUS_10122026190330_IntimationOfResignationsigned.pdf" target="_blank" rel="noopener">Prime Focus Limited has informed the Exchange regarding Change in Director(s) of the company.</a></div><div class="why"><span class="src">10 Dec 19:33 &middot; </span><a href="https://nsearchives.nseindia.in/corporate/PFOCUS_ROID_105789_KMP_Doc.zip" target="_blank" rel="noopener">Prime Focus Limited has informed the Exchange about Resignation of Director/KMP/SMP</a></div></td></tr><tr><td class="sym">MARKSANS</td><td><span class="chg up">+4.86%</span></td><td class="hide-sm"><div class="bar up"><i style="width:31.8%"></i></div></td><td class="num">289.25</td><td class="num hide-sm">275.85</td><td class="num">31.7%</td><td class="reason"><span class="tag none">none</span>No disclosed reason</td></tr><tr><td class="sym">APOLLOTYRE</td><td><span class="chg up">+4.84%</span></td><td class="hide-sm"><div class="bar up"><i style="width:31.7%"></i></div></td><td class="num">456.80</td><td class="num hide-sm">435.70</td><td class="num">25.8%</td><td class="reason"><span class="tag none">none</span>No disclosed reason</td></tr><tr><td class="sym">SAPPHIRE</td><td><span class="chg up">+4.80%</span></td><td class="hide-sm"><div class="bar up"><i style="width:31.4%"></i></div></td><td class="num">211.82</td><td class="num hide-sm">202.12</td><td class="num">9.5%</td><td class="reason"><span class="tag none">none</span>No disclosed reason</td></tr><tr><td class="sym">CEATLTD</td><td><span class="chg up">+4.07%</span></td><td class="hide-sm"><div class="bar up"><i style="width:26.7%"></i></div></td><td class="num">3,715.50</td><td class="num hide-sm">3,570.10</td><td class="num">28.3%</td><td class="reason"><span class="tag high">high</span>Order Win, reported by New Indian Express<div class="why"><span class="src">10 Dec 16:39 &middot; </span><a href="https://nsearchives.nseindia.in/corporate/CEATLTD_10122026163915_SEintimationESGrating10Dec26signed.pdf" target="_blank" rel="noopener">CEAT Limited has informed the Exchange about General Updates</a></div><div class="why"><span class="src">New Indian Express &middot; </span><a href="https://news.google.com/rss/articles/CBMigAJBVV95cUxOWC1HQUVlRllOUUF3YktlR2IxV3MtNDJMNF9wREdFMVdKdm50U0NoQVJtQjd1LW5UQXpwWm9sTUY2UFVfaXI1b2E2N0pZQVBqNm1PZDR1UHlRMmJ1LUxuWDhaek5iZ3ZzcVB3V1A5cncxWVg4VDRVTDZFUjFibVlSM2NmeHhWTk83VXltOEk4NzhWUl9CaVFmcU9zc2ZGTjZPSlZRRUJHZ0wwSUFyVVZvaVdfODNhWWN1ZVFzdnVnYm9SZVRLWU1SVDU2NEJhTEQzVUlKdEpJQW9EeVYySzV1NDNCMUFIX0x3dDRneXFQU1FWMHJPdnRfMzZJcXZtLVFE0gGOAkFVX3lxTE9yZk13UC1aWGFPME83ZXk4WTdyWVd1NVJ1d3hrOGJ5eWpYR0o0VUN3dTlkc2MyVjZwbF91ZE5OTXZfTzZ1Q3h2OGhZcVFHeXhNbmI1Uk50RnI1UWZvLUNOTFBTdW9oWVNFVHFnclZFOUs1QlBodXR5RGZfMVRrUzAzT0Q0MVo4ZUdjUlNneUdobTB1My1nREtYYUFNX0plbXhwaUQwcGpzWGJGYU51RTJOS1E3WlJSb1NEWjFkd1RNR0xPTDY3bG5tSTkycW1oeGNBaG1vTWFfejVqbF9jcjRKcXBDLVpaTkRHVl96TklPbF92ZEotQmJNd1FwZlJHOS1EZ183ZFY3ZElZaEU0QQ?oc=5" target="_blank" rel="noopener">CEAT Cricket Rating Awards: Rohit, Shreyas &amp; Mhatre awarded for excellence, Shai Hope men&#x27;s int&#x27;l cricketer of the year</a></div><div class="why"><span class="src">India Today &middot; </span><a href="https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNkxYbEZMSFZkZllLb3l5clJQOGpjNE9TMnd1dEJvSXZ6Z19LZnp5QXhNUlVpSzZReUpfeFBNRjdYQ0FHT1k5WUJ2TUJlRnZSWHY1ekpncWtmejNPN0c1VVdpandKVnozcVM2b3owdmNPcnY4c0FFTi1UYlR5OXF0d2cwSmNSc1lwdEp0cFhReWFQOEdkaHVfODFYdmpUNXhZQnlOXzdZSHZwa3JsRDlLTzd4S1VFelk2ZG9TRDR4ZU9yYmJ6LWNKdXd2eDF1Z19i0gHWAUFVX3lxTE84SUk5VnB3YXRON1phWmptTEgzRE0wQkVqUDZsb0NKSERGQzBSOHNoTjhhcHM3WE5GUEIxU0JnaDNIX055YjdlNHdyMjJ1Z3hTdkYzQVhPNExYSldFQlQ3MGpNU0l6c2wyWFlhX00yU1Q4cE9CZzZsT0l1LXFIdkltM1NVTjY5NjFpVExxUTJ2ZWhabzZvM3NGeDFtVWN0Q21RLW9tRXhSYzBtaDVQY1BVMFFZTHQyT1MxY19fSzdkbWwxODVEUzJwdjdEanphTW43eHYwWGc?oc=5" target="_blank" rel="noopener">Yashasvi Jaiswal, Ishan Kishan among top winners at CEAT Cricket Rating Awards</a></div></td></tr><tr><td class="sym">JUBLPHARMA</td><td><span class="chg up">+4.04%</span></td><td class="hide-sm"><div class="bar up"><i style="width:26.5%"></i></div></td><td class="num">1,113.15</td><td class="num hide-sm">1,069.95</td><td class="num">29.6%</td><td class="reason"><span class="tag low">low</span>M&amp;A Or Stake (Scanx)<div class="why"><span class="src">Scanx &middot; </span><a href="https://news.google.com/rss/articles/CBMixgFBVV95cUxOWUZheVpMemxYMHVlZmlISGZhcmM5M0FvejVvbDlTNE5IdE1DWi1Wb19NQ3gwSE12Yktqci1JLXBMMm9LYm5RZ1ZXaklZUGkyektVS3VXQkw3SE1jNTBLeDcxdDdQNnJNSXRlUTB1RXRnWkc0ZnN0am1EcEdXbzVmQnc4WXlQNThjZko3Tm4yZHJyRzlneXNpNnlCaDRVd3AyS1FpOC03VDJXcGFMN2xGM2FNUlg1M0hDUHIwOTUzUk5PRFhtVGc?oc=5" target="_blank" rel="noopener">Bandhan Mutual Fund lifts Jubilant Pharmova stake to 5.0021% via open market</a></div></td></tr></tbody>
+</table></div><h2>Decliners (8)</h2>
+<div class="panel"><table>
+<thead><tr><th>Symbol</th><th>Change</th><th class="hide-sm"></th><th>Close</th>
+<th class="hide-sm">Prev</th><th>Deliv</th><th>Why</th></tr></thead>
+<tbody><tr><td class="sym">GVT&amp;D</td><td><span class="chg down">-4.04%</span></td><td class="hide-sm"><div class="bar down"><i style="width:26.5%"></i></div></td><td class="num">4,156.00</td><td class="num hide-sm">4,330.90</td><td class="num">43.3%</td><td class="reason"><span class="tag none">none</span>No disclosed reason</td></tr><tr><td class="sym">TRIDENT</td><td><span class="chg down">-4.27%</span></td><td class="hide-sm"><div class="bar down"><i style="width:28.0%"></i></div></td><td class="num">26.71</td><td class="num hide-sm">27.90</td><td class="num">16.2%</td><td class="reason"><span class="tag medium">medium</span>Explainer (Business Standard)<div class="why"><span class="src">Business Standard &middot; </span><a href="https://news.google.com/rss/articles/CBMizgFBVV95cUxPUWRJaG8xM1A5LUJtdHFDY0JqV2JtcGNQSzZzYVhHOHNma1lOVDNzTFdEX1V3NTlhdG1GZ1Q4ejV5akszcHNyRVdWbGUzdjRjTW1RYlRLcEtJQkR4aTBlOFloU0F0SzlySHc3cDE0UGlkd0ZqaDBUWkR1LUJBMDI5LUVtSjBaRGdoVE1BbmptTV9TVWdNakNWc2RNTmpXd3FtWGszWXNud05WZGVqVlVURGY4bDIwZjhlWVR0b29MVGFjUmhITjB0XzN5bFVXUdIB0wFBVV95cUxNN19ZdTNtYXI2b2J4eEZBZEVPZnQxNDBkaG1tNXFKQjJoUlVXNjgzdkU4Z2hjRXc3NFM0Yjl3M1hjTTl6aHZZclExb2hKUFEyaDlVNWNvU0VxVXZpR2NCaG1MTlFfd0xIeXVhRlhsSVMtYTlmVEI1Q3k4SXFLT0hJOGlvX1FLZWNETzBqdFhfbmZWRUpZN3FlNU5RbUczT19vZW96SzEzYklnVWhwZW5Cc2hrVVRBbDN1LVdNWHNGQVRtMUU4T3dyZF9vejkwUFJzVTFN?oc=5" target="_blank" rel="noopener">Textile stocks: Trident, Kitex, Gokaldas, KPR rally up to 8%; here&#x27;s why</a></div></td></tr><tr><td class="sym">WELCORP</td><td><span class="chg down">-4.27%</span></td><td class="hide-sm"><div class="bar down"><i style="width:28.0%"></i></div></td><td class="num">2,202.60</td><td class="num hide-sm">2,300.90</td><td class="num">46.2%</td><td class="reason"><span class="tag none">none</span>No disclosed reason</td></tr><tr><td class="sym">BBOX</td><td><span class="chg down">-4.44%</span></td><td class="hide-sm"><div class="bar down"><i style="width:29.1%"></i></div></td><td class="num">1,076.10</td><td class="num hide-sm">1,126.05</td><td class="num">35.4%</td><td class="reason"><span class="tag none">none</span>No disclosed reason</td></tr><tr><td class="sym">NEOGEN</td><td><span class="chg down">-5.98%</span></td><td class="hide-sm"><div class="bar down"><i style="width:39.2%"></i></div></td><td class="num">2,887.30</td><td class="num hide-sm">3,071.10</td><td class="num">37.5%</td><td class="reason"><span class="tag none">none</span>No disclosed reason</td></tr><tr><td class="sym">PCJEWELLER</td><td><span class="chg down">-7.78%</span></td><td class="hide-sm"><div class="bar down"><i style="width:50.9%"></i></div></td><td class="num">13.86</td><td class="num hide-sm">15.03</td><td class="num">31.5%</td><td class="reason"><span class="tag medium">medium</span>Explainer (Mint)<div class="why"><span class="src">Mint &middot; </span><a href="https://news.google.com/rss/articles/CBMikAJBVV95cUxPaTZlcVNaVWxjd0xYbnpnZ0hwSHhlQVJJXzVzX3o5ZGs2UEhnbENxSVpYUFUwX1JRVzR0VGpVY1NXR3lqSmdSUWFCZFJiazhmUmRSWlpIWk95QkROZks1di04dE0tWDU2RjlvRmM3dGFKOFZTeEYzNDAxdzlaZmlyZTZ4d1J0Wkw1LXVsNkZwbDEyOGRFUG5LWjVoQjNXejB2b1ZsQ2hzT1haSjU2MzNGYy00WUc3a2xjWTkzMTQxREczN1FLZ1FhR2xwUm1GeWlweHlvM0hIWnRKcjFfQnkzWnpGcm1xNUlQOTNGMFBUTFhwUFlJVWRXUUN1N096YzlpY3hXUmFyX1BmZUtKUjBUUNIBlgJBVV95cUxNOVpSUDk3QmlVajM0MHNqbWNEQU14S0ZpM216RUFDTGFKVy1HNzFScE9mMEdVY2c2a0J6Qmo4X0s0eGFKREtpWWVvNU96RkJVcGJjV084TXRKWE1BTTdaS2ZxNU82QlF1dTlZWW9qWVRqd0VIemItTWY4RUFTV0RHazZQX1diT2Z2Z1pWVkllS0Z6aDVUaDlYS0N4VU93NFNxUjZkZ3BYaWNrZlI2QzRIYzJNVWtUcjctMmtkOEtjeTRTMFBDV3FMYjNpbGNOWUc2LWp4Z0lhSzVlR0Vub21IV1hIZEIwSGZFRVczaEFnWXVlX2Rpc1MzWXhOdWc3eWx2QlVUT0FhczdpNHg4ZkhaN19DNk90QQ?oc=5" target="_blank" rel="noopener">PC Jeweller share price rises 77% in 6 months: What&#x27;s driving the rally? Should you buy, sell or hold - What experts say</a></div></td></tr><tr><td class="sym">PATANJALI<div class="raw">-15.47% before Interim Dividend - Rs 1.25 Per Share</div></td><td><span class="chg down">-15.20%</span></td><td class="hide-sm"><div class="bar down"><i style="width:99.5%"></i></div></td><td class="num">333.50</td><td class="num hide-sm">393.30</td><td class="num">31.9%</td><td class="reason"><span class="tag mechanical">mechanical</span>Ex-Dividend, adjusted out of the change<div class="why">Interim Dividend - Rs 1.25 Per Share</div></td></tr><tr><td class="sym">PIIND</td><td><span class="chg down">-15.27%</span></td><td class="hide-sm"><div class="bar down"><i style="width:100.0%"></i></div></td><td class="num">1,348.10</td><td class="num hide-sm">1,591.00</td><td class="num">27.3%</td><td class="reason"><span class="tag medium">medium</span>Broker Action (Moneycontrol)<div class="why"><span class="src">Moneycontrol &middot; </span><a href="https://news.google.com/rss/articles/CBMihgJBVV95cUxNRHI5Y2w5N2swZUZSLW8tREZ4OEk3TDRzYXlCS1JSMWVQMWJKc3BsNmV4LXhoRldLSWtZcDZqNGl3RGFHVUpqWGZvc3NNTlNJV2NTQ2lJMTM3UEt0VzkzQWNod0RKY1BNWmE4c1pyTjJOV2JrTnJGc1RxOEY0MWQyRWNCZkxpd2lEQ0NNaGVVMDc4anA3RlFma1RFbXoxeGZONlQ4Q2JwdlczZTRrdHlvLWN5ODZWQkIyd21Ed2ppRXlMalpmVGNqWmFhdDRnZHhJaDZDMkRpYndTaHVUa0JuLWtnYVM5Zl9yM3gydTRnc3kwTDhwS1RRN2hxVXlENDZWN2M0cXZ30gGLAkFVX3lxTE1EclZ3eHNuc01NdVVseXlsMEZNcGZXaW8zOWFVSmNTMUpvT3ZPVjN4THJPd3NqOGpLSUowSjVSS3V5WDU1c1pyV2E0bUhFRGVTWUN3ZWx1Rl9Ha3dDNVhKdktXX0ttU3F2NUZsYmRPNXgwWUpFeTV0emJ2anh4bmxLNVRSazF0VFJ3bXFOVk5QUDk0S0c2Uy1vQUhZQ1VGOFNickVqQXJYRDQwU0tzaG5UbkF6MEh5RnhpY3VFOWVxbzhCc1lQVmF1eVJ1OEVKdkRSUURsMEczTkI3bzdTYURicG5BeGFTdGJzS2pOWkpkVG1EZllzT1pXRDF1X0tHSFZta1RMTllGa3hDZw?oc=5" target="_blank" rel="noopener">PI Industries shares crash 15% to hit 52-week low as BofA downgrades stock, 360 ONE flags Axeev pricing...</a></div><div class="why"><span class="src">Moneycontrol &middot; </span><a href="https://news.google.com/rss/articles/CBMikwJBVV95cUxNQnRmeTlrdE5wWlJMTmY2dG5QcVlNbVRodzhWOEJka25Wc3QwNmZrWjQycGxadkR6YTA4enhLZ0pkeFQ5bkpUZ2dld1g5TW5WWXJ5UnpDMkhCeVhwZi10aGZveDJIZWNHWWhUai0ySXJwclZXcE1RQlR6SjhJMVRiQWlQQVpWa0REWmRFbGVBa1BtelhWRjRYWnd2ZC1KX1NicFdEV3V1UEh2TUdUY01jOXdma0xPcVk0LWljVnN2cjN5TFA3ZWdqaXNNTlVkYVNQN2hCS1c0alZDajlKa1dIWmV0dWVLYWpFaHNlT0VBbjROX0x6RVRPSXNSMVN1eG9VYS1sVC1JTy11U3I2ejloNTBFVdIBmAJBVV95cUxPY2Q3cEJ6MTVFc3FZeG96UlA2M2RwWF9aWHBOYm9fVloyTm1yQkJQdHVERVI4VG1mcmNVNEVHTTF3ejE0dVVHekFhRHVzbkpoUUpfVmxCS25jN3Zvb1BHWjZSMzBEbG54bE5UbHdIR00xOXlGdWcwSWFOdEwwbnJhYjM1QlJ3NVcweUx4akItWmc4TWxPZkFGeVlKMHljeFduRjZ0dUdnOVRjeE1JUGxtbU41aDk2UDBZRS1ZOENsSzlFNDh2aGFScDhnZlA4R0lHdTBscmFpb21uU2lic0pqN1lvdEcyZG1kNzZOcjM4aHNKWHNPWEo4b0dZekJkdnlpUi1zTXBOd2k4NzUxdWNYdjg1MU9MSDhN?oc=5" target="_blank" rel="noopener">Why are midcap, smallcap stocks falling today? PI Industries, Kalyan Jewellers, Karur Vysya Bank and HFCL...</a></div><div class="why"><span class="src">Economic Times &middot; </span><a href="https://news.google.com/rss/articles/CBMi6AFBVV95cUxPYzA2X0lrYmw1OW5DSUxuTGNVYmFfU3ptQnhva3g3NW84cU1Cd2JaWFhtTElidWQySy1Tdmg0WVVVUHE3QVBqMkhQNzZPYTJoWW5rQTNhbHJ5VzRNYWpaMXo3RnNXYXM0SVpqZzJtODNnb3dVNHRqdzZXQjJ0VzN1UWxyU0N5Z1EtdjZUbjlYU3h6U0ZJNV9KS2tsQWRJR0t3a1VUbFdza1VMcUpiSnY2bjMycVpleVVNU1QzY0Rldm50U2x6UVJrSjFHWjd0ZGdYTVVmUWZNdWE1ZXBqaEFDVjYtc1V3TDNa0gHuAUFVX3lxTE1qaUd6RVlldUxZNm52ZXNPR3NEQnB0V1ZiMjJ3a0ZzQU5CV2hnTlhHOXFkbTB2cktjYlFkRUNQUHdMMkc3MGkwUVo4Z3FvdTFfYU5NaG04RFlaN3ZiVGktS0NmcDVyTllPenQ3SUg3TEZfeG9YTDNDRXA5Q1JaWnUwYUtnc0xUYnpCOEVtZU9aZnV0aGRjREhSVnNEcmFjTWU1Y3Vja2hBSy1pck44dE1ZcGVTUXJvLXFsUW5GaXRaNW8tYlFKXzd2cGI0bkoybGpwVk1HczgwZlZVbmk1SzlnMTJPcUVVYkJ2MWFQbWc?oc=5" target="_blank" rel="noopener">BofA downgrades PI Industries to ‘Underperform’, cuts target price by 37%. Here’s why</a></div></td></tr></tbody>
+</table></div>
+<footer>
+  Session of Friday, 11 December 2026, measured against the previous close.
+  Generated 11 Dec, 22:34 IST from NSE's security-wise bhavcopy.
+  Change is measured on <code>CLOSE_PRICE</code>, the settled closing price NSE carries
+  forward as the next session's <code>PREV_CLOSE</code>, not the last traded price.
+  Delivery percentage is the share of traded volume taken to demat rather than squared off intraday.
+</footer>
+</div>
+<script>
+  // Each session is its own page, so switching days is a plain navigation.
+  document.getElementById("day").addEventListener("change", function (event) {
+    window.location.href = event.target.value;
+  });
+</script>
+</body>
+</html>
