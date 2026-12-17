@@ -1,7 +1,7 @@
 {
   "trade_date": "2026-12-16",
   "threshold_percent": 4.0,
-  "generated_at": "2026-12-16T18:21:28+05:30",
+  "generated_at": "2026-12-17T13:13:26+05:30",
   "stats": {
     "scanned": 741,
     "flagged": 30,
@@ -21,7 +21,7 @@
       "raw_pct_change": 19.99,
       "corporate_action": null,
       "why": {
-        "headline": "Agreement, reported by Mint",
+        "headline": "Agreement, reported by CNBC TV18",
         "confidence": "high",
         "evidence": [
           {
@@ -48,16 +48,23 @@
           {
             "tier": "news",
             "kind": "operations",
-            "detail": "India: Jai Balaji Industries plans INR 10,000-crore integrated steel plant in Maharashtra",
-            "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNWWwwRGJKcFJQS2diRk5hR085dmhJTDc4b1VfWXljdEM3amY0emF5RkRhcUNqT1M4bFBMLWRhXy1QMmxxM3BIYjBlX2wwZmE2U2JibzA0SDlOMzViRjZrd05CZFRDUTV3eGRMTl81Y0hiTm1TcTFBOEJXZWR4RnBQbUV6dUJaeGRoMTBvRUdnMU54bHhsdE1Ta3R5bWtKVmF0TlNuTDZhYVBySWt1eF9vY3ZEVnFSb25hLTlpVVR3aDNsV3VvT1RuZldYWmRONE0?oc=5",
+            "detail": "Jai Balaji Industries signs \u20b910,000 crore MoU for new steel plant in Maharashtra",
+            "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPaVNaT3NDSkpIYnFqY056VHg1bVQ4azVBa2lnXzM1UEg2cU4yN1gwLUl2NU03bEEyNmpubWhIazY4cDZQa2FTdDhBTGZ0LTh5WlVfVTlMVmdVeURKLWJKV3YyWVMzdm8xQlZsa3p2Mzd2bThyNk5ON3NNTzNMaHhHMnlDcGkxbVM2S01tUFVnOTQxZFZ0QVFIX2thRk1KbUhxdFJPNjBKeWNtRTBSX1ROLWJwQ1ZVSDQ1UzV2VGVrWHVOSEQxMFl4N2htWS12bk5kQ2Vr0gHYAUFVX3lxTFA3d1czTVJlTW1NSlhGemJMeEFRejZQUHhVUjgzMC0tSGJlMHQ1empOekp2ZElSNmx6VmJhRWJBb3hISGYxYnJYellNcm9NWVVMbVpKR2RnTVpwUXl5U20tSUFJcmpxN2ZTU0VvbldxUF9DaklCSm9FVXUxRDRzdFFwa1prNVdjVHBlOEdBa0JuLVVSWDRGdXJvUEtkU2w3Q2c2U1VlYS1jM0VfWllpNUQ1cXBFNnNZZWZ2TFQwQ0gyOGRYV1JmVDBTSi1wZGVYQktyYThiT01neQ?oc=5",
+            "source": "CNBC TV18"
+          },
+          {
+            "tier": "news",
+            "kind": "operations",
+            "detail": "Small-cap stock under \u20b9100 Jai Balaji shares gain 31% in 2 days on \u20b910,000 cr Maharashtra steel plant plan; Buy?",
+            "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPRklON2tNLURZZ2hoTVZYX2lwY2xsRlZocUJHM3M4aTZYVm9ielo1enhma3ZWd3pfV0pocnc4bzMzOWZKN190SEhVMEsxdWpseDZuVDBlbHJJVkZGX1VRamhpdE9WZVZTRWZPM1I1U2Q5aFpHYlZtSW8ydUJzV1VQdEFDVXdnNW5zOVZ0b2lEbW1aMFdvdHBZMkpfSE5CT2dWUENYQUVWYTlIOUU3MHk5ZFQ3Y09fMUFDSm5uQ2ZIQldXU3RodmU4SHVESDlZQU9wb2dzbk5Da1V0VWVCUllibERiVUttTzVGUVc4VVozeXZfXzVJS2VoQmNZUUdQemszakQ1MEk4QldGVEtuT2d30gGUAkFVX3lxTE1veGZEeFdsM2VLdTRwUjR1a2QtY01KenhwN2R1SHpPa3VXOGdiZ2hWUDhCM3JUWnVyVGFudE9DSmxNUUhoS1FhcjNQTXFBWHVuZlBhOVkxbC14NmhjZjZfeS1CcHVRQ1Y2NW1mejgtUGtEOG14ZW9oZVVsX0dIYk1VeTdFQW5ZaWZxeFhiejZWMVZESmpTRS0tUDZVNzR4c241RUJKb3ViNjN5S0xnMWFJeVlQaXdtR1FiX2ZEWXFmb0xMU2VuR3BILTlfamEwcGNEXy1yVldSVXh2bC1JZ2lGVnZyd1hOcUpnOTBPaDVSUmpiVEYtNnBvWG91RGtNZGpZNHZ1ajM4WHlNODlWUlFCUWppOA?oc=5",
             "source": "Mint"
           },
           {
             "tier": "news",
             "kind": "operations",
-            "detail": "Jai Balaji Inds jumps 21% on \u20b910K-cr MoU with Maha govt for steel plant",
-            "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPaGZyaW1yVFQ4dlQxcGgyQXBGVXR6MG5hMlpkeEJ6VUhFdWhlUThIU0FPRDZkbGNLbUFOYlZUdE9JakdQZHBjQi1HTmI4U0VrTUVuS21yU3NzVXpsQkpEQXhqcUE2MmdVOHB3d2RJOGhiUXJTWTUzWk5jVjlxd05RcERoOFJGbV9NMzhWNmRSQjMxNjF1VFZXNnlWUTcyMER3TTdpNFZvSFd0cWFCWi13dDc1c1BBV0ZwV3psdVNvVFl5X05NOTRkUkNmYXlVb09DM0HSAdcBQVVfeXFMTXhtUjRIUFZPUkZJaUdSbDhWSElJbGFfRnNMM0pGUjhxNzlZNUk2NVhZdUppd2NlRTlTdEFYMVREVWtzLUFqT2NzRmZXRmFOam9tREtrOGYwbW5iQUU1alJLOGxMd0hWOUVvMGROXzZyWGpwOVhXYjhiNEQwczVyNDY3ZUNIR1NmNG5wSGJ3eE42MW8tclkxY3hSZ1pXVEJVb1BuX2FHakxnYzZJVUtJbXNTa3ZlTkVaZkN5eUFwODJ0X0VyNkl4MFlUZGlrMmJrcVpMWUhWU0E?oc=5",
-            "source": "Business Standard"
+            "detail": "India: Jai Balaji Industries plans INR 10,000-crore integrated steel plant in Maharashtra",
+            "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPdXFfcldVd0lrb24wYmJsaHliSHJpQkRHalR5bzVpTGxpVUtEaFgyVFR2MmlwblcxZ3kxcW1vTFEwbjVhbmczN2Y1TU9qUzByYWR4cGpUZUt6RWNyRHJ1ellScGFfVjVXVkRmMHZIUzlzMHVVWGRaQVNtY1NObUdmZU9VX3l6MmxTS0JkdlA1WjZQY0RVaTlIY3ktQ25xb2dsUXJZSi1SamdKNXVCOXFMLVRhbXRhOGttVkszaDBnbUdvVFR4QURVYWh1eERRQQ?oc=5",
+            "source": "Mint"
           }
         ]
       }
@@ -439,17 +446,9 @@
       "raw_pct_change": -4.58,
       "corporate_action": null,
       "why": {
-        "headline": "Capital Action (Scanx)",
-        "confidence": "low",
-        "evidence": [
-          {
-            "tier": "news",
-            "kind": "capital action",
-            "detail": "Banco Products fixes Sep 12 as record date for FY26 final dividend",
-            "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSlo5ZTQtRXVpSXJHeXl0d0QyUlJUM0JRaXpIbFJtQVRkYmFmQnpBclZNVXpsUWZIbmU0TnpNM3pCQ0dEMzBmTVZCQjBoU3BVcU1CNnV5YWR6WVphMUpmNkhOeDE2enJoVkswc0JkSEtOWFFIZlM4S3Y0ald1N1RiTENhSUNXRTZMNk1iZ2ZfY3NycEFpSzhzY1BCY09lZXA1RnZmcnZCMllGVDNlYmVfSGJFS3lLNjd3YnZtN0pNbFAwd3otVXh4STdR?oc=5",
-            "source": "Scanx"
-          }
-        ]
+        "headline": "No disclosed reason",
+        "confidence": "none",
+        "evidence": []
       }
     },
     {
@@ -557,7 +556,7 @@
       "raw_pct_change": -5.57,
       "corporate_action": null,
       "why": {
-        "headline": "M&A Or Stake, reported by Business Today",
+        "headline": "M&A Or Stake, reported by CNBC TV18",
         "confidence": "high",
         "evidence": [
           {
@@ -566,6 +565,13 @@
             "detail": "Le Travenues Technology Limited has informed the Exchange about Sale of remaining stake in Freshbus Private Limited",
             "url": "https://nsearchives.nseindia.in/corporate/IXIGO_15122026181044_Announcement_Reg_30_Freshbus_15122026.pdf",
             "source": "15 Dec 18:10"
+          },
+          {
+            "tier": "news",
+            "kind": "M&A or stake",
+            "detail": "ixigo-parent Le Travenues Tech shares fall up to 8%, give up gains of Yatra acquisition announcement",
+            "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWFdJemxpUjlPN1ZtcUh2dmpHUTJVUHBiN1BDLUlGSjR5SEx4VHExRm1RWi15cEJZTGwwcDFtdXpaUms4blRJclVoWkRGWERLbXdJRTVpMmJzdjBtMFNFc0EzX0phNTdTYi1nYkIwc1p3VnZiX0QyaXRWY2FlUUx1aVI3VmdUSXdrTFR2YW9BMy1QTkh6dFNGWlY4bE1wZWl0dXUtTUNmQVMzLVY0YWY1RDlmei1QR0JDMlItR3VPTmI1eENkQ0NJSDVYOE1SWXZxU2fSAdIBQVVfeXFMT1hXSXpsaVI5TzdWbXFIdnZqR1EyVVBwYjdQQy1JRko0eUhMeFRxMUZtUVoteXBCWUxsMHAxbXV6WlJrOG5USXJVaFpERlhES213SUU1aTJic3YwbTBTRXNBM19KYTU3U2ItZ2JCMHNad1Z2Yl9EMml0VmNhZVFMdWlSN1ZnVEl3a0xUdmFvQTMtUE5IenRTRlpWOGxNcGVpdHV1LU1DZkFTMy1WNGFmNUQ5ZnotUEdCQzJSLUd1T05iNXhDZENDSUg1WDhNUll2cVNn?oc=5",
+            "source": "CNBC TV18"
           },
           {
             "tier": "news",
