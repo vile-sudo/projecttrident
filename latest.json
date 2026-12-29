@@ -1,7 +1,7 @@
 {
   "trade_date": "2026-12-28",
   "threshold_percent": 4.0,
-  "generated_at": "2026-12-28T17:03:29+05:30",
+  "generated_at": "2026-12-29T14:18:03+05:30",
   "stats": {
     "scanned": 741,
     "flagged": 25,
@@ -79,9 +79,9 @@
           {
             "tier": "news",
             "kind": "M&A or stake",
-            "detail": "Japan's SMBC plans $8 billion acquisition of India's Yes Bank: Report",
-            "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZmoxVUlQb0ZzU19HR0JkMXZ4VUh5Ym1pV0hHMVpsaVZVejdPdTdVbEN1dzBoRWlPLVZKUVVhRTBFNTNWU3lMb1hYZmYyTllTd203OEdJbXI5VlNPWkNJRUhucGxteXBieXJuSVZPeEZJODN6N0tVUEVSS1UwTHVDRm5jMHFIYm4tVENXXzRJRWVJUTJtMTkxNFZCUG9uZXlaWVdLNFdhN1NFOWxnTkZ1Z19jMWUxZzE1WG1YdlpUSWh4Y1l5MWt1akZEVDExb0tLYVhpddIB2gFBVV95cUxQUC1XbEx6WlQ4MW1HV3pUM0xEM19ldDZER0xpZ0MyZVBDOGRBU0phejNkaDlhWFJMdmU4RWN0X2tQZ21SM1NkdF9aUVhtS2V6NjhpRnU3Z2l1M3JyWGY0cWMyUEhpU2tFYnJ3UVNxRG1Ec0NQNmw4T1A4NTJiWER6Nmc3QzIxbnBmdkVfeXM3bll6TzJaYXZ1TE1XUmVyc1RKSmVxWTFEcWgwZ2pYNExpRllreWZKdzFBYzhscmxzNlVfWFpXbGtaOGcwTUI0SlZwS2U3c0tabjR5Zw?oc=5",
-            "source": "Business Standard"
+            "detail": "SMBC eyes over 51% stake in Yes Bank, plans Rs 40,000 crore capital infusion",
+            "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNeWNBa1BGblBfeFlyemdFYzJFbkZFcHlyUUNuN1BkTTE3U19jQkt3Z1dhLVZweU9YUVdHN2hteFBkdzFES0UzUDJGNEVpcVFtR2JCMEJaR1I5dU4yLXB1WnVCWXVCMGxUWmFPVlhsc2FSbEVqRDNBM1JhcTYta1NCa0t3OEtxejFXcUpmeVh3V1NNSDFNNkNGdGtQRFIxTG9QNDg1SG13YTlHdGxWY0RkM3ZibFZMZWlrLWRoUTl2b1kwb0pVZGVsZWRoWG9CeXPSAdQBQVVfeXFMUENaYVJ3bGctT0s3RGJ0cjRNeWc1Sl9mQ2M2Y002d2pnTUtuR2w3amxyNE9PZzQ5YUM1V1ZKX2VSNWI3c21xUVB2UkN5MzFTeS15Q2hwOXZ3eTZiem9tc2EyQU51RHhhbnhuLXRlenRMcC04RUhDbmp1Z3VWbDhib1RtVnE4c1RmUWpDSEpKVk9hTlhFX3dla01fRmxYdXI5S1Z3UHdwVkVPdGQwZGRXUV9OczVFR1dsNXFTSXhaMzh5enVSTWdQbkpFRUs5alFCQ0xoaHo?oc=5",
+            "source": "Economic Times"
           }
         ]
       }
@@ -128,7 +128,7 @@
       "raw_pct_change": 5.75,
       "corporate_action": null,
       "why": {
-        "headline": "Press Release disclosed to the exchange",
+        "headline": "Explainer, reported by Business Today",
         "confidence": "high",
         "evidence": [
           {
@@ -137,6 +137,13 @@
             "detail": "Tejas Networks Limited has informed the Exchange regarding a press release dated December 28, 2026, titled \"Tejas Networks and Pratap Technocrats (PTPL) partner to deliver three BharatNet Phase III router packages.\".",
             "url": "https://nsearchives.nseindia.in/corporate/TEJAS2000_28122026150842_Tejas_Networks_and_Pratap_Technocrats__PTPL_.pdf",
             "source": "28 Dec 15:09"
+          },
+          {
+            "tier": "news",
+            "kind": "explainer",
+            "detail": "Tejas Networks shares jump 7% in fag-end trade; what's driving the upmove in Tata Group-backed stock?",
+            "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOeDhqb1JVMzBLUVBfZDIzZWtncHZ6RTk2cldyMHVTcDZTRUd1RmxTQ3Naa2tvYzc2bFNBZHJBdUZsYXo4X1o5MGRvU2pvd3FPNG5nZXFvQ1ZvRGNLYlB2SlZyaGlJUXFTWUZrUVJvcUZPLVl1WUROTDkwREJQeWhDb1JDWTJyLWdEMmFXUkxTMkhtZHlQN1lDRGxyYkxpOUhNZXd6TGUwNlZ4cEU3dFJQaDZzYnB3Q2lJOXcxX3JKWDRjeTl2SVM5SVg0TkJIc2JCRHBJYVAwLWlNS1RXRmxrSU5JQkhPZzdKMkhyMjZBdlpZRkVickZ3Y9IB_gFBVV95cUxNVWtUUG1rXzlReXRDZF9rOTFIRmRiSWo0R05ra2lfNEctdzFvaUdsUWF5ZkE1Y2VuVUxIUnpyY0lGTnAzb0dkX2R5azVwRldZYURiSUdLM2Y5T0R2U3pCMmpnS1NxQlJJbkdLbDQ0aUI3Y1NzbVQ0NU5JY3Q2ZFRPV0lrZ0NKU1FPZ1YxUkFGQ3Jna0t4dXhlOUpLNG9lRm8wanpiY05hQU02SzdaYmZ6RjZtYlFSa0RlUURDelZkT0JUdFNGVmxRWlhuSnU1ODE2VjdqQWkzRWVNZS1aRWRrVTQ4LXNoWFA5VUxLWkoxd21pODlMZkE4OXppTjFnQQ?oc=5",
+            "source": "Business Today"
           }
         ]
       }
@@ -152,9 +159,17 @@
       "raw_pct_change": 5.03,
       "corporate_action": null,
       "why": {
-        "headline": "No disclosed reason",
-        "confidence": "none",
-        "evidence": []
+        "headline": "Management Change (Economic Times)",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "tier": "news",
+            "kind": "management change",
+            "detail": "Weekly CFO churn: Hyundai, Scimplify, Bharat Biotech appoint new CFOs; Endurance CFO to exit",
+            "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOelFjZXY3MGMxc1g1OGk3ME9yMnhXSkpoREdtX2hacWhmWGtkSUJUVlR0QmFWYjJfZWZNN1RkM1BPTXJCX0c0d014bW5CZlktVzB4NlRsNEJzaUJ6MWNEYkJoUllEMzU3eG9zWjhBa0U4ME5UN01PZG1JM2VzSjUtNTEyZ3BXWEhSb1VIOG95dGtNX2FjU0ZZSXFQaGxyekhlN3dPMDFWU09WeGk0RlJJd2ViSWtUVzI3ZzNwaGZkajd0cWwxWXRnZzd5MTRPN0JFSlFHOTJPMjQ3RFBNU0hCd3J0ckpDcnJVSkduWWtvQW3SAfABQVVfeXFMTnpRY2V2NzBjMXNYNThpNzBPcjJ4V0pKaERHbV9oWnFoZlhrZElCVFZUdEJhVmIyX2VmTTdUZDNQT01yQl9HNHdNeG1uQmZZLVcweDZUbDRCc2lCejFjRGJCaFJZRDM1N3hvc1o4QWtFODBOVDdNT2RtSTNlc0o1LTUxMmdwV1hIUm9VSDhveXRrTV9hY1NGWUlxUGhscnpIZTd3TzAxVlNPVnhpNEZSSXdlYklrVFcyN2czcGhmZGo3dHFsMVl0Z2c3eTE0TzdCRUpRRzkyTzI0N0RQTVNIQndydHJKQ3JyVUpHbllrb0Ft?oc=5",
+            "source": "Economic Times"
+          }
+        ]
       }
     },
     {
@@ -249,9 +264,9 @@
           {
             "tier": "news",
             "kind": "order win",
-            "detail": "Olectra Greentech shares surge over 8% after bagging \u20b9800 cr order win - Buy, sell, or hold? Key levels for investors",
-            "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOeU5EQ2thYk9fQzVXdTRxX1dfTVlUYi10VUFQc2dlRzlnRmRrSFhwc2x4anp1WVZOVXZXN0JSMFlkM2c3UDhoRWFaN2FsTkQtTEFNbmVkMl95bTFIdG1IM19pWEt2dUlUX3pCbG52eTVXQ0dhLWowb1pJVWlVQV94WDVlemxvb21tZkRUUzRTVTQ3UVBwbFBBOElwNTVfY2R0ZWRhVHFSblJEYU14Wl9HSGF4TEJEZnJGdlEwU1JRNmo2Qkg0WmRtVUJqeF8yMDdaazRtRlNjUHdUZmg0UEE5WmFfLU5KaHBtMEh3TVE5ZHFKWUo1M1dwR1pVcjFaSmx1V3FZaE03UjUyODNpOEthOTlDdVFzVWtq0gGeAkFVX3lxTE9SaGpEMmtoVm1nRWhFdDNMVWJEdE9iWG5HeVFNT2h0eVd3dFRSZjM5T1pJTXNmV0JsTE1weHNmNzhOcUZnekZzVFpOZEF6azY3cGwtNVYtNmd0N1h2QVB4UHIycmo2akFJTzFhUTM1X0h3eUo4UzZJcHlNZG1DMHBvTmw2MktpR0NzNXJJMjdycW95Zlh5NGFYSHJOUjdJN00yT3Boa25CMkZkT0gweGhKUzNIZF9DOWZKWG5fQW9zMDdzWFZUQmY0aUx3d281QTFKS0JvbUo4bVFEQy1BaXlfWUp2T0dtdUZkemdSazdxNEo3aHdmSW5Tc0xnVVpaMVd6aWFOTTM0aHlnMkkzTmEwQTM2bC1OZ2NJanpna1E?oc=5",
-            "source": "Mint"
+            "detail": "Olectra Greentech bags \u20b9800 crore order to supply 700 electric buses to BMTC",
+            "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNNHk5VFVUYzBYcVctUW9KMThXQVpIUzBzWkR2U0t5Z0xEMi1reExCZ1NCaUExQ24za24xaGZLckhRM3pocnIxeDVHR3FzMUQ5Z1lUR0taR3JqbFQyVlh2cmlHVHZSUHdIaUhaSkViZ2xzOVd5TkZLYnF5X05fM0ZwN2tqYXNrNU5VOVdaTXdLeXFUSTRfcGhyNDVtOF9XZW16Rm9XM2c3RS1WNFNLTTJzVWxWajI3MzlobXQzalZjY0dTZEw3MEpHLXhlT3RJOWFQRFpDMW9TYmVLbzZMc01kMzhnemJPS25oaEFPWGJn0gHzAUFVX3lxTE9UYW5fbGZTYk9sM09rZGFZbTM1Zk5RM1hwcEhmeDVYTENXWHV1MEQ1V0V0WkMySnhtOXNyY1hvYWJnUWpQdkVjc3V6ZzVST0Y3Ym51dlFuNmlxNnFGUUh4N0pSZkxoYzVRckV3eVA2dklwRHphSDlDem83WnZGaDVqWEhEYjlzU3RLN1A0REg4NU83M1BqTEp2TV9mbzd5amQxd3E2R2JZT1gwQTN1a0VGdjhBR3NwWXgxQS1OcWpWamp6aTJIMVYtRzVTX2NSOWpITjhyN3pvVXdCQXRCX1hHS0ZmUjZMSHFqdGZIcUpBVjNyaw?oc=5",
+            "source": "CNBC TV18"
           }
         ]
       }
@@ -315,9 +330,17 @@
       "raw_pct_change": 4.12,
       "corporate_action": null,
       "why": {
-        "headline": "No disclosed reason",
-        "confidence": "none",
-        "evidence": []
+        "headline": "Order Win (Business Upturn)",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "tier": "news",
+            "kind": "order win",
+            "detail": "Uno Minda receives tax order with demand for Rs. 1.35 crore",
+            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRHJTcmVLYmthRWJxSWl5RWc4ME5CUjlUdWlNS2FBZzh1b1BYck8xZ09kZ2RSZG9Idm5XdC1DelJNNDhJdmJTMmNIT09ucFI1ak8wVUIxZkYzTXMxY0xOd1BpLVM4OURPdzFjaURRd1d5WDI3enp5OUs0WmcxSzlkOXA2R05SSzlzdUlCUXFFdGk3VkE1bGZYYVRHMA?oc=5",
+            "source": "Business Upturn"
+          }
+        ]
       }
     },
     {
@@ -443,15 +466,15 @@
       "raw_pct_change": -4.66,
       "corporate_action": null,
       "why": {
-        "headline": "Results (Scanx)",
-        "confidence": "low",
+        "headline": "Results (NDTV Profit)",
+        "confidence": "medium",
         "evidence": [
           {
             "tier": "news",
             "kind": "results",
-            "detail": "Bosch resubmits Q2FY27 results for machine readability; no change in figures",
-            "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTUFSQTR4UHhHaVJzOTVKdjNGT1JhbFdFSmJGaXRVYU52Y196Y0tCcnZpTEE3YURLQlh6OWJsbVJFNG5TejdIOEtEOEdQaW00bWo5NmN5Vzg0dEE5NTdzUXh0bTh5V1gtd1FrQTlwNnlka1FXZl9PUXl5NWszeGJ2NGh6TF93MDRETzFnT1VYZUk5NmliUnROb2h4U29TSmxJd3BJQzZVTGdpN1VuNEx0Q185R3A?oc=5",
-            "source": "Scanx"
+            "detail": "Buy, Sell Or Hold: Shriram Finance, Nalco, Bosch, Jio Platforms, Cyient DLM And Carlsberg \u2014 Ask Profit",
+            "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQOHM2RmJnOUlsSDI4eG9ZUmlKdll1S0RyU1F4SXk4dHRFZXhaMncyNmdxSTFtalYxdTBMN1NuMlA0c0d3d3NnYWtQQ0lrMjJDcDFRRkI3OVk4ajRYdU1YTDNHeTZWT1E3eUtTODYteWNDa0k4M21LcTJaSEJ3Ynl1dm1qVU9QNHlZemhVT0xabkY1Z0lJaUE2RFpBOGx2dlFWVTE1ZDdVRXJ4OXEyWVpYRkUyUHJBQnBWb2RhS0ZqTFlzMEZfTHFSTXk4QXBWZFB6LXMtatIB3AFBVV95cUxOZ0JVSGlCNGlIamdkLXNISkN4cFBLdnhjY1Z6bFJTbU5RY2d5TllpTkpJaUd1cktEdTlkcmpVWE80a1NvWmVBSlVJYWdiZGx4Y2hsS3ZiRHExcTh2dzBBalpoNkRMTzVib1Z1Yzdsd2trNGtNNGs1VzREek9HQUhqVU5tQWk0dnRHLWJERWl2M1h2Y3dJQ2hPY3F6Rnd5cUVsakk3WTA2d09CT3FDSU9qclUza2lIcjZwNjV3WjJhX3VOV1RpbTk1UUx2OGdLaTdSTkxNV1pEb0VId2RB?oc=5",
+            "source": "NDTV Profit"
           }
         ]
       }
@@ -467,15 +490,15 @@
       "raw_pct_change": -5.03,
       "corporate_action": null,
       "why": {
-        "headline": "Results (Economic Times)",
+        "headline": "Results (Mint)",
         "confidence": "medium",
         "evidence": [
           {
             "tier": "news",
-            "kind": "results",
-            "detail": "Cyient DLM shares hit 20% lower circuit after firm cuts margin, revenue guidance for FY27",
-            "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPVlh2ZUxKOF9FcmVBUDBMRG9mNEhMQ1VoZDQxaF9wcjFVY1BvbGlKazBHOVROQVUwVmhBaFYzSnZEblZZM01MamZPY241U3Q1UXU0OVM5TWxNbU9FLThxMzhPY3Mwd2hIT09pMDFhVTBSMlMtczJiYzBJUEFrc0V5bXQxOGxFM1kwVVRLUlhEaS1YcUJxbDdiTjI5MzVzaVR3Mk9CdGwzTmFZR2pWNDlVVHJmTDczTXJ4bWo1cGJOVzQ4bVhacGN0NUc2dnA4ZUxaRy1BNV9iaUdXY09VdjZOMDZVNVVaMEVMWkNyaldxLXpSU2vSAfgBQVVfeXFMTnNKN0lvcVFZenR3OFlveXBoWkVUVjhpQktfek52dmFEUW5sT1dWdWhvaDljbUtOaWIwUkhZNVFrZ29qTVkxbUhzWDZKcjJZZ3Z0NVVrUVdzV1dDQWV3VXFSa040NkRucHY2NnFuZlZqUWpMWXo0NG1XVjJESzlKVkU3RE9PTTlqcEE3ZkNwOGcwV3FEQnNuSUlNLWtjZUFwOTRmVUprMFFxZXpqMWF1ODdfODh4LXFNYkV5ZDV6YzVrNEN4Wm10dEdWVGVvcXJzanVORGJNeGR4Q3FuYkV5dG9uc2U0VXV3UTFfMUZnZTdDSU12dmxCcm8?oc=5",
-            "source": "Economic Times"
+            "kind": "explainer",
+            "detail": "Cyient DLM share price falls for 2nd day, hits 20% lower circuit; why is defence company's stock falling today?",
+            "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOZjU2R3V0d2llZDJ4MXNTSlZRYkwzYVJtcGFNM3YwandqM0xZaVBZOWpJUXYtRkRUV0JWZUp1cU4xdE5oelR1cXRRTG9FbWJzb3l0di1OaXI5Zk5SVTdSRWYwQnpkdXpKQktWeVYwOGVWZ3VQQXB0djRMUkI1N2VaMmJ6enRkMmxPSjlqUFdETFhoc3dNcGxVUEpvRW9kZHNTaUJfWXVqWFA1bHlCUDJZS25rUTlXdnZFZ2prbDN4cXc4bVA1aC1JV2RQRTdsdjBrWlhNbVRiQnBicXhXSFVFTlRRbUJOck1GTEtOYUlVX3c4cWw2c3hIcEJDZ1IyZEVZc3MtV3dRRdIBjAJBVV95cUxPZHZ5X0RpazF3ZXpLVDFiUldFaUc2cDM0Y1RuTmZBcm9SUkZ3S2lXRUR3eEtBRmlOTVJPQnFRNml4MlRJY0pXQ0ZuX0UyWXhlZTJTRXhISzktMjVRSFF3VWtFY1VvWFFwdGRMNXJIeDVZZmp5NE9fQ1hOT3FpdDVGZ2F5Q3JhWkxsc1AwVFk3WTJuYzBoMmd6RkVnNnBlUmlMTjZIUWJtWWdWWXBIdVBtTHZIblZMSUdmWGJfelBVeEVObVJnbTVTeVJZa1dfSE52eHJXbjgySUZnRzJldndFQUEwQmUtTkRHVWpmb0wtRHpUYTYzU3BjSEduNG55dkhwYzVLM01iNmVJbG5l?oc=5",
+            "source": "Mint"
           },
           {
             "tier": "news",
@@ -487,9 +510,9 @@
           {
             "tier": "news",
             "kind": "explainer",
-            "detail": "Cyient DLM share price falls for 2nd day, hits 20% lower circuit; why is defence company's stock falling today?",
-            "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOZjU2R3V0d2llZDJ4MXNTSlZRYkwzYVJtcGFNM3YwandqM0xZaVBZOWpJUXYtRkRUV0JWZUp1cU4xdE5oelR1cXRRTG9FbWJzb3l0di1OaXI5Zk5SVTdSRWYwQnpkdXpKQktWeVYwOGVWZ3VQQXB0djRMUkI1N2VaMmJ6enRkMmxPSjlqUFdETFhoc3dNcGxVUEpvRW9kZHNTaUJfWXVqWFA1bHlCUDJZS25rUTlXdnZFZ2prbDN4cXc4bVA1aC1JV2RQRTdsdjBrWlhNbVRiQnBicXhXSFVFTlRRbUJOck1GTEtOYUlVX3c4cWw2c3hIcEJDZ1IyZEVZc3MtV3dRRdIBjAJBVV95cUxPZHZ5X0RpazF3ZXpLVDFiUldFaUc2cDM0Y1RuTmZBcm9SUkZ3S2lXRUR3eEtBRmlOTVJPQnFRNml4MlRJY0pXQ0ZuX0UyWXhlZTJTRXhISzktMjVRSFF3VWtFY1VvWFFwdGRMNXJIeDVZZmp5NE9fQ1hOT3FpdDVGZ2F5Q3JhWkxsc1AwVFk3WTJuYzBoMmd6RkVnNnBlUmlMTjZIUWJtWWdWWXBIdVBtTHZIblZMSUdmWGJfelBVeEVObVJnbTVTeVJZa1dfSE52eHJXbjgySUZnRzJldndFQUEwQmUtTkRHVWpmb0wtRHpUYTYzU3BjSEduNG55dkhwYzVLM01iNmVJbG5l?oc=5",
-            "source": "Mint"
+            "detail": "Cyient DLM share price plunges 35% in 2 days, hits 5-month low; here's why",
+            "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPQ3F0dUhYdmRFWXpsNjR6ajJrbFZvcUFUWFF6Snc3d0dUeDE5RTJlME50WE5fUFVUMktQeEFaVi1FUWM2MExNazgtSWROZnVxWUpqTEFXTUd0SnlTZVllT3VPZ2s0V2tSOGRQT0kxWGNBejhnRzFkbXBQY19UVlN3T0xLR1E2WWhVMVdITXVsR055TDFIWFUxN2l4XzNEVjBlajlPU3JHUjdzUHBzREVBOWpka3FDdGkwQzNkeVZJRl9GaENDMUttSGxqeHNxTXAycVpfedIB2gFBVV95cUxNWGlBMVl4cVB5V3ZiNTBYU0ZFOUdQRi1LenBkQ2o4YWVLczFHV0o1Z2J1ZWhTVlVZN3JUQnVSeVc0RnZzNE1ldUNvUmxWdkJLOTlIblNPeVkzSkN6akRMazRqUlFpekREZVo5NWZoeElXdTdJWUs2djVMMHVWZjVXTXdaOFUyaGlrbDZlNm9EWndCRVp5MHpfbHJYeXhGVGttS1NiX3JqYnV3LUpOcTY1S0dvSWVyN1dXaXhqTDRNd01oOEVuVGRxeVNTdlVuZTUwcHJWZk11aW5kZw?oc=5",
+            "source": "Business Standard"
           }
         ]
       }
