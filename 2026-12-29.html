@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trident &middot; 2026-12-29</title>
+<style>
+:root {
+  color-scheme: light dark;
+  --bg: #f6f7f9;
+  --panel: #ffffff;
+  --border: #e3e6ea;
+  --ink: #14181d;
+  --muted: #667085;
+  --up: #0f7b45;
+  --up-bg: #e8f5ee;
+  --down: #c0342b;
+  --down-bg: #fdecea;
+  --accent: #2b5cd9;
+  --mark-a: #7ee0d3;
+  --mark-b: #3fb3a6;
+  --mark-ink: #0b3b36;
+  --highlight: #b0641c;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0f1216;
+    --panel: #171b21;
+    --border: #262c35;
+    --ink: #e8ebef;
+    --muted: #949eab;
+    --up: #4ade80;
+    --up-bg: #12301f;
+    --down: #f87171;
+    --down-bg: #351a19;
+    --accent: #7ea2ff;
+    --mark-a: #86e6d8;
+    --mark-b: #3aa99d;
+    --mark-ink: #08302c;
+    --highlight: #e0a45c;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 15px/1.5 ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  -webkit-text-size-adjust: 100%;
+}
+.wrap { max-width: 960px; margin: 0 auto; padding: 20px 16px 56px; }
+header { margin-bottom: 18px; }
+.brand { display: flex; align-items: center; gap: 14px; }
+/* Without this the text column keeps its intrinsic width and overflows. */
+.brand > div:last-child { min-width: 0; }
+.mark {
+  flex: 0 0 auto;
+  width: 52px; height: 52px;
+  border-radius: 14px;
+  background: linear-gradient(155deg, var(--mark-a), var(--mark-b));
+  color: var(--mark-ink);
+  display: grid; place-items: center;
+  box-shadow: 0 1px 2px rgba(0,0,0,.18);
+}
+.mark svg { width: 40px; height: 40px; display: block; }
+h1 {
+  font-size: 34px; font-weight: 800; margin: 0;
+  letter-spacing: -0.025em; line-height: 1.05;
+}
+.tagline { margin: 3px 0 0; font-size: 14px; color: var(--muted); }
+.tagline em { font-style: normal; color: var(--highlight); }
+.daybar {
+  display: flex; align-items: center; flex-wrap: wrap; gap: 8px 12px;
+  margin-top: 16px;
+}
+.daybar .label {
+  color: var(--muted); font-size: 11px; font-weight: 600;
+  text-transform: uppercase; letter-spacing: 0.09em;
+}
+.picker { position: relative; display: inline-flex; }
+.picker select {
+  appearance: none; -webkit-appearance: none;
+  font: inherit; font-weight: 700; font-size: 15px;
+  color: var(--ink); background: var(--panel);
+  border: 1.5px solid var(--mark-b); border-radius: 999px;
+  padding: 8px 38px 8px 16px;
+  cursor: pointer; max-width: 100%;
+}
+.picker select:focus-visible { outline: 2px solid var(--mark-b); outline-offset: 2px; }
+.picker svg {
+  position: absolute; right: 14px; top: 50%; transform: translateY(-50%);
+  width: 13px; height: 13px; pointer-events: none; color: var(--muted);
+}
+.updated { color: var(--muted); font-size: 13px; }
+.sub { color: var(--muted); font-size: 13px; margin-top: 12px; }
+@media (max-width: 480px) {
+  h1 { font-size: 28px; }
+  .mark { width: 44px; height: 44px; border-radius: 12px; }
+  .mark svg { width: 34px; height: 34px; }
+  .tagline { font-size: 13px; }
+}
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 10px; margin: 18px 0 22px; }
+.card { background: var(--panel); border: 1px solid var(--border); border-radius: 10px; padding: 12px 14px; }
+.card .n { font-size: 22px; font-weight: 620; font-variant-numeric: tabular-nums; }
+.card .l { color: var(--muted); font-size: 12px; text-transform: uppercase; letter-spacing: 0.04em; margin-top: 2px; }
+.card.up .n { color: var(--up); }
+.card.down .n { color: var(--down); }
+h2 { font-size: 14px; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); margin: 26px 0 10px; }
+.panel { background: var(--panel); border: 1px solid var(--border); border-radius: 10px; overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; }
+th, td { padding: 10px 12px; text-align: right; white-space: nowrap; }
+th { color: var(--muted); font-weight: 500; font-size: 12px; text-transform: uppercase; letter-spacing: 0.04em; border-bottom: 1px solid var(--border); }
+th:first-child, td:first-child { text-align: left; }
+tbody tr + tr td { border-top: 1px solid var(--border); }
+td.sym { font-weight: 600; }
+td.num { font-variant-numeric: tabular-nums; }
+.chg { display: inline-block; padding: 2px 8px; border-radius: 999px; font-variant-numeric: tabular-nums; font-weight: 600; }
+.chg.up { color: var(--up); background: var(--up-bg); }
+.chg.down { color: var(--down); background: var(--down-bg); }
+.bar { height: 4px; border-radius: 2px; background: var(--border); overflow: hidden; min-width: 44px; }
+.bar > i { display: block; height: 100%; }
+.bar.up > i { background: var(--up); }
+.bar.down > i { background: var(--down); }
+.why { margin-top: 6px; font-size: 13px; color: var(--muted); white-space: normal; }
+.tag {
+  display: inline-block; font-size: 11px; font-weight: 700; letter-spacing: .04em;
+  text-transform: uppercase; padding: 2px 7px; border-radius: 5px; margin-right: 7px;
+  vertical-align: 1px;
+}
+.tag.high { color: var(--up); background: var(--up-bg); }
+.tag.medium { color: var(--highlight); background: color-mix(in srgb, var(--highlight) 14%, transparent); }
+.tag.low { color: var(--muted); background: var(--border); }
+.tag.mechanical { color: var(--muted); background: var(--border); }
+.tag.none { color: var(--muted); background: transparent; border: 1px solid var(--border); }
+.why a { color: var(--accent); text-decoration: none; }
+.why a:hover { text-decoration: underline; }
+.why .src { opacity: .75; }
+td.reason { white-space: normal; min-width: 240px; text-align: left; }
+.raw { font-size: 12px; color: var(--muted); }
+.empty { padding: 28px; text-align: center; color: var(--muted); }
+footer { margin-top: 28px; color: var(--muted); font-size: 12px; line-height: 1.7; }
+footer code { background: var(--panel); border: 1px solid var(--border); border-radius: 4px; padding: 1px 5px; }
+@media (max-width: 560px) {
+  .hide-sm { display: none; }
+  .wrap { padding: 16px 12px 40px; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="brand">
+    <div class="mark"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+  <g fill="currentColor">
+    <path d="M32 2l4.2 16h-8.4z"/>
+    <path d="M17.5 4l3.4 11h-6.8z"/>
+    <path d="M46.5 4l3.4 11h-6.8z"/>
+  </g>
+  <g fill="none" stroke="currentColor" stroke-width="4.2" stroke-linecap="round">
+    <path d="M32 26V17"/>
+    <path d="M32 26c-11.5 0-14.5-4-14.5-11.5"/>
+    <path d="M32 26c11.5 0 14.5-4 14.5-11.5"/>
+    <path d="M32 26v30"/>
+    <path d="M23.5 42h17"/>
+  </g>
+</svg></div>
+    <div>
+      <h1>Trident</h1>
+      <p class="tagline">Closing moves of 4% or more,
+      <em>and the delivery behind them</em></p>
+    </div>
+  </div>
+  <div class="daybar">
+    <span class="label">Market day</span>
+    <span class="picker">
+      <select id="day" aria-label="Choose a market day"><option value="2026-12-29.html" selected>Tuesday, 29 December 2026</option><option value="2026-12-28.html">Monday, 28 December 2026</option><option value="2026-12-24.html">Thursday, 24 December 2026</option><option value="2026-12-23.html">Wednesday, 23 December 2026</option><option value="2026-12-22.html">Tuesday, 22 December 2026</option><option value="2026-12-21.html">Monday, 21 December 2026</option><option value="2026-12-18.html">Friday, 18 December 2026</option><option value="2026-12-17.html">Thursday, 17 December 2026</option><option value="2026-12-16.html">Wednesday, 16 December 2026</option><option value="2026-12-15.html">Tuesday, 15 December 2026</option><option value="2026-12-14.html">Monday, 14 December 2026</option><option value="2026-12-11.html">Friday, 11 December 2026</option><option value="2026-12-10.html">Thursday, 10 December 2026</option><option value="2026-12-09.html">Wednesday, 9 December 2026</option><option value="2026-12-08.html">Tuesday, 8 December 2026</option><option value="2026-12-07.html">Monday, 7 December 2026</option><option value="2026-12-04.html">Friday, 4 December 2026</option><option value="2026-12-03.html">Thursday, 3 December 2026</option><option value="2026-12-02.html">Wednesday, 2 December 2026</option><option value="2026-12-01.html">Tuesday, 1 December 2026</option><option value="2026-11-30.html">Monday, 30 November 2026</option><option value="2026-11-27.html">Friday, 27 November 2026</option><option value="2026-11-26.html">Thursday, 26 November 2026</option><option value="2026-11-25.html">Wednesday, 25 November 2026</option><option value="2026-11-23.html">Monday, 23 November 2026</option><option value="2026-11-20.html">Friday, 20 November 2026</option><option value="2026-11-19.html">Thursday, 19 November 2026</option><option value="2026-11-18.html">Wednesday, 18 November 2026</option><option value="2026-11-17.html">Tuesday, 17 November 2026</option><option value="2026-11-16.html">Monday, 16 November 2026</option><option value="2026-11-13.html">Friday, 13 November 2026</option><option value="2026-11-12.html">Thursday, 12 November 2026</option><option value="2026-11-11.html">Wednesday, 11 November 2026</option><option value="2026-11-09.html">Monday, 9 November 2026</option><option value="2026-11-06.html">Friday, 6 November 2026</option><option value="2026-11-05.html">Thursday, 5 November 2026</option><option value="2026-11-04.html">Wednesday, 4 November 2026</option><option value="2026-11-03.html">Tuesday, 3 November 2026</option><option value="2026-11-02.html">Monday, 2 November 2026</option><option value="2026-10-30.html">Friday, 30 October 2026</option><option value="2026-10-29.html">Thursday, 29 October 2026</option><option value="2026-10-28.html">Wednesday, 28 October 2026</option><option value="2026-10-27.html">Tuesday, 27 October 2026</option><option value="2026-10-26.html">Monday, 26 October 2026</option><option value="2026-10-23.html">Friday, 23 October 2026</option><option value="2026-10-22.html">Thursday, 22 October 2026</option><option value="2026-10-21.html">Wednesday, 21 October 2026</option><option value="2026-10-19.html">Monday, 19 October 2026</option><option value="2026-10-16.html">Friday, 16 October 2026</option><option value="2026-10-15.html">Thursday, 15 October 2026</option><option value="2026-10-14.html">Wednesday, 14 October 2026</option><option value="2026-10-13.html">Tuesday, 13 October 2026</option><option value="2026-10-12.html">Monday, 12 October 2026</option><option value="2026-10-09.html">Friday, 9 October 2026</option><option value="2026-10-08.html">Thursday, 8 October 2026</option><option value="2026-10-07.html">Wednesday, 7 October 2026</option><option value="2026-10-06.html">Tuesday, 6 October 2026</option><option value="2026-10-05.html">Monday, 5 October 2026</option><option value="2026-10-01.html">Thursday, 1 October 2026</option><option value="2026-09-30.html">Wednesday, 30 September 2026</option><option value="2026-09-29.html">Tuesday, 29 September 2026</option><option value="2026-09-28.html">Monday, 28 September 2026</option><option value="2026-09-25.html">Friday, 25 September 2026</option><option value="2026-09-24.html">Thursday, 24 September 2026</option><option value="2026-09-23.html">Wednesday, 23 September 2026</option><option value="2026-09-22.html">Tuesday, 22 September 2026</option><option value="2026-09-21.html">Monday, 21 September 2026</option><option value="2026-09-18.html">Friday, 18 September 2026</option><option value="2026-09-17.html">Thursday, 17 September 2026</option><option value="2026-09-16.html">Wednesday, 16 September 2026</option><option value="2026-09-15.html">Tuesday, 15 September 2026</option><option value="2026-09-11.html">Friday, 11 September 2026</option><option value="2026-09-10.html">Thursday, 10 September 2026</option><option value="2026-09-09.html">Wednesday, 9 September 2026</option><option value="2026-09-08.html">Tuesday, 8 September 2026</option></select>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+           stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+    </span>
+    <span class="updated">Updated 30 Dec, 13:59 IST</span>
+  </div>
+</header>
+<div class="cards"><div class="card "><div class="n">15</div><div class="l">flagged</div></div><div class="card up"><div class="n">6</div><div class="l">up</div></div><div class="card down"><div class="n">9</div><div class="l">down</div></div><div class="card "><div class="n">741</div><div class="l">scanned</div></div></div>
+<h2>Gainers (6)</h2>
+<div class="panel"><table>
+<thead><tr><th>Symbol</th><th>Change</th><th class="hide-sm"></th><th>Close</th>
+<th class="hide-sm">Prev</th><th>Deliv</th><th>Why</th></tr></thead>
+<tbody><tr><td class="sym">EMAMILTD</td><td><span class="chg up">+6.29%</span></td><td class="hide-sm"><div class="bar up"><i style="width:77.1%"></i></div></td><td class="num">432.80</td><td class="num hide-sm">407.20</td><td class="num">6.9%</td><td class="reason"><span class="tag medium">medium</span>Explainer (Mint)<div class="why"><span class="src">Mint &middot; </span><a href="https://news.google.com/rss/articles/CBMi3wFBVV95cUxNcjFhQTZFRzh5N20yOXBnd0VuN2lyNG1YSTlDZjVVMlp6NU56V1F0T2d4UG5rSVAtS0VzQ0F0ei1sSTdoVFhQS2ZXY3JDSHA3c0lBb3dPZnowWVItZVJJSE1XTWc5d2VYeTR5cWVHMnQydnhtYVk5U3FhZDZTMnVlM3drRFlxelZkTHYwNzZRWVVnWjBWQzFvaW5fZ2p4SHZBSndOWjliYXM4UHBXVzVTLWM2QzA5SUlkQXluZll0VmZhcl9WQmdGRjc3ZURTRXBOUHMzNngxaFJPUkxDamww0gHkAUFVX3lxTE8zZmstVXdvTlprdlBzV3hiYnNBOVBwV25oOTgtVGFqVjdGVnpxSXlKbkVmQkI4VzNRNWFhbXRRSk1HR0p2TmtmdWJIRFlXVVFEempTeUxuUlNoRXpTeHZqTkxhX09LMzFlMmV4d2JOMi04R3dWamdObGhpNllWcEJweWhGcGVPU3pHSnB5TmlIeU9aMUczbkJQLW5uTlg3eFpTQkFGTVlwWU12VUtiZlpZYjdqSzlZcTFLa1FLWlV3enFOVUJ3TTZBOVU2NWJTV3VkRGh2dzlETFp0ZXpsbGdBalI2eg?oc=5" target="_blank" rel="noopener">Emami shares rally 9% on heavy volumes, hit a four-week high; what&#x27;s driving the FMCG stock higher?</a></div></td></tr><tr><td class="sym">HUDCO</td><td><span class="chg up">+5.63%</span></td><td class="hide-sm"><div class="bar up"><i style="width:69.0%"></i></div></td><td class="num">153.96</td><td class="num hide-sm">145.75</td><td class="num">10.4%</td><td class="reason"><span class="tag none">none</span>No disclosed reason</td></tr><tr><td class="sym">GMMPFAUDLR</td><td><span class="chg up">+4.53%</span></td><td class="hide-sm"><div class="bar up"><i style="width:55.5%"></i></div></td><td class="num">1,512.00</td><td class="num hide-sm">1,446.50</td><td class="num">27.2%</td><td class="reason"><span class="tag none">none</span>No disclosed reason</td></tr><tr><td class="sym">PGIL</td><td><span class="chg up">+4.31%</span></td><td class="hide-sm"><div class="bar up"><i style="width:52.8%"></i></div></td><td class="num">1,776.90</td><td class="num hide-sm">1,703.40</td><td class="num">31.7%</td><td class="reason"><span class="tag none">none</span>No disclosed reason</td></tr><tr><td class="sym">NIVABUPA</td><td><span class="chg up">+4.25%</span></td><td class="hide-sm"><div class="bar up"><i style="width:52.1%"></i></div></td><td class="num">77.07</td><td class="num hide-sm">73.93</td><td class="num">36.4%</td><td class="reason"><span class="tag none">none</span>No disclosed reason</td></tr><tr><td class="sym">TEGA</td><td><span class="chg up">+4.14%</span></td><td class="hide-sm"><div class="bar up"><i style="width:50.7%"></i></div></td><td class="num">1,395.50</td><td class="num hide-sm">1,340.00</td><td class="num">3.9%</td><td class="reason"><span class="tag low">low</span>M&amp;A Or Stake (Scanx)<div class="why"><span class="src">Scanx &middot; </span><a href="https://news.google.com/rss/articles/CBMitgFBVV95cUxQNGpQMTFPLW00VjFUb0R4VW00cEpHQ21uTmJHSnczWUphYUxJU0NvdUNWdHcwU1QzV1QxZXpBNWlnWWpqUXpWMzhqeXQtSVVMNHFxM0EtSEZlblgxV2hzcmFXVGlVc1czMTNkWHoxZXk3WHRLclJycFJTQlB3QW5JRmtWUXlHT3lmVTZON0NLZ0pmMUZNYUdWcnRmd0piRDBoSmw0WHYwTDd1czd0aFZubVY3WTJkQQ?oc=5" target="_blank" rel="noopener">Tega Industries completes Molycop acquisition for USD 1.5 billion</a></div></td></tr></tbody>
+</table></div><h2>Decliners (9)</h2>
+<div class="panel"><table>
+<thead><tr><th>Symbol</th><th>Change</th><th class="hide-sm"></th><th>Close</th>
+<th class="hide-sm">Prev</th><th>Deliv</th><th>Why</th></tr></thead>
+<tbody><tr><td class="sym">JSLL</td><td><span class="chg down">-4.21%</span></td><td class="hide-sm"><div class="bar down"><i style="width:51.6%"></i></div></td><td class="num">274.50</td><td class="num hide-sm">286.55</td><td class="num">48.0%</td><td class="reason"><span class="tag high">high</span>M&amp;A disclosed to the exchange<div class="why"><span class="src">29 Dec 14:37 &middot; </span><a href="https://nsearchives.nseindia.in/corporate/JEENASIKHO_29122026143710_Intimation_Bhavnasigned.pdf" target="_blank" rel="noopener">Jeena Sikho Lifecare Limited has informed the Exchange about Receipt of Disclosure of acquisition/ disposal of shares under Regulation 29(2) of SEBI (</a></div></td></tr><tr><td class="sym">EUREKAFORB</td><td><span class="chg down">-4.41%</span></td><td class="hide-sm"><div class="bar down"><i style="width:54.0%"></i></div></td><td class="num">381.50</td><td class="num hide-sm">399.10</td><td class="num">52.7%</td><td class="reason"><span class="tag none">none</span>No disclosed reason</td></tr><tr><td class="sym">ECLERX</td><td><span class="chg down">-4.76%</span></td><td class="hide-sm"><div class="bar down"><i style="width:58.3%"></i></div></td><td class="num">1,596.10</td><td class="num hide-sm">1,675.80</td><td class="num">36.5%</td><td class="reason"><span class="tag none">none</span>No disclosed reason</td></tr><tr><td class="sym">V2RETAIL</td><td><span class="chg down">-4.79%</span></td><td class="hide-sm"><div class="bar down"><i style="width:58.7%"></i></div></td><td class="num">115.81</td><td class="num hide-sm">121.64</td><td class="num">44.7%</td><td class="reason"><span class="tag low">low</span>M&amp;A Or Stake (Scanx)<div class="why"><span class="src">Scanx &middot; </span><a href="https://news.google.com/rss/articles/CBMitwFBVV95cUxOa0NzWTN6a1RVbzFPSWVXMFFqUmlfT0ZPcEVrZkptdlpxYjhBSVFFRGJrOC03WTVscFVia0xfR3FRMjNRUWFlTFBDZy1oQU9nSVlWWU9NSHk5Q0ZwczhZV0VmQmdLbThPTGhUR3QwMmdHeTBQUkdPVWNRdjBiSFVyYkZISUZYbkFtWHRGdU9QNFhjVjFLZEtXb1ZyR0g3aHltZDFXMDZ0S0ZTamltWGhTZ0JKeFJyNVk?oc=5" target="_blank" rel="noopener">V2 Retail promoter Ram Chandra Agarwal transfers 2.66% stake</a></div></td></tr><tr><td class="sym">FLUOROCHEM</td><td><span class="chg down">-4.82%</span></td><td class="hide-sm"><div class="bar down"><i style="width:59.1%"></i></div></td><td class="num">5,254.10</td><td class="num hide-sm">5,519.90</td><td class="num">52.7%</td><td class="reason"><span class="tag none">none</span>No disclosed reason</td></tr><tr><td class="sym">SUDEEPPHRM</td><td><span class="chg down">-4.88%</span></td><td class="hide-sm"><div class="bar down"><i style="width:59.8%"></i></div></td><td class="num">1,522.80</td><td class="num hide-sm">1,601.00</td><td class="num">49.6%</td><td class="reason"><span class="tag none">none</span>No disclosed reason</td></tr><tr><td class="sym">JAYNECOIND</td><td><span class="chg down">-5.10%</span></td><td class="hide-sm"><div class="bar down"><i style="width:62.5%"></i></div></td><td class="num">89.58</td><td class="num hide-sm">94.39</td><td class="num">38.2%</td><td class="reason"><span class="tag low">low</span>Operations (Scanx)<div class="why"><span class="src">Scanx &middot; </span><a href="https://news.google.com/rss/articles/CBMiyAFBVV95cUxNT1F2dVQ1MlZJNGZfMnFSQlBRV29TTGRuckU0MVZzT3h2aVpNVDV1OEEzWVRnNjBmWU5UbEdid3FhbnJVdFF3cHJlS041TlBQbDY1b1RTV3lVclJOTTQ5MW9WMS1aa0lXZGdaYTZrZUVKRzU5VzdDLVVEMVE3X0NmWi02dTh6TVVLcV83SDJkVVFEV2M3N3BodUphMXNEVnhkZUVJVXJfYUJGdm9NcXktOWJfTVEzYVZaZjJzWnFucDZQaFRtWlFzMg?oc=5" target="_blank" rel="noopener">Jayaswal Neco Announces ₹720 Cr Pellet Plant Project with 24-Month Timeline</a></div></td></tr><tr><td class="sym">KAYNES</td><td><span class="chg down">-5.11%</span></td><td class="hide-sm"><div class="bar down"><i style="width:62.6%"></i></div></td><td class="num">2,584.90</td><td class="num hide-sm">2,724.00</td><td class="num">39.2%</td><td class="reason"><span class="tag medium">medium</span>Regulatory Or Legal (CNBC TV18)<div class="why"><span class="src">CNBC TV18 &middot; </span><a href="https://news.google.com/rss/articles/CBMi1gFBVV95cUxQdkhFTkVDQmhaOUFfN3JYbkVkSGdRbUVqTTVjeG9nbUt0d1R6T2dic2Nyb1pkRUFMZ09QbzByenZPTjdSUXFjNzVRRExzV25IbHBVdW15U29zeWZLSFJYQ3BYbVJJTGxPNmV2TW1xdmZSYmd1dmplcmtsd3dkZFUySVl2Z3RpaVJBZ3o1Ymg5eE5naXk0cFdUeVpCVWM4V1dNUVNEc1NCakt6cXZpaXZqNi1aaFl6Njl1am1nU19IbjVnWFRjNFhvOWpSM25DekpUaE9rNFFn0gHbAUFVX3lxTE0zSDF5NEN2aVRKeFplaWZ6UlBaOUI3UGx5ckdVRWVFX3NqeERXWjg5WlQ5Vl9GQlFWTzUxQkFVUzJwYV90VlhFRGRfc2g0Rm1oN3dzVTBZaWNma3plOTBrMkI4bEY5NkQ3U29NWmZpMEVZWVl6Q2tzdmxzcndIUlh1RWx4T2d2aGFpay1QT3NKSFBoMk5WNmNiSlJhRExId1h6THlNVnotcFNjVEtaNDVUb0V6d3dvSmlpTkwzVHJPQmxnZnVRaTlZaWhHQU9NOE13aUlMb2oycVJwbw?oc=5" target="_blank" rel="noopener">Kaynes Tech shares fall 9% after exiting F&amp;O ban, extend losses for second day</a></div></td></tr><tr><td class="sym">INOXWIND</td><td><span class="chg down">-8.16%</span></td><td class="hide-sm"><div class="bar down"><i style="width:100.0%"></i></div></td><td class="num">49.50</td><td class="num hide-sm">53.90</td><td class="num">41.3%</td><td class="reason"><span class="tag medium">medium</span>Results (Mint)<div class="why"><span class="src">Mint &middot; </span><a href="https://news.google.com/rss/articles/CBMi7wFBVV95cUxNVGZkZnprcE5HbDVyeTFPUVhKOXNNQ1Jkd3hNMmxQNkNtcHg1MktHLWJIay1tUUVZUnRSTEhZdU85SFFsVmpZZlo0VzlKdy1OZ2hEQUtjS2c2bHFWOGRHYVpPVGNyaUx1c1VFZ3daaXRrbzVhYzZTVGotSUp6SHR1S3gxNEtwTmc3TnVKeXVQM0tzcHBqWkxxRjk0OUVCUUV4NnVXX1ZqZ015MmhfYzd5VDNKaExfSUo3c0JCOUs4NkRMWGs1RnJpNVZVeDVzb3VkemViaVdzZXRLYTE4UlFNblFkaDlmVWJtb1IwdzhQMNIB9AFBVV95cUxPRnJDd1NCZF8xWnhEZk5mX29BaFgtWm13QjZYd2lRN242ZTA4TmhISjlPSFRDdnRZeUlNaUZKUTRWLTBKM2V3YW5JTXpjSU9DQ2kxaXMzZ0t2WUJHaERHU3pmY0hrT0FILW83SkxvXzI3WHNjQUFqMGNYNUJaWnFSX2dLeVNFWW5qaGV0ZVRTazQtc3ZaV1VLd0kwdzA1SEZGYnd4QVM2WHIzNHh5QWNRSWg3REhNcW53RThha3dIOURTSjBQTFMyZzZoUWVRb0o2d0QxWlJiVkR1U25DRkhyb2NuSGVZOVpEdm5yS1VfaTJrWHFO?oc=5" target="_blank" rel="noopener">Down 59% in 2026! Inox Wind shares fall 6% today on profit booking | What should investors do?</a></div></td></tr></tbody>
+</table></div>
+<footer>
+  Session of Tuesday, 29 December 2026, measured against the previous close.
+  Generated 30 Dec, 13:59 IST from NSE's security-wise bhavcopy.
+  Change is measured on <code>CLOSE_PRICE</code>, the settled closing price NSE carries
+  forward as the next session's <code>PREV_CLOSE</code>, not the last traded price.
+  Delivery percentage is the share of traded volume taken to demat rather than squared off intraday.
+</footer>
+</div>
+<script>
+  // Each session is its own page, so switching days is a plain navigation.
+  document.getElementById("day").addEventListener("change", function (event) {
+    window.location.href = event.target.value;
+  });
+</script>
+</body>
+</html>
